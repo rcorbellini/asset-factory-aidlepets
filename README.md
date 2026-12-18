@@ -2,6 +2,8 @@
 
 Gerador de assets do projeto **asset-factory-aidlepets**.
 
+[**Pedir um asset no GitHub**](https://github.com/rcorbellini/asset-factory-aidlepets/issues/new?template=asset.yml) · [Operar a fila](docs/pedidos.md) · [Entregas](https://github.com/rcorbellini/asset-factory-aidlepets/releases)
+
 Variações de sprites e cenários por imagem de referência, com geração local em série. Os perfis de exemplo leem arquivos do CardLine na pasta vizinha. O motor só conhece imagens, YAML e grafos JSON.
 
 ## Rodar no Ubuntu

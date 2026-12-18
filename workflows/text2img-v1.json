@@ -1,0 +1,10 @@
+{
+  "1": {"class_type":"CheckpointLoaderSimple","inputs":{"ckpt_name":"$checkpoint"}},
+  "2": {"class_type":"LoraLoader","inputs":{"model":["1",0],"clip":["1",1],"lora_name":"$lora","strength_model":"$strength","strength_clip":"$strength"}},
+  "4": {"class_type":"EmptyLatentImage","inputs":{"width":512,"height":512,"batch_size":1}},
+  "5": {"class_type":"CLIPTextEncode","inputs":{"text":"$positive","clip":["2",1]}},
+  "6": {"class_type":"CLIPTextEncode","inputs":{"text":"$negative","clip":["2",1]}},
+  "7": {"class_type":"KSampler","inputs":{"model":["2",0],"positive":["5",0],"negative":["6",0],"latent_image":["4",0],"seed":"$seed","steps":"$steps","cfg":"$cfg","sampler_name":"dpmpp_2m","scheduler":"karras","denoise":1}},
+  "8": {"class_type":"VAEDecode","inputs":{"samples":["7",0]}},
+  "9": {"class_type":"PreviewImage","inputs":{"images":["8",0]}}
+}

@@ -24,7 +24,7 @@ requires = ["setuptools>=70"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools]
-py-modules = ["asset_factory", "api", "modular", "scene_player", "bundle", "actors"]
+py-modules = ["asset_factory", "api", "modular", "scene_player", "bundle", "actors", "issue_ops"]
 
 [dependency-groups]
 dev = [

@@ -1,0 +1,23 @@
+name: Pedido de asset
+on:
+  issues:
+    types: [opened, reopened]
+permissions:
+  issues: write
+jobs:
+  fila:
+    if: >-
+      github.repository == 'rcorbellini/asset-factory-aidlepets' &&
+      github.event.issue.user.id == 151217 &&
+      github.actor == github.repository_owner &&
+      startsWith(github.event.issue.title, '[Asset]') &&
+      contains(github.event.issue.body, '### Entrega')
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Encaminhar à fila de geração
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUMBER: ${{ github.event.issue.number }}
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/issues/$NUMBER/labels" -X POST -f 'labels[]=asset-fila' --silent

@@ -1,0 +1,51 @@
+name: Pedir um asset
+description: Gere imagens, uma cena em camadas ou o kit de animação e receba os arquivos nesta issue.
+title: "[Asset] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Pedido público.** Use apenas referências que possa publicar. O dono do repositório pode disparar a GPU. Em Imagem, preencha a descrição, a referência ou ambas. Para cenas e atores, veja as opções abaixo.
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Entrega
+      options:
+        - Imagem
+        - Cena modular
+        - Ator articulado
+      default: 0
+    validations:
+      required: true
+  - type: dropdown
+    id: profile
+    attributes:
+      label: Perfil
+      description: A cena refaz o bioma com a composição aprovada. O ator exporta a receita de teste do caranguejo.
+      options: [Praia, Bosque]
+      default: 0
+    validations:
+      required: true
+  - type: textarea
+    id: prompt
+    attributes:
+      label: Descrição
+      description: Em Imagem descreva uma peça, de preferência em inglês. Na cena o texto orienta o terreno. Para o kit de ator deixe em branco.
+      placeholder: A single pink seashell with golden ridges, centered, top-down pixel art
+  - type: textarea
+    id: image
+    attributes:
+      label: Referência
+      description: Apenas em Imagem. Cole ou arraste um PNG, JPG ou WebP de até 8 MiB. Também aceita uma URL raw de art ou examples deste projeto.
+  - type: input
+    id: seed
+    attributes:
+      label: Seed
+      value: "813"
+  - type: dropdown
+    id: count
+    attributes:
+      label: Candidatos
+      description: Para cena ou ator, use 1.
+      options: ["1", "2", "3", "4"]
+      default: 0
