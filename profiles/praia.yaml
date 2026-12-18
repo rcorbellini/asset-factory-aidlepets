@@ -1,0 +1,16 @@
+reference: ../art/praia/enseada.png
+crop: [0, 2, 992, 1585]
+workflow: ../workflows/img2img-v1.json
+checkpoint: v1-5-pruned-emaonly-fp16.safetensors
+lora: sedatal-kohya.safetensors
+strength: 0.55
+style: "naturalistic pixel art, top down RPG beach, tropical sea, warm soft golden sand, turquoise crystal clear ocean, foamy waves, sunlight, detailed palm fronds, dark teal tropical leaves, granite rocks, hibiscus"
+negative: "horizon, sky, mountains, perspective, text, watermark, letters, interface, buildings, people, character, animals, road, path, pavement, grid lines, border, collage, blurry"
+steps: 20
+cfg: 5.0
+denoise: 0.18
+grid: [376, 600]
+cell: 2
+scale: 1
+mask: false
+palette: reference

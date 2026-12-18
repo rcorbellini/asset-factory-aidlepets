@@ -1,0 +1,165 @@
+{
+  "instances": [
+    [
+      "palm",
+      27,
+      246
+    ],
+    [
+      "boat",
+      327,
+      404
+    ],
+    [
+      "shell",
+      257,
+      496
+    ],
+    [
+      "star",
+      110,
+      488
+    ],
+    [
+      "rock",
+      304,
+      213
+    ]
+  ],
+  "spawn": [
+    188,
+    300
+  ],
+  "route": [
+    [
+      188,
+      300
+    ],
+    [
+      110,
+      258
+    ],
+    [
+      49,
+      226
+    ],
+    [
+      51,
+      263
+    ],
+    [
+      110,
+      282
+    ],
+    [
+      212,
+      344
+    ],
+    [
+      290,
+      385
+    ],
+    [
+      242,
+      437
+    ],
+    [
+      153,
+      465
+    ],
+    [
+      188,
+      300
+    ]
+  ],
+  "falls": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "surf": 3,
+  "size": [
+    376,
+    600
+  ],
+  "assets": {
+    "palm": {
+      "anchor": [
+        21,
+        119
+      ],
+      "radius": [
+        10,
+        5
+      ],
+      "interact": null,
+      "crown": 63
+    },
+    "boat": {
+      "anchor": [
+        29,
+        59
+      ],
+      "radius": [
+        25,
+        11
+      ],
+      "interact": null
+    },
+    "shell": {
+      "anchor": [
+        11,
+        15
+      ],
+      "radius": [
+        6,
+        2
+      ],
+      "interact": null
+    },
+    "star": {
+      "anchor": [
+        14,
+        19
+      ],
+      "radius": [
+        6,
+        2
+      ],
+      "interact": null
+    },
+    "rock": {
+      "anchor": [
+        12,
+        13
+      ],
+      "radius": [
+        11,
+        4
+      ],
+      "interact": null
+    }
+  },
+  "layers": [
+    "terrain",
+    "rim",
+    "flowers"
+  ],
+  "collision": "walkable",
+  "actor": {
+    "frames": 4,
+    "anchor": [
+      21,
+      43
+    ]
+  },
+  "stream": {
+    "origin": [
+      0,
+      0
+    ],
+    "frames": 16,
+    "fps": 8
+  }
+}

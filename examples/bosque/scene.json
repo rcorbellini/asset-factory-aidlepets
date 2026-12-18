@@ -1,0 +1,214 @@
+{
+  "instances": [
+    [
+      "oak",
+      60,
+      139
+    ],
+    [
+      "spruce",
+      249,
+      168
+    ],
+    [
+      "fir",
+      66,
+      444
+    ],
+    [
+      "pine",
+      76,
+      279
+    ],
+    [
+      "boulder",
+      124,
+      170
+    ],
+    [
+      "stone",
+      291,
+      383
+    ],
+    [
+      "berries",
+      139,
+      425
+    ],
+    [
+      "spruce",
+      279,
+      476
+    ],
+    [
+      "fir",
+      292,
+      223
+    ],
+    [
+      "pine",
+      174,
+      532
+    ]
+  ],
+  "spawn": [
+    190,
+    311
+  ],
+  "route": [
+    [
+      190,
+      311
+    ],
+    [
+      128,
+      264
+    ],
+    [
+      38,
+      264
+    ],
+    [
+      39,
+      302
+    ],
+    [
+      119,
+      303
+    ],
+    [
+      183,
+      370
+    ],
+    [
+      160,
+      425
+    ],
+    [
+      160,
+      425
+    ],
+    [
+      196,
+      395
+    ],
+    [
+      190,
+      311
+    ]
+  ],
+  "falls": [
+    335,
+    80,
+    349,
+    110
+  ],
+  "size": [
+    376,
+    600
+  ],
+  "assets": {
+    "oak": {
+      "anchor": [
+        60,
+        131
+      ],
+      "radius": [
+        18,
+        8
+      ],
+      "interact": null,
+      "crown": 72
+    },
+    "fir": {
+      "anchor": [
+        30,
+        94
+      ],
+      "radius": [
+        8,
+        4
+      ],
+      "interact": null,
+      "crown": 86
+    },
+    "spruce": {
+      "anchor": [
+        26,
+        83
+      ],
+      "radius": [
+        7,
+        4
+      ],
+      "interact": null,
+      "crown": 73
+    },
+    "pine": {
+      "anchor": [
+        31,
+        86
+      ],
+      "radius": [
+        6,
+        4
+      ],
+      "interact": null,
+      "crown": 79
+    },
+    "boulder": {
+      "anchor": [
+        15,
+        23
+      ],
+      "radius": [
+        12,
+        6
+      ],
+      "interact": null
+    },
+    "stone": {
+      "anchor": [
+        21,
+        19
+      ],
+      "radius": [
+        10,
+        5
+      ],
+      "interact": null
+    },
+    "berries": {
+      "anchor": [
+        25,
+        40
+      ],
+      "radius": [
+        11,
+        5
+      ],
+      "interact": "harvest"
+    }
+  },
+  "layers": [
+    "terrain",
+    "rim",
+    "flowers"
+  ],
+  "collision": "walkable",
+  "actor": {
+    "frames": 4,
+    "anchor": [
+      21,
+      43
+    ]
+  },
+  "stream": {
+    "origin": [
+      251,
+      59
+    ],
+    "frames": 16,
+    "fps": 8
+  }
+}

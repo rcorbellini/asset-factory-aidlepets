@@ -1,0 +1,56 @@
+# Do conceito às peças animadas
+
+## Fluxo curto
+
+Rode os comandos na raiz. Para difusão, deixe `bash scripts/start.sh` em outro terminal. A exportação do exemplo aprovado funciona offline e dispensa a GPU.
+
+```bash
+uv run --frozen asset-bundle examples/bosque --recipe scenes/bosque.yaml
+```
+
+Para criar outra rodada, variar só o carvalho e reproduzir a variação, use o caminho que cada comando imprime.
+
+```bash
+lote=$(uv run --frozen asset-factory build-scene --profile bosque --seed 722)
+novo=$(uv run --frozen asset-factory remake "$lote" oak --seed 913)
+uv run --frozen asset-factory play "$novo"
+uv run --frozen asset-factory record "$novo" /tmp/bosque.mp4
+uv run --frozen asset-factory replay "$novo"
+```
+
+A API usa POST /scenes com {"profile":"bosque","seed":722}. POST /runs/ID/remake recebe {"name":"oak","seed":913}. GET /runs/ID/bundle/bundle.json lista os PNGs, acessíveis em GET /runs/ID/bundle/NOME.png. POST /runs/ID/replay refaz a rodada inteira. A revisão do gerador, os pesos, as dependências e as fontes precisam coincidir com a rodada. Uma rodada anterior à mudança de formato pode ser reexportada com asset-bundle e uma receita atual. Para repetir exatamente a geração antiga use a revisão original do projeto.
+
+## O que vai ao ComfyUI
+
+O perfil profiles/bosque.yaml aponta para a pintura da Clareira do Ent. O terreno parte de um recorte de relva sem objetos. Cada peça usa a própria imagem mascarada extraída da guia nativa. O ComfyUI recebe apenas o recorte preparado, o prompt artístico e os parâmetros do grafo img2img-v1. O perfil descreve a luz, a perspectiva e a textura. A UI do CardLine nunca entra nesse fluxo. Os tons são verdes de musgo, pinheiros azul-petróleo, ocres de pedra, âmbar e sombras frias. Mantenha a clareira central calma, com detalhes e contraste nas margens.
+
+Oito trabalhos locais geram o terreno e sete objetos. Uma variação isolada consulta o ComfyUI uma vez, copia os outros lotes validados e grava a seed específica em sources/recipe.yaml. A borda e a água aproveitam a guia. A fábrica resolve em código máscaras, grade, paleta, partes móveis, animação da água, contato e montagem. O desenho original da guia usou ImageGen. Nenhum serviço externo é necessário para regerar os componentes.
+
+## Receita para outro cenário
+
+Duplique scenes/bosque.yaml e o perfil correspondente. Dê nomes estáveis às peças. Os caminhos partem do arquivo YAML que os declara. Ajuste as coordenadas à nova guia. O compilador atual precisa de planejamento artístico das máscaras. Ele não entende automaticamente quais objetos existem em uma pintura.
+
+- Defina guide, profile, terrain.crop, prompt e negative. Use um recorte de chão limpo com a proporção da cena. Confira se as margens, livres de atores, deixam espaço para a silhueta de cada objeto. Reserve o centro, os acessos e espaço acima dos personagens.
+- Em assets registre outline como pares x,y de um polígono em pixels da guia. foot é o pé na guia, radius são os dois raios de colisão. Em instances repita [nome,x,y] por ocorrência. O ponto de apoio local é calculado pelo recorte. Para variar só a posição de uma cena pronta altere instances em uma cópia de scene.json antes de reexportar.
+- Um crown em y absoluto separa a base rígida. Em animation, centers são centros normalizados de 0 a 1 na parte móvel. O exportador cria um PNG por região com sobreposição de um pixel, pivô na base, amplitude em pixels, período e fase em quadros a 8 Hz. Use amplitude 1 para agulhas e 2 para copas largas. Sem centros explícitos a copa ganha três gomos. A prancha e a prévia nativa mostram a peça completa e o balanço geral. Confira o movimento individual dos gomos no consumidor.
+- Os grupos de flowers saem por componentes conectados. Para arbustos com interact igual a harvest, o corpo sem frutas e os quatro cachos destacáveis ficam separados. Um tronco ou pedra pode ficar fixo, com musgo, flor e cipó em objetos independentes. Uma ponte separa tablado, parapeitos e vegetação. Uma barraca separa estrutura, tecido, bandeirolas e luz. Use centros para movimento flexível e peças fixas para as juntas. Para uma nova interação ou luz variável combine o papel no consumidor antes de criar a regra.
+- rim e backfill cobrem só elementos distantes. Confira a cena removendo um objeto por vez. Para poços, água e espuma defina water e a caixa falls. Sem água, omita ambas. Se necessário, em contacts defina o papel e o ponto atingível da margem. A máscara walkable deixa branco o chão transitável e preto o obstáculo fixo. O consumidor acrescenta as colisões dos objetos.
+- Defina spawn e route para provar a travessia. Um ponto consecutivo repetido tenta colher. Use o exemplo de teste da clareira para conferir a ordem e as máscaras. Ajuste a cena à grade de cada consumidor antes de importar.
+
+## Entrega
+
+Cada build-scene e remake cria bundle/bundle.json no formato 1 e PNGs com nomes estáveis e SHA-256. Os arquivos separam layers, assets com parts e instances. Cada parte declara file, at, pivot, amplitude, period, phase e role. A posição é relativa à origem da peça, ou do campo para uma camada. O registro stream aponta para uma sequência uniforme. A máscara de colisão, os contatos e os quadros não dependem do personagem de demonstração.
+
+Para o CardLine vizinho, a partir da raiz dele rode `uv run python scripts/import_scene.py ../asset-factory/examples/bosque/bundle --place bosque`. Para uma nova rodada substitua o caminho pelo bundle correspondente. O importador compacta os PNGs para entrega, conservando os recortes e pivôs individuais. Só o manifesto e o atlas do jogo entram no servidor.
+
+## Praia • Enseada do Kraken
+
+A composição original em art/praia/enseada.png foi feita com ImageGen a partir da linguagem da Clareira do Ent. Para refazer a seleção nativa rode o comando abaixo e confira a prancha. A guia escolhida foi 813/native.png, guardada como art/praia/praia-813.png.
+
+```bash
+uv run --frozen asset-factory generate --profile profiles/praia.yaml --prompt 'quiet sandy tropical cove, scattered shells, one palm tree and a wooden rowboat, clear center' --seed 812 --count 2
+lote=$(uv run --frozen asset-factory build-scene --profile praia --seed 813)
+uv run --frozen asset-factory remake "$lote" shell --seed 941
+```
+
+As seis passagens locais são areia, coqueiro, barco, concha, estrela e pedra. Em scenes/praia.yaml, key retira a cor da areia entre as folhas pela distância RGB antes da difusão. bark falso conserva a curva original do tronco. A copa usa cinco gomos no pacote. surf é a amplitude em pixels do avanço da espuma, com ciclo de 16 quadros. A máscara da água permanece fixa. Rochedos e folhagem periférica compõem o recorte de borda. O centro fica vazio para os personagens. Os dois contatos de água são medidos na beira da espuma. Ao alterar a maré, confira os dois no jogo.

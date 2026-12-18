@@ -1,0 +1,16 @@
+reference: ../../cardline/cardline/web/praca/largo/chao-1125abf21.webp
+crop: [416, 0, 672, 96]
+workflow: ../workflows/img2img-v1.json
+checkpoint: v1-5-pruned-emaonly-fp16.safetensors
+lora: sedatal-kohya.safetensors
+strength: 0.8
+style: "naturalistic pixel art landscape, overhead RPG game terrain, detailed clusters of grass and plants, dappled sunlight through leaves, warm highlights, cool deep shadows"
+negative: "photo, text, frame, characters, buildings, horizon, sky, interface"
+steps: 26
+cfg: 6.0
+denoise: 0.43
+grid: [256, 96]
+cell: 3
+scale: 2
+mask: false
+palette: reference

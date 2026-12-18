@@ -1,0 +1,37 @@
+[project]
+name = "asset-factory"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "opencv-python-headless>=4.10",
+    "numpy",
+    "Pillow>=11",
+    "PyYAML>=6",
+    "requests>=2.32",
+    "fastapi>=0.168.3",
+    "uvicorn>=0.58.0",
+    "pygame-ce>=2.5.8",
+    "imageio-ffmpeg>=0.8.2",
+]
+
+[project.scripts]
+asset-factory = "asset_factory:main"
+asset-bundle = "bundle:main"
+asset-actor = "actors:main"
+
+[build-system]
+requires = ["setuptools>=70"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["asset_factory", "api", "modular", "scene_player", "bundle", "actors"]
+
+[dependency-groups]
+dev = [
+    "httpx>=0.29.0",
+    "pytest",
+    "ruff>=0.17.8",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

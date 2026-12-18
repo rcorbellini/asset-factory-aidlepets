@@ -1,0 +1,71 @@
+size: [24,24]
+feet: [11,20]
+palette: {k: '#321f35', d: '#842f3f', r: '#da4f37', o: '#ff9046', a: '#ffda83', w: '#fffadb', b: '#38bed3'}
+parts:
+  legs:
+    at: [3,15]
+    rows:
+      - ..kkk......kkk..
+      - .krrrkkkkkkrrrk.
+      - krk.krrddrrk.krk
+      - kk.krk....krk.kk
+      - ...kk......kk...
+  shell:
+    at: [4,7]
+    rows:
+      - ....kk....kk...
+      - ...kwwk..kwwk..
+      - ...kwkk..kwkk..
+      - .kkkddkkkkddkk.
+      - koaaaooooooorrk
+      - kooorrrrrrrrrdk
+      - krrrraaaaaarrdk
+      - .kdddoakkoadkk.
+      - ..kkdddddddkk..
+      - ....kkkkkkk....
+  claw:
+    at: [15,9]
+    rows:
+      - .kk..k.
+      - koakkok
+      - kor..rk
+      - krrkrdk
+      - .krrdk.
+      - ..kdk..
+      - .kdk...
+  closed:
+    visible: false
+    at: [16,10]
+    rows: [.kkkkk., koaaaok, korrrrk, krdddk., .kddk.., .kdk...]
+  warning:
+    plane: floor
+    at: [1,17]
+    rows:
+      - ....oooooooooooooo....
+      - .oaa..............aao.
+      - ow..................wo
+      - .oaa..............aao.
+      - ....oooooooooooooo....
+  splash:
+    plane: air
+    at: [16,0]
+    rows: [...w..., .b.w.b., ..bwb.., wwawaww, ..bwb.., .b.w.b., ...w...]
+  bubble:
+    plane: air
+    at: [18,4]
+    rows: [.bbb., bwwab, bwwbb, .bbb.]
+anchors: {mouth: [shell,8,7], launch: [claw,3,0], target: [shell,7,4]}
+clips:
+  idle: [{ticks: 5}, {ticks: 3, move: {shell: [0,-1], claw: [0,-1]}}]
+  walk: [{ticks: 2, move: {legs: [-1,0]}}, {ticks: 1, move: {shell: [0,-1]}}, {ticks: 2, move: {legs: [1,0]}}, {ticks: 1}]
+  attack:
+    - {ticks: 3, cue: warn, move: {claw: [-2,-2]}}
+    - {ticks: 1, cue: impact, hide: [claw], show: [closed], anchors: {launch: [closed,6,2]}, move: {shell: [1,0]}}
+    - {ticks: 2, cue: recover}
+  cast:
+    - {ticks: 3, cue: warn, show: [warning], move: {claw: [-1,-2]}}
+    - {ticks: 2, cue: release, show: [bubble], move: {claw: [0,-1]}}
+    - {ticks: 1, cue: impact, show: [splash]}
+    - {ticks: 2, cue: recover}
+  hit: [{ticks: 1, move: {shell: [-2,1]}}, {ticks: 2}]
+  fall: [{ticks: 2}, {ticks: 3, move: {shell: [0,3], claw: [0,4]}}]

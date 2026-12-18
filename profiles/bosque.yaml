@@ -1,0 +1,16 @@
+reference: ../art/bosque/clareira.png
+crop: [0, 2, 992, 1585]
+workflow: ../workflows/img2img-v1.json
+checkpoint: v1-5-pruned-emaonly-fp16.safetensors
+lora: sedatal-kohya.safetensors
+strength: 0.55
+style: "masterpiece, lush detailed naturalistic pixel art, overhead view straight down, top down fantasy RPG forest map, hand painted clusters of foliage, dark teal fir trees and golden deciduous trees around the outer edges, sunlit moss, warm ochre rock ledges, dappled sunlight, rich deep shadows"
+negative: "horizon, sky, mountains, perspective, text, watermark, letters, interface, buildings, people, character, animals, road, path, pavement, grid lines, border, collage, blurry"
+steps: 20
+cfg: 5.0
+denoise: 0.23
+grid: [376, 600]
+cell: 2
+scale: 1
+mask: false
+palette: reference

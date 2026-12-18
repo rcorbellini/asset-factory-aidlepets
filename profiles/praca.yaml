@@ -1,0 +1,15 @@
+reference: ../../cardline/cardline/web/praca/arvore-verde.png
+workflow: ../workflows/img2img-v1.json
+checkpoint: v1-5-pruned-emaonly-fp16.safetensors
+lora: sedatal-kohya.safetensors
+strength: 0.85
+style: "pixel art, naturalistic 16 bit RPG game sprite, slightly elevated view, distinct clusters of leaves, sunlight from upper left, crisp shaded forms, isolated on a plain light gray background"
+negative: "photograph, text, blur, watermark, frame, multiple objects, scenery, sky, horizon, grass, ground"
+steps: 24
+cfg: 6.0
+denoise: 0.52
+grid: [48, 58]
+cell: 9
+scale: 6
+mask: true
+palette: reference

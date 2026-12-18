@@ -1,0 +1,9 @@
+.venv/
+runtime/
+runs/
+examples/*/bundle/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+.ruff_cache/
+references/

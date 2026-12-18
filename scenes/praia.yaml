@@ -1,0 +1,61 @@
+profile: ../profiles/praia.yaml
+guide: ../art/praia/praia-813.png
+terrain:
+  crop: [335, 470, 636, 950]
+  style: "pixel art warm fine creamy golden sand, faint granular texture, even lighting"
+  negative: "pebbles, shells, plants, objects, dunes, water, footprints, horizon, text"
+  denoise: 0.24
+  prompt: flat sunlit sand texture from above
+assets:
+  palm:
+    prompt: tropical coconut palm, arching trunk and green fronds
+    foot: [21,243]
+    radius: [10,5]
+    crown: 187
+    bark: false
+    key: {rgb: [255,203,132], tolerance: 67}
+    outline: >
+      0,167 4,155 13,149 32,152 14,135 31,129 44,138 44,124 59,129 65,145 80,140 94,143 100,158 84,153 71,162 91,166 100,177 99,197 75,181 78,208 69,214 62,193 46,184 30,211 26,232 28,246 15,247 15,223 19,210 39,180 27,185 6,198 8,178 25,165
+  boat:
+    prompt: old wooden rowboat, wooden seats, sunlit gunwale
+    foot: [330,404]
+    radius: [25,11]
+    outline: "301,408 304,394 314,380 328,368 347,356 368,345 370,365 365,384 354,397 336,410 310,428 301,420"
+  shell:
+    prompt: single pink fluted scallop shell
+    foot: [263,499]
+    radius: [6,2]
+    outline: "252,495 255,487 264,484 271,486 275,492 271,499 264,501 256,499"
+  star:
+    prompt: orange red five pointed starfish
+    foot: [110,490]
+    radius: [6,2]
+    outline: "96,482 106,479 108,471 113,479 124,478 117,484 120,492 111,488 104,494 106,486"
+  rock:
+    prompt: rounded weathered granite stone
+    foot: [179,579]
+    radius: [11,4]
+    outline: "167,577 170,571 180,566 187,570 192,578 182,582 171,581"
+rim: >
+  0,0 375,0 375,599 0,599 0,0 0,121 15,119 65,116 151,139 194,127 245,145 290,124 292,156 324,179 305,213 340,250 309,302 336,334 375,334
+  375,438 350,438 300,450 279,480 276,508 240,531 210,553 166,548 127,528 85,504 76,465 58,421 28,374 36,345 45,310 60,275 38,257 6,226 0,199
+water: >
+  0,0 375,0 375,81 343,91 320,108 283,120 253,138 228,132 207,120 177,122 143,132 115,119 95,106 69,106 54,108 66,95 48,78 35,70 30,44 0,28
+surf: 3
+instances:
+  - [palm, 27, 246]
+  - [boat, 327, 404]
+  - [shell, 257, 496]
+  - [star, 110, 488]
+  - [rock, 304, 213]
+spawn: [188, 300]
+route: [[188,300],[110,258],[49,226],[51,263],[110,282],[212,344],[290,385],[242,437],[153,465],[188,300]]
+animation:
+  palm: {role: palm, centers: [[.16,.62],[.35,.30],[.53,.21],[.78,.35],[.84,.82]], amplitude: 2}
+  boat: {role: boat}
+  star: {role: star}
+  shell: {role: shell}
+  rock: {role: rock}
+contacts:
+  - {role: pond, point: [175, 131]}
+  - {role: pond, point: [250, 146]}
