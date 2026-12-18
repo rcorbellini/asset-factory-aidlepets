@@ -118,3 +118,21 @@ def test_archive(tmp_path):
     with zipfile.ZipFile(ops.package(folder, ops.parse(BODY), tmp_path)) as z:
         assert sorted(z.namelist()) == ["manifest.json", "pedido.json"]
         assert b"privado" not in z.read("manifest.json")
+
+
+def test_decoder_and_latent():
+    graph = json.loads((ops.ROOT / "workflows/text2img-v1.json").read_text())
+    assert graph["8"]["inputs"] == {"samples": ["7", 0], "vae": ["1", 2]}
+    assert graph["4"]["class_type"] == "EmptyLatentImage"
+    assert graph["7"]["inputs"]["latent_image"] == ["4", 0]
+
+
+def test_cutout_keeps_enclosed_background():
+    image = Image.new("RGB", (24, 24), "white")
+    image.paste("black", (5, 5, 19, 19))
+    image.paste("white", (7, 7, 17, 17))
+    result = ops.cutout(image)
+    assert result.getpixel((0, 0))[3] == 0
+    assert result.getpixel((10, 10))[3] == 255
+    image.paste("red", (0, 0, 24, 2))
+    assert ops.cutout(image) is None

@@ -11,6 +11,8 @@ from contextlib import contextmanager
 from pathlib import Path
 from urllib.parse import urljoin, urlparse
 
+import cv2
+import numpy as np
 import requests
 import yaml
 from PIL import Image, ImageOps
@@ -138,6 +140,24 @@ def comfy():
                 process.wait()
 
 
+def cutout(image):
+    """Só recorta a cor predominante ligada à borda. Preserva o original."""
+    rgb = np.asarray(image.convert("RGB"), dtype=np.int16)
+    edge = np.concatenate((rgb[0], rgb[-1], rgb[:, 0], rgb[:, -1]))
+    color = np.median(edge, axis=0)
+    if (np.abs(edge - color).max(axis=1) <= 18).mean() < 0.95:
+        return None
+    near = np.abs(rgb - color).max(axis=2) <= 28
+    _, ids = cv2.connectedComponents(near.astype(np.uint8), connectivity=4)
+    border = np.unique(np.concatenate((ids[0], ids[-1], ids[:, 0], ids[:, -1])))
+    mask = np.isin(ids, border[border != 0])
+    if not 0.08 < mask.mean() < 0.96:
+        return None
+    result = image.convert("RGBA")
+    result.putalpha(Image.fromarray(np.where(mask, 0, 255).astype(np.uint8)))
+    return result
+
+
 def generate(job, stage):
     profile = job["profile"]
     if job["mode"] == "Ator articulado":
@@ -191,6 +211,12 @@ def generate(job, stage):
             job["count"],
             output=ROOT / "runs",
         )
+        if not transparent:
+            for n in range(job["seed"], job["seed"] + job["count"]):
+                with Image.open(folder / str(n) / "native.png") as native:
+                    piece = cutout(native)
+                    if piece is not None:
+                        piece.save(folder / str(n) / "cutout.png")
         if not job["url"]:
             af.sheet(
                 [
