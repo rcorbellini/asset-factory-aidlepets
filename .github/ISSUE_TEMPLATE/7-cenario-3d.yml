@@ -1,0 +1,95 @@
+name: Cenário 3D (estrutura no Blender e pintura)
+description: O Blender monta a clareira, as bordas, a água e os objetos, e a GPU pinta no estilo da Praia e do Bosque. A resposta traz as pinturas, os mapas e a receita marcada.
+title: "[Cenário 3D] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Como funciona:** o Blender monta a estrutura vista de cima, com a mesma câmera de sempre, e exporta profundidade, contornos e uma máscara por objeto. Depois o SD 1.5 pinta essa estrutura, preso por dois ControlNets, e devolve uma folha com as pinturas candidatas, cada uma com a sua seed. A receita do cenário sai das máscaras, então vale para qualquer pintura.
+
+        **Para usar uma pintura,** abra depois um pedido **Escolher pintura** com o número desta issue e a seed. Ele monta o pacote bundle.
+
+        **Antes da primeira vez,** rode um pedido **Instalar**. Com um layout pronto, os campos de chão, bordas, clareira, água e objetos são ignorados.
+
+        **Pedido público.** Use só descrições que possa publicar.
+  - type: input
+    id: name
+    attributes:
+      label: Nome do layout
+      description: Vira o nome do cenário e das pastas. Letras minúsculas, números e hífen.
+      placeholder: pico-neve
+    validations:
+      required: true
+  - type: dropdown
+    id: ready
+    attributes:
+      label: Layout pronto
+      description: Um layout já versionado em layouts/. Escolha Nenhum para montar pelos campos abaixo.
+      options:
+        - "Nenhum: monto pelos campos abaixo"
+        - "pico-neve"
+      default: 0
+    validations:
+      required: true
+  - type: dropdown
+    id: ground
+    attributes:
+      label: Chão
+      options: [Neve, Grama, Areia, Pedra]
+      default: 0
+  - type: dropdown
+    id: border
+    attributes:
+      label: Bordas
+      description: O que fecha as bordas. Pode escolher mais de um; repetir não pesa mais.
+      multiple: true
+      options: [Pinheiro, Rocha, Arbusto, Cristal, Penhasco]
+  - type: dropdown
+    id: density
+    attributes:
+      label: Densidade das bordas
+      options: [Rala, Normal, Densa]
+      default: 1
+  - type: dropdown
+    id: clearing
+    attributes:
+      label: Clareira
+      description: O tamanho do chão aberto no meio, onde os bichinhos andam.
+      options: [Pequena, Média, Grande]
+      default: 1
+  - type: dropdown
+    id: water
+    attributes:
+      label: Água
+      description: Um riacho que corre junto desse lado, de ponta a ponta.
+      options: [Sem água, À direita, À esquerda, Em cima, Embaixo]
+      default: 0
+  - type: textarea
+    id: objects
+    attributes:
+      label: Objetos na clareira
+      description: |
+        Um por linha: o tipo e a quantidade (rocha 2), ou o tipo e a posição na guia de 376 × 600, a partir do canto de cima à esquerda (rocha 230 420). Tipos: pinheiro, rocha, arbusto, cristal, penhasco. Em branco, vai um pinheiro, duas rochas e um arbusto.
+      placeholder: |
+        pinheiro
+        rocha 2
+        cristal 130 470
+  - type: textarea
+    id: brief
+    attributes:
+      label: Descrição
+      description: O lugar, em inglês, do mais importante para o menos importante. Itens que começam com "No" ou "Sem" viram o prompt negativo. Com um layout pronto, em branco usa a descrição dele.
+      placeholder: snowy alpine mountain clearing, soft white snow with blue-gray shadows, snow-covered dark evergreen pines, grey granite rocks, partially frozen turquoise stream. No characters, no text.
+  - type: input
+    id: seed
+    attributes:
+      label: Seed
+      description: A primeira seed das pinturas. Outra seed dá outras pinturas com a mesma estrutura.
+      value: "813"
+  - type: dropdown
+    id: count
+    attributes:
+      label: Pinturas
+      description: Quantas pinturas candidatas, cada uma com a seed seguinte.
+      options: ["1", "2", "3", "4"]
+      default: 2

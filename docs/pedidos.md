@@ -9,6 +9,9 @@ Abra [um pedido novo](https://github.com/rcorbellini/asset-factory-aidlepets/iss
 | **Cenário novo** `[Cenário novo]` | Um lugar novo no padrão da Praia e do Bosque | nome do cenário, descrição, referência, quanto mudar e seed | o rascunho da receita com a guia, o perfil e a prévia marcada, mais o primeiro pacote bundle |
 | **Peça avulsa** `[Peça]` | Um item, ícone, comida, monstrinho ou objeto | tipo, estilo, descrição e referência (uma das duas ou ambas), seed e candidatos | cada candidato na medida do tipo, com transparência e o pé na linha do jogo |
 | **Atualizar a fábrica** `[Atualizar]` | Levar a main deste repositório ao PC da GPU | commit esperado, opcional | um comentário com os commits que entraram, ou o motivo de não ter atualizado |
+| **Instalar** `[Instalar]` | Instalar no PC da GPU o Blender e os ControlNets das etapas 1 e 3 | o que instalar | um comentário com a versão do Blender e o conteúdo do `controlnet.lock` |
+| **Cenário 3D** `[Cenário 3D]` | Um lugar novo montado no Blender e pintado com os ControlNets | nome, layout pronto ou chão, bordas, densidade, clareira, água e objetos, descrição, seed e pinturas | a folha de pinturas candidatas, os mapas, a receita marcada e o ZIP com tudo |
+| **Escolher pintura** `[Escolher pintura]` | Usar uma pintura de um Cenário 3D | o número do pedido Cenário 3D, a seed da pintura e a seed do pacote | o pacote bundle e a pasta `estrutura` com a receita, o perfil e a pintura |
 
 As medidas e o caminho da referência até o kit estão em [docs/cardline.md](cardline.md).
 
@@ -18,6 +21,10 @@ As medidas e o caminho da referência até o kit estão em [docs/cardline.md](ca
 - **Peça avulsa** gera de um a quatro candidatos com seeds consecutivas. Só com texto usa o grafo text2img-v1. Com referência usa img2img-v1. Use PNG, JPEG ou WebP estático de até 8 MiB e 12 megapixels, ou a URL raw deste projeto em art ou examples. A geração acontece na grade de 128 × 128 e depois a peça vai para a medida do tipo. Descreva uma peça por pedido, preferencialmente em inglês.
 
 - **Atualizar a fábrica** traz a main deste repositório só por avanço rápido, roda `uv sync --frozen` e os testes e reinicia o timer. Se algo falhar, volta ao commit anterior. Ele para sem mexer em nada se a cópia local tiver mudanças sem commit, não estiver na main ou, com o commit esperado preenchido, se a main estiver em outro commit. Mudanças em `scripts/install-worker.sh` ainda pedem rodar o script à mão.
+
+- **Instalar** cria `runtime/blender` com o `bpy` do `blender.lock` e roda `scripts/controlnet.sh`. Rode uma vez depois do Atualizar que trouxe as etapas 1 e 3. Pode repetir: o que já confere não é baixado de novo, e uma queda no meio continua de onde parou ao reabrir. Sem um `controlnet.lock` versionado, o lock fica em `runtime/controlnet.lock` e a resposta traz o conteúdo para você versionar na raiz.
+- **Cenário 3D** monta o layout no Blender, sem tela, e pinta com os dois ControlNets na GPU. Escolha um layout de `layouts/` ou monte pelos campos: os objetos vão um por linha, como `rocha 2` (a fábrica espalha pela clareira, longe da água) ou `rocha 230 420` (a posição na guia de 376 × 600). A mesma seed dá o mesmo layout. A resposta traz a folha com uma pintura por seed, os mapas de controle e a receita marcada. Veja [as etapas](cenas.md#estrutura-no-blender).
+- **Escolher pintura** usa a pintura da seed escolhida como guia e referência e monta o pacote, com a mesma receita. Só funciona no PC que pintou o pedido, porque a pasta da rodada fica em runs.
 
 Os pedidos antigos com `[Asset]` ainda rodam ao serem reabertos. O modo Ator articulado do formulário antigo exporta só o caranguejo de teste. Para um personagem novo, use o formulário Personagem.
 

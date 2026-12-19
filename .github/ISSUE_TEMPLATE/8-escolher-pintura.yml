@@ -1,0 +1,32 @@
+name: Escolher pintura do Cenário 3D
+description: Usa uma das pinturas de um pedido Cenário 3D como guia e monta o pacote bundle do cenário.
+title: "[Escolher pintura] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Como funciona:** a pintura escolhida vira a guia e a referência do cenário. A receita das máscaras continua a mesma, e a fábrica gera o terreno e as peças e monta o pacote bundle, como no formulário Cenário. O ZIP traz também a pasta `estrutura` com a receita, o perfil e a pintura, para versionar depois de conferir.
+
+        Só funciona no mesmo PC que pintou o pedido Cenário 3D.
+  - type: input
+    id: issue
+    attributes:
+      label: Pedido da pintura
+      description: O número da issue do Cenário 3D.
+      placeholder: "#18"
+    validations:
+      required: true
+  - type: input
+    id: chosen
+    attributes:
+      label: Pintura escolhida
+      description: A seed escrita embaixo da pintura na folha.
+      placeholder: "814"
+    validations:
+      required: true
+  - type: input
+    id: seed
+    attributes:
+      label: Seed
+      description: A seed do terreno e das peças do pacote.
+      value: "813"
