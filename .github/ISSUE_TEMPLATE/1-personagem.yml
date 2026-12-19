@@ -1,0 +1,60 @@
+name: Personagem para o CardLine
+description: Mande a imagem de um bichinho, monstro ou chefão e receba o kit animado no formato que o CardLine carrega.
+title: "[Personagem] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **O que sai:** a pasta `cardline/web/pets/NOME/` com o manifesto e os atlas de 384 px dos 18 clipes do jogo (idle, andar, correr, ataque, crítico, poder, dano, esquiva, comer, dormir, piscar, vitória, derrota, guarda, olhar, feliz, bravo e triste), o quadro parado de 48×48 em `cardline/petNOME_art/` e a prévia em GIF. Tudo passa pela conferência do contrato antes de chegar aqui.
+
+        **Esta primeira passada** anima o corpo inteiro. Os membros ainda não se articulam, e o segundo elemento, os chapéus, a carta do lendário e o equipamento ficam para a etapa do rig. Veja [o contrato](https://github.com/rcorbellini/asset-factory-aidlepets/blob/main/docs/cardline.md).
+
+        **Pedido público.** A referência e o resultado ficam visíveis. Use só arte que possa publicar.
+  - type: input
+    id: name
+    attributes:
+      label: Nome da espécie
+      description: Vira o nome da pasta no jogo. Letras minúsculas, números e hífen.
+      placeholder: golem-de-brasa
+    validations:
+      required: true
+  - type: dropdown
+    id: stage
+    attributes:
+      label: Fase
+      description: A fase que a referência mostra. Cada fase pede uma referência própria.
+      options: [Filhote, Jovem, Adulto, Veterano]
+      default: 2
+    validations:
+      required: true
+  - type: dropdown
+    id: body
+    attributes:
+      label: Corpo
+      description: Um dos nove corpos do bichinho. Vai para o manifesto para o CardLine ligar a espécie.
+      options: [Bolota, Bípede, Quadrúpede, Ave, Serpente, Fantasma, Inseto, Golem, Anfíbio]
+      default: 7
+    validations:
+      required: true
+  - type: dropdown
+    id: element
+    attributes:
+      label: Elemento
+      description: O elemento principal.
+      options: [Brasa, Maré, Folha, Raio, Sombra, Rocha]
+      default: 0
+    validations:
+      required: true
+  - type: textarea
+    id: image
+    attributes:
+      label: Referência
+      description: Arraste um PNG, JPG ou WebP de até 8 MiB. Um PNG transparente é o melhor. Com fundo, o fundo em volta do personagem precisa ser liso.
+    validations:
+      required: true
+  - type: input
+    id: crop
+    attributes:
+      label: Recorte
+      description: Opcional. Se a imagem for uma prancha com vários desenhos, diga a caixa do personagem em pixels da imagem, como esquerda, topo, direita, base.
+      placeholder: 730, 35, 975, 272

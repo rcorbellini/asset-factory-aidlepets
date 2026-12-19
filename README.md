@@ -2,7 +2,7 @@
 
 Gerador de assets do projeto **asset-factory-aidlepets**.
 
-[**Pedir um asset no GitHub**](https://github.com/rcorbellini/asset-factory-aidlepets/issues/new?template=asset.yml) · [Operar a fila](docs/pedidos.md) · [Entregas](https://github.com/rcorbellini/asset-factory-aidlepets/releases)
+[**Pedir um asset no GitHub**](https://github.com/rcorbellini/asset-factory-aidlepets/issues/new/choose) · [Os três formulários](docs/pedidos.md) · [O que o CardLine carrega](docs/cardline.md) · [Entregas](https://github.com/rcorbellini/asset-factory-aidlepets/releases)
 
 Variações de sprites e cenários por imagem de referência, com geração local em série. Os perfis de exemplo leem arquivos do CardLine na pasta vizinha. O motor só conhece imagens, YAML e grafos JSON.
 
@@ -92,6 +92,10 @@ O arquivo scene.json referencia as camadas, os objetos e os pontos do percurso. 
 ## Peças animáveis e reexportação
 
 [Receita, gomos, estados, API e regeneração de uma peça](docs/cenas.md). Todo cenário gerado inclui a pasta bundle para o consumidor.
+
+## Personagem a partir de uma referência
+
+`uv run --frozen asset-character referencia.png --name golem-de-brasa --stage adulto --body golem --element brasa` recorta o personagem, reduz para o quadro nativo de 48 px com a paleta da referência e monta o kit dos 18 clipes do CardLine, com atlas de 384 px, manifesto e âncoras por quadro. Use `--crop esquerda,topo,direita,base` numa prancha. Roda sem GPU e confere o kit com `cardline_spec.check_kit` antes de entregar. Esta passada move o corpo inteiro. O contrato e as próximas etapas estão em [docs/cardline.md](docs/cardline.md).
 
 ## Atores articulados
 

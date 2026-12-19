@@ -18,6 +18,7 @@ import yaml
 from PIL import Image, ImageOps
 
 import asset_factory as af
+import cardline_spec as spec
 from actors import build_actor
 from modular import build_scene
 
@@ -25,19 +26,151 @@ REPO = "rcorbellini/asset-factory-aidlepets"
 OWNER = 151217
 ROOT = af.ROOT
 LIMIT = 8 * 1024 * 1024
-FORM_URL = f"https://github.com/{REPO}/issues/new?template=asset.yml"
+FORM_URL = f"https://github.com/{REPO}/issues/new/choose"
+# Cada formulário tem o seu prefixo no título. [Asset] é o formulário antigo, ainda aceito para reabrir pedidos.
+PREFIXES = ("[Personagem]", "[Cenário]", "[Peça]", "[Asset]")
+PIECES = {
+    "Item do rancho (32×32)": "item-rancho",
+    "Coisa do cenário (64×64)": "coisa-cenario",
+    "Monstrinho (28×28)": "monstrinho",
+    "Ícone de único (24×24)": "icone-unico",
+    "Ícone de equipamento (12×12)": "icone-equipamento",
+    "Comida (12×12)": "comida",
+    "Ícone de relíquia (12×12)": "icone-reliquia",
+}
+ELEMENTS = {
+    "Brasa": "brasa",
+    "Maré": "mare",
+    "Folha": "folha",
+    "Raio": "raio",
+    "Sombra": "sombra",
+    "Rocha": "rocha",
+}
+BODIES = {
+    "Bolota": "bolota",
+    "Bípede": "bipede",
+    "Quadrúpede": "quadrupede",
+    "Ave": "ave",
+    "Serpente": "serpente",
+    "Fantasma": "fantasma",
+    "Inseto": "inseto",
+    "Golem": "golem",
+    "Anfíbio": "anfibio",
+}
 REFERENCE = re.compile(
     r"https://(?:github\.com/user-attachments/assets/[0-9a-fA-F-]{36}|raw\.githubusercontent\.com/rcorbellini/asset-factory-aidlepets/(?:main|[a-f0-9]{40})/(?:art|examples)/[\w/-]+\.(?:png|jpeg|jpg|webp))(?=[\s)\"'<>]|$)"
 )
 
 
-def parse(body):
+def fields_of(body):
     fields = {}
     for item in re.split(r"(?m)^### ", body.replace("\r", ""))[1:]:
         key, _, value = item.partition("\n")
+        key = key.strip()
         if key in fields:
             raise ValueError("Campo repetido.")
         fields[key] = "" if value.strip() == "_No response_" else value.strip()
+    return fields
+
+
+def _seed(fields):
+    seed = fields.get("Seed") or "813"
+    if not re.fullmatch("[0-9]{1,15}", seed):
+        raise ValueError("Confira a seed: só números.")
+    return int(seed)
+
+
+def _reference(text, required=False):
+    urls = REFERENCE.findall(text)
+    if text and len(urls) != 1:
+        raise ValueError("Use uma única imagem anexada ao GitHub na referência.")
+    if required and not urls:
+        raise ValueError("Inclua a imagem de referência do personagem.")
+    return urls[0] if urls else None
+
+
+def parse(body):
+    """Lê qualquer um dos três formulários (e o antigo) e devolve só os campos que a geração usa."""
+    fields = fields_of(body)
+    if "Nome da espécie" in fields:
+        return parse_character(fields)
+    if "Tipo de peça" in fields:
+        return parse_piece(fields)
+    if "Cenário" in fields:
+        return parse_scene(fields)
+    if "Entrega" in fields:
+        return parse_legacy(fields)
+    raise ValueError("Use um dos formulários de pedido.")
+
+
+def parse_character(fields):
+    name = fields.get("Nome da espécie", "").strip().lower()
+    stage = fields.get("Fase", "").lower()
+    body = BODIES.get(fields.get("Corpo", ""))
+    element = ELEMENTS.get(fields.get("Elemento", ""))
+    if not re.fullmatch(r"[a-z][a-z0-9-]{1,39}", name):
+        raise ValueError(
+            "Confira o nome da espécie: letras minúsculas, números e hífen (ex.: golem-de-brasa)."
+        )
+    if stage not in spec.STAGES or not body or not element:
+        raise ValueError("Confira a fase, o corpo e o elemento.")
+    from character import parse_crop
+
+    return {
+        "mode": "personagem",
+        "name": name,
+        "stage": stage,
+        "body": body,
+        "element": element,
+        "crop": parse_crop(fields.get("Recorte", "")),
+        "url": _reference(fields.get("Referência", ""), required=True),
+        "seed": 0,
+        "count": 1,
+    }
+
+
+def parse_scene(fields):
+    profile = fields.get("Cenário", "").lower()
+    prompt = fields.get("Terreno", "")
+    if profile not in ("praia", "bosque"):
+        raise ValueError("Confira o cenário.")
+    if len(prompt) > 1200:
+        raise ValueError("Confira o terreno (até 1200 caracteres).")
+    return {
+        "mode": "cenario",
+        "profile": profile,
+        "prompt": prompt,
+        "seed": _seed(fields),
+        "count": 1,
+        "url": None,
+    }
+
+
+def parse_piece(fields):
+    kind = PIECES.get(fields.get("Tipo de peça", ""))
+    profile = fields.get("Estilo", "").lower()
+    prompt = fields.get("Descrição", "")
+    count = fields.get("Candidatos") or "1"
+    if not kind or profile not in ("praia", "bosque"):
+        raise ValueError("Confira o tipo de peça e o estilo.")
+    if count not in {"1", "2", "3", "4"} or len(prompt) > 1200:
+        raise ValueError("Confira candidatos e descrição (até 1200 caracteres).")
+    url = _reference(fields.get("Referência", ""))
+    if not (prompt or url):
+        raise ValueError("Inclua uma descrição ou uma referência.")
+    return {
+        "mode": "peca",
+        "kind": kind,
+        "profile": profile,
+        "prompt": prompt,
+        "seed": _seed(fields),
+        "count": int(count),
+        "url": url,
+    }
+
+
+def parse_legacy(fields):
+    """O formulário único de antes. Imagem vira peça sem medida, Cena modular vira cenário e Ator exporta o teste."""
     mode = fields.get("Entrega")
     profile = fields.get("Perfil", "").lower()
     if mode not in ("Imagem", "Cena modular", "Ator articulado") or profile not in (
@@ -46,31 +179,35 @@ def parse(body):
     ):
         raise ValueError("Confira a entrega e o perfil.")
     prompt = fields.get("Descrição", "")
-    seed = fields.get("Seed") or "813"
     count = fields.get("Candidatos") or "1"
-    if (
-        not re.fullmatch("[0-9]{1,15}", seed)
-        or count not in {"1", "2", "3", "4"}
-        or len(prompt) > 1200
-    ):
+    seed = _seed(fields)
+    if count not in {"1", "2", "3", "4"} or len(prompt) > 1200:
         raise ValueError("Confira seed, candidatos e descrição (até 1200 caracteres).")
     ref = fields.get("Referência", "")
-    urls = REFERENCE.findall(ref)
-    if ref and (len(urls) != 1 or mode != "Imagem"):
-        raise ValueError("Use uma imagem anexada ao GitHub apenas no modo Imagem.")
+    if ref and mode != "Imagem":
+        raise ValueError(
+            "Use o formulário Personagem para mandar uma referência de personagem."
+        )
+    url = _reference(ref)
     if mode == "Imagem" and not (prompt or ref):
         raise ValueError("Inclua uma descrição ou uma referência.")
     if mode != "Imagem" and count != "1":
         raise ValueError("Para cenas e atores use um candidato.")
     if mode == "Ator articulado" and prompt:
-        raise ValueError("Para exportar o ator de teste deixe a descrição em branco.")
+        raise ValueError("Use o formulário Personagem para pedir um personagem novo.")
+    kind = {
+        "Imagem": "peca",
+        "Cena modular": "cenario",
+        "Ator articulado": "ator-teste",
+    }[mode]
     return {
-        "mode": mode,
+        "mode": kind,
+        "kind": None,
         "profile": profile,
-        "seed": int(seed),
-        "count": int(count),
         "prompt": prompt,
-        "url": urls[0] if urls else None,
+        "seed": seed,
+        "count": int(count),
+        "url": url,
     }
 
 
@@ -159,11 +296,25 @@ def cutout(image):
 
 
 def generate(job, stage):
-    profile = job["profile"]
-    if job["mode"] == "Ator articulado":
+    if job["mode"] == "ator-teste":
         return build_actor(ROOT / "actors/crab.yaml", ROOT / "runs"), "preview.gif"
+    if job["mode"] == "personagem":
+        from character import build_character
+
+        image = download(job["url"])
+        folder = build_character(
+            image,
+            job["name"],
+            job["stage"],
+            job["body"],
+            job["element"],
+            job["crop"],
+            ROOT / "runs",
+        )
+        return folder, "preview.gif"
+    profile = job["profile"]
     with comfy():
-        if job["mode"] == "Cena modular":
+        if job["mode"] == "cenario":
             path = ROOT / "scenes" / (profile + ".yaml")
             recipe = yaml.safe_load(path.read_text())
             for key in ("guide", "profile"):
@@ -211,12 +362,21 @@ def generate(job, stage):
             job["count"],
             output=ROOT / "runs",
         )
-        if not transparent:
-            for n in range(job["seed"], job["seed"] + job["count"]):
-                with Image.open(folder / str(n) / "native.png") as native:
-                    piece = cutout(native)
-                    if piece is not None:
-                        piece.save(folder / str(n) / "cutout.png")
+        for n in range(job["seed"], job["seed"] + job["count"]):
+            with Image.open(folder / str(n) / "native.png") as native:
+                piece = native.convert("RGBA") if transparent else cutout(native)
+            if piece is None:
+                continue
+            if not transparent:
+                piece.save(folder / str(n) / "cutout.png")
+            if job.get("kind"):
+                # A peça na medida do CardLine, pronta para a pasta do jogo.
+                from character import fit_piece
+
+                fitted = fit_piece(piece, job["kind"])
+                if spec.check_piece(fitted, job["kind"]):
+                    raise RuntimeError("A peça não passou na conferência.")
+                fitted.save(folder / str(n) / f"{job['kind']}.png")
         if not job["url"]:
             af.sheet(
                 [
@@ -245,7 +405,7 @@ def package(folder, job, stage):
                 env.pop("system", None)
                 env.pop("device", None)
                 out.writestr(str(rel), json.dumps(meta, indent=2))
-            elif path.suffix in {".png", ".gif", ".json", ".yaml"}:
+            elif path.suffix in {".png", ".gif", ".json", ".yaml", ".md"}:
                 out.write(path, rel)
     return target
 
@@ -265,7 +425,7 @@ def allowed(issue):
         issue.get("user", {}).get("id") == OWNER
         and issue.get("state") == "open"
         and "pull_request" not in issue
-        and issue.get("title", "").startswith("[Asset]")
+        and issue.get("title", "").startswith(PREFIXES)
     )
 
 
@@ -336,7 +496,9 @@ def process(issue):
         note = (
             str(exc)
             if type(exc) is ValueError
-            and str(exc).startswith(("Use ", "Para ", "Confira ", "Inclua "))
+            and str(exc).startswith(
+                ("Use ", "Para ", "Confira ", "Inclua ", "Não achei ")
+            )
             else "Confira o formulário e o serviço local."
         )
         comment(

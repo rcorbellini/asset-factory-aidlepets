@@ -1,12 +1,22 @@
 # Pedir e receber assets pelo GitHub
 
-Abra [Pedir um asset](https://github.com/rcorbellini/asset-factory-aidlepets/issues/new?template=asset.yml), mantenha o início `[Asset]` no título e envie. O formulário, as imagens de referência e os resultados são públicos. Não anexe dados pessoais, material confidencial ou arte que não possa redistribuir.
+Abra [um pedido novo](https://github.com/rcorbellini/asset-factory-aidlepets/issues/new/choose) e escolha o formulário. Cada um tem só os campos que a geração usa. Mantenha o prefixo do título. O formulário, as imagens de referência e os resultados são públicos. Não anexe dados pessoais, material confidencial ou arte que não possa redistribuir.
 
-- **Imagem** gera de um a quatro candidatos com seeds consecutivas. Só com texto usa o grafo text2img-v1. Com referência usa img2img-v1. Cole uma imagem no campo Referência ou use a URL raw deste projeto em art ou examples. Use PNG, JPEG ou WebP estático de até 8 MiB e 12 megapixels. A grade é de 128 × 128, com ampliação de 3× sem interpolação. O alfa de um PNG transparente condiciona a silhueta. Se a borda for uniforme o ZIP também inclui cutout.png com alfa. Confira a silhueta antes de usar. Fundos complexos exigem recorte posterior. Descreva uma peça por pedido, preferencialmente em inglês para o modelo local.
-- **Cena modular** refaz Praia ou Bosque com um candidato. O texto opcional orienta o terreno. A composição, as máscaras e os objetos vêm da receita versionada. O ZIP contém bundle, prévia e partes. Uma composição inédita precisa de nova receita.
-- **Ator articulado** exporta a receita do caranguejo com um candidato, sem texto ou referência. Perfil e seed não alteram o desenho. Para outro personagem, prepare a arte conforme a skill ator-modular.
+| Formulário | Para quê | Campos | O que volta |
+|---|---|---|---|
+| **Personagem** `[Personagem]` | Um bichinho, monstro ou chefão a partir de uma imagem | nome da espécie, fase, corpo, elemento, referência e, numa prancha, o recorte | o kit no formato do CardLine: manifesto, atlas dos 18 clipes, quadro de 48×48, prévia e relatório |
+| **Cenário** `[Cenário]` | Refazer a Praia ou o Bosque | cenário, terreno opcional e seed | o pacote bundle, a prévia e as partes |
+| **Peça avulsa** `[Peça]` | Um item, ícone, comida, monstrinho ou objeto | tipo, estilo, descrição e referência (uma das duas ou ambas), seed e candidatos | cada candidato na medida do tipo, com transparência e o pé na linha do jogo |
 
-A abertura ou reabertura de uma issue do dono dispara o Actions. A etapa na nuvem termina quando adiciona asset-fila. O serviço local procura um pedido a cada 45 segundos, inicia o ComfyUI sob demanda e o fecha se ele mesmo iniciou. Acompanhe asset-gerando e depois asset-pronto ou asset-erro. A entrega aparece em comentário com a prévia e o ZIP de uma release própria. O histórico de rodadas completas fica em runs. Para corrigir um pedido, edite o corpo preservando os títulos, feche e reabra. Faça isso após terminar a execução anterior. Remover a issue não apaga uma release.
+As medidas e o caminho da referência até o kit estão em [docs/cardline.md](cardline.md).
+
+- **Personagem** não usa a GPU. A referência é obrigatória. Um PNG transparente é o melhor. Com fundo, o fundo em volta do personagem precisa ser liso. Numa prancha com vários desenhos, informe a caixa do personagem como esquerda, topo, direita, base, em pixels da imagem. Cada fase pede uma referência e um pedido. Esta primeira passada move o corpo inteiro. Os membros, os olhos, o segundo elemento, os chapéus e o equipamento ainda ficam para a etapa do rig.
+- **Cenário** usa um candidato. A composição, as máscaras e os objetos vêm da receita versionada. Um cenário novo precisa de receita própria.
+- **Peça avulsa** gera de um a quatro candidatos com seeds consecutivas. Só com texto usa o grafo text2img-v1. Com referência usa img2img-v1. Use PNG, JPEG ou WebP estático de até 8 MiB e 12 megapixels, ou a URL raw deste projeto em art ou examples. A geração acontece na grade de 128 × 128 e depois a peça vai para a medida do tipo. Descreva uma peça por pedido, preferencialmente em inglês.
+
+Os pedidos antigos com `[Asset]` ainda rodam ao serem reabertos. O modo Ator articulado do formulário antigo exporta só o caranguejo de teste. Para um personagem novo, use o formulário Personagem.
+
+A abertura ou reabertura de uma issue do dono dispara o Actions. A etapa na nuvem termina quando adiciona asset-fila. O serviço local procura um pedido a cada 45 segundos e inicia o ComfyUI sob demanda, só para cenário e peça. Ele fecha o ComfyUI se ele mesmo o iniciou. Acompanhe asset-gerando e depois asset-pronto ou asset-erro. A entrega aparece em comentário com a prévia e o ZIP de uma release própria. O histórico de rodadas completas fica em runs. Para corrigir um pedido, edite o corpo preservando os títulos, feche e reabra. Faça isso após terminar a execução anterior. Remover a issue não apaga uma release.
 
 ## Operação no Ubuntu
 

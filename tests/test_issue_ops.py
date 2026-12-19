@@ -46,12 +46,134 @@ def test_form():
         == URL
     )
     assert ops.parse(BODY.replace("_No response_", f"![Image]({URL})"))["url"] == URL
+    assert ops.parse(BODY)["mode"] == "peca"
+
+
+def labels(name):
+    form = yaml.safe_load((ops.ROOT / ".github/ISSUE_TEMPLATE" / name).read_text())
+    return form, [
+        x["attributes"]["label"] for x in form["body"] if x["type"] != "markdown"
+    ]
+
+
+def test_each_template_matches_its_parser():
+    character, fields = labels("1-personagem.yml")
+    assert character["title"].strip() in ops.PREFIXES
+    assert fields == [
+        "Nome da espécie",
+        "Fase",
+        "Corpo",
+        "Elemento",
+        "Referência",
+        "Recorte",
+    ]
+    scene, fields = labels("2-cenario.yml")
+    assert scene["title"].strip() in ops.PREFIXES and fields == [
+        "Cenário",
+        "Terreno",
+        "Seed",
+    ]
+    piece, fields = labels("3-peca.yml")
+    assert piece["title"].strip() in ops.PREFIXES
+    assert fields == [
+        "Tipo de peça",
+        "Estilo",
+        "Descrição",
+        "Referência",
+        "Seed",
+        "Candidatos",
+    ]
+    kinds = next(x for x in piece["body"] if x.get("id") == "kind")["attributes"][
+        "options"
+    ]
+    assert [ops.PIECES[k] for k in kinds] == list(ops.spec.PIECES)
+    bodies = next(x for x in character["body"] if x.get("id") == "body")["attributes"][
+        "options"
+    ]
+    assert tuple(ops.BODIES[b] for b in bodies) == ops.spec.BODIES
+    elements = next(x for x in character["body"] if x.get("id") == "element")[
+        "attributes"
+    ]["options"]
+    assert tuple(ops.ELEMENTS[e] for e in elements) == ops.spec.ELEMENTS
+
+
+CHARACTER = f"""### Nome da espécie
+
+golem-de-brasa
+
+### Fase
+
+Adulto
+
+### Corpo
+
+Golem
+
+### Elemento
+
+Brasa
+
+### Referência
+
+![golem]({URL})
+
+### Recorte
+
+730, 35, 975, 272
+"""
+
+
+def test_character_form():
+    job = ops.parse(CHARACTER)
+    assert job == {
+        "mode": "personagem",
+        "name": "golem-de-brasa",
+        "stage": "adulto",
+        "body": "golem",
+        "element": "brasa",
+        "crop": (730, 35, 975, 272),
+        "url": URL,
+        "seed": 0,
+        "count": 1,
+    }
     assert (
-        yaml.safe_load((ops.ROOT / ".github/ISSUE_TEMPLATE/asset.yml").read_text())[
-            "body"
-        ][1]["attributes"]["label"]
-        == "Entrega"
+        ops.parse(CHARACTER.replace("730, 35, 975, 272", "_No response_"))["crop"]
+        is None
     )
+
+
+@pytest.mark.parametrize(
+    "body",
+    [
+        CHARACTER.replace(f"![golem]({URL})", "_No response_"),
+        CHARACTER.replace("golem-de-brasa", "Golem de Brasa"),
+        CHARACTER.replace("Golem\n", "Dragão\n"),
+        CHARACTER.replace("730, 35, 975, 272", "730, 35"),
+    ],
+)
+def test_invalid_character_form(body):
+    with pytest.raises(ValueError):
+        ops.parse(body)
+
+
+def test_scene_and_piece_forms():
+    scene = ops.parse(
+        "### Cenário\n\nBosque\n\n### Terreno\n\n_No response_\n\n### Seed\n\n722\n"
+    )
+    assert (scene["mode"], scene["profile"], scene["seed"]) == (
+        "cenario",
+        "bosque",
+        722,
+    )
+    piece = ops.parse(
+        "### Tipo de peça\n\nComida (12×12)\n\n### Estilo\n\nPraia\n\n### Descrição\n\na red apple\n\n"
+        "### Referência\n\n_No response_\n\n### Seed\n\n9\n\n### Candidatos\n\n2\n"
+    )
+    assert (piece["mode"], piece["kind"], piece["count"]) == ("peca", "comida", 2)
+    with pytest.raises(ValueError):
+        ops.parse(
+            "### Tipo de peça\n\nEspada\n\n### Estilo\n\nPraia\n\n### Descrição\n\nx\n"
+        )
 
 
 @pytest.mark.parametrize(
@@ -73,6 +195,9 @@ def test_invalid_form(body):
 def test_access():
     issue = {"user": {"id": ops.OWNER}, "state": "open", "title": "[Asset] teste"}
     assert ops.allowed(issue)
+    for prefix in ("[Personagem] golem", "[Cenário] praia", "[Peça] concha"):
+        assert ops.allowed(dict(issue, title=prefix))
+    assert not ops.allowed(dict(issue, title="Ideia solta"))
     assert not ops.allowed(dict(issue, user={"id": 123}))
     assert not ops.allowed(dict(issue, pull_request={}))
     assert not ops.allowed(dict(issue, state="closed"))
