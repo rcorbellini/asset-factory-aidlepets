@@ -10,8 +10,12 @@ jobs:
       github.repository == 'rcorbellini/asset-factory-aidlepets' &&
       github.event.issue.user.id == 151217 &&
       github.actor == github.repository_owner &&
-      startsWith(github.event.issue.title, '[Asset]') &&
-      contains(github.event.issue.body, '### Entrega')
+      (
+        (startsWith(github.event.issue.title, '[Personagem]') && contains(github.event.issue.body, '### Nome da espécie')) ||
+        (startsWith(github.event.issue.title, '[Cenário]') && contains(github.event.issue.body, '### Cenário')) ||
+        (startsWith(github.event.issue.title, '[Peça]') && contains(github.event.issue.body, '### Tipo de peça')) ||
+        (startsWith(github.event.issue.title, '[Asset]') && contains(github.event.issue.body, '### Entrega'))
+      )
     runs-on: ubuntu-latest
     timeout-minutes: 2
     steps:

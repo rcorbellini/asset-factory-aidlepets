@@ -1,0 +1,57 @@
+name: Peça avulsa
+description: Gere um item, ícone, comida, monstrinho ou objeto do cenário já na medida que o CardLine usa.
+title: "[Peça] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **O que sai:** de um a quatro candidatos. Cada um traz o PNG na medida do tipo escolhido, com transparência e o pé na linha do jogo, além da versão ampliada para conferir.
+
+        Descreva uma peça por pedido, de preferência em inglês. **Pedido público.** Use só referências que possa publicar.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Tipo de peça
+      description: A medida vem da tabela de medidas do CardLine.
+      options:
+        - Item do rancho (32×32)
+        - Coisa do cenário (64×64)
+        - Monstrinho (28×28)
+        - Ícone de único (24×24)
+        - Ícone de equipamento (12×12)
+        - Comida (12×12)
+        - Ícone de relíquia (12×12)
+      default: 0
+    validations:
+      required: true
+  - type: dropdown
+    id: style
+    attributes:
+      label: Estilo
+      description: A família de cores da peça.
+      options: [Praia, Bosque]
+      default: 0
+    validations:
+      required: true
+  - type: textarea
+    id: prompt
+    attributes:
+      label: Descrição
+      description: Preencha a descrição, a referência ou as duas.
+      placeholder: A single pink seashell with golden ridges, centered, top-down pixel art
+  - type: textarea
+    id: image
+    attributes:
+      label: Referência
+      description: Opcional. Arraste um PNG, JPG ou WebP de até 8 MiB, ou use uma URL raw de art ou examples deste projeto.
+  - type: input
+    id: seed
+    attributes:
+      label: Seed
+      value: "813"
+  - type: dropdown
+    id: count
+    attributes:
+      label: Candidatos
+      options: ["1", "2", "3", "4"]
+      default: 0
