@@ -1,17 +1,17 @@
 name: Cenário novo a partir de uma referência
-description: Mande a pintura de um lugar novo vista de cima e receba a receita, a guia e o primeiro pacote no padrão da Praia e do Bosque.
+description: Descreva um lugar novo e mande uma referência de composição. A fábrica repinta no estilo da Praia e do Bosque e monta a receita e o primeiro pacote.
 title: "[Cenário novo] "
 body:
   - type: markdown
     attributes:
       value: |
-        **A referência** é uma pintura do lugar vista de cima, sem interface, sem personagens e com o miolo aberto para a luta, como `art/praia/enseada.png` e `art/bosque/clareira.png`. Uma captura do jogo não serve, porque traz botões, barras e bichinhos.
+        **Como funciona:** a GPU repinta a referência inteira com a descrição e o estilo da família da Praia e do Bosque. A pintura nova vira a guia, a fábrica escreve o rascunho da receita (terreno, anel das bordas, peças soltas, partida e percurso) e depois gera o terreno e as peças e monta o pacote bundle.
 
-        **O que sai:** a guia de 376 × 600, o perfil, a receita em `scenes/NOME.yaml` com o terreno, o anel das bordas, as peças soltas do miolo, o ponto de partida e o percurso, e uma prévia marcada para conferir. Depois a GPU gera o terreno e as peças e monta o pacote bundle, como no formulário Cenário.
+        **A referência dá a composição:** onde fica o chão aberto, as bordas, a água. Uma pintura vista de cima, sem interface e sem personagens, funciona melhor. Quanto mais você deixar mudar, mais o resultado segue a descrição e menos a referência.
 
-        **É um rascunho.** A fábrica acha as peças pela cor e pela textura e dá nomes genéricos (peca1, peca2…). Revise a prévia marcada, renomeie as peças, ajuste os prompts e versione a receita para o cenário entrar no formulário Cenário. Veja [docs/cenas.md](https://github.com/rcorbellini/asset-factory-aidlepets/blob/main/docs/cenas.md#receita-a-partir-de-uma-refer%C3%AAncia).
+        **O modelo do PC é o SD 1.5 com uma LoRA de pixel art.** Ele entende palavras-chave, não instruções longas, e não planeja a composição sozinho. Comece a descrição pelo que mais importa. Itens que começam com "No" ou "Sem" viram o prompt negativo.
 
-        **Pedido público.** Use só arte que possa publicar.
+        **É um rascunho.** As peças vêm com nomes genéricos (peca1, peca2…). Revise a prévia marcada antes de versionar a receita. **Pedido público.** Use só arte que possa publicar.
   - type: input
     id: name
     attributes:
@@ -21,11 +21,11 @@ body:
     validations:
       required: true
   - type: textarea
-    id: style
+    id: brief
     attributes:
-      label: Estilo
-      description: A direção de arte do lugar em uma ou duas frases, de preferência em inglês. Entra no perfil e nos prompts.
-      placeholder: snowy mountain peak, packed white snow, dark teal snow-capped pines, icy blue crystals, grey granite rocks, cold morning light
+      label: Descrição
+      description: O lugar, em inglês, do mais importante para o menos importante. Até 4000 caracteres.
+      placeholder: snowy alpine mountain clearing, open snowy center, snow-covered pine trees around the edges, grey granite rocks, partially frozen turquoise stream on the right edge, cold daylight from the upper left
     validations:
       required: true
   - type: textarea
@@ -35,9 +35,22 @@ body:
       description: Arraste um PNG, JPG ou WebP de até 8 MiB. A fábrica recorta pelo meio na proporção 376 × 600.
     validations:
       required: true
+  - type: dropdown
+    id: change
+    attributes:
+      label: Quanto mudar
+      description: Quanto a repintura pode se afastar da referência.
+      options:
+        - "Nenhuma: usa a pintura como está"
+        - "Pouco: troca o acabamento e mantém o desenho"
+        - "Médio: redesenha mantendo a composição"
+        - "Muito: usa a referência só como composição"
+      default: 2
+    validations:
+      required: true
   - type: input
     id: seed
     attributes:
       label: Seed
-      description: A mesma seed refaz o mesmo pacote a partir da mesma receita.
+      description: Outra seed dá outra repintura com a mesma descrição.
       value: "813"
