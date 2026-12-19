@@ -73,7 +73,7 @@ def test_each_template_matches_its_parser():
         "Terreno",
         "Seed",
     ]
-    piece, fields = labels("3-peca.yml")
+    piece, fields = labels("4-peca.yml")
     assert piece["title"].strip() in ops.PREFIXES
     assert fields == [
         "Tipo de peça",
@@ -286,7 +286,7 @@ class Shell:
 
 
 def test_update_form_and_template():
-    form, fields = labels("4-atualizar.yml")
+    form, fields = labels("5-atualizar.yml")
     assert form["title"].startswith("[Atualizar]") and fields == ["Commit esperado"]
     assert ops.parse("### Commit esperado\n\n_No response_\n")["mode"] == "atualizar"
     assert ops.parse("### Commit esperado\n\nDE79F1C\n")["expected"] == "de79f1c"
@@ -337,3 +337,26 @@ def test_update_rolls_back_when_the_tests_fail(monkeypatch):
 def test_update_says_when_nothing_changed(monkeypatch):
     monkeypatch.setattr(ops, "_uv", lambda: "uv")
     assert "Já estava" in ops.update_factory(run=Shell(new="a" * 40))
+
+
+def test_new_scene_form():
+    form, fields = labels("3-cenario-novo.yml")
+    assert form["title"].strip() in ops.PREFIXES and fields == [
+        "Nome do cenário",
+        "Estilo",
+        "Referência",
+        "Seed",
+    ]
+    body = (
+        "### Nome do cenário\n\npico-neve\n\n### Estilo\n\nsnowy mountain peak with pines\n\n"
+        f"### Referência\n\n![pico]({URL})\n\n### Seed\n\n813\n"
+    )
+    job = ops.parse(body)
+    assert (job["mode"], job["name"], job["url"]) == ("cenario-novo", "pico-neve", URL)
+    for bad in (
+        body.replace("pico-neve", "praia"),
+        body.replace(f"![pico]({URL})", "_No response_"),
+        body.replace("snowy mountain peak with pines", "neve"),
+    ):
+        with pytest.raises(ValueError):
+            ops.parse(bad)

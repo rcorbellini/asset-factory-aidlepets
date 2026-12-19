@@ -93,6 +93,10 @@ O arquivo scene.json referencia as camadas, os objetos e os pontos do percurso. 
 
 [Receita, gomos, estados, API e regeneração de uma peça](docs/cenas.md). Todo cenário gerado inclui a pasta bundle para o consumidor.
 
+## Cenário a partir de uma referência
+
+`uv run --frozen asset-scene-draft pintura.png --name pico-neve --style "..."` monta, sem GPU, a guia, o perfil e o rascunho da receita de um lugar novo no padrão da Praia e do Bosque, com uma prévia marcada para revisar. Veja [docs/cenas.md](docs/cenas.md#receita-a-partir-de-uma-referência).
+
 ## Personagem a partir de uma referência
 
 `uv run --frozen asset-character referencia.png --name golem-de-brasa --stage adulto --body golem --element brasa` recorta o personagem, reduz para o quadro nativo de 48 px com a paleta da referência e monta o kit dos 18 clipes do CardLine, com atlas de 384 px, manifesto e âncoras por quadro. Use `--crop esquerda,topo,direita,base` numa prancha. Roda sem GPU e confere o kit com `cardline_spec.check_kit` antes de entregar. Esta passada move o corpo inteiro. O contrato e as próximas etapas estão em [docs/cardline.md](docs/cardline.md).
