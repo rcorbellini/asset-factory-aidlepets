@@ -37,6 +37,25 @@ Duplique scenes/bosque.yaml e o perfil correspondente. Dê nomes estáveis às p
 - rim e backfill cobrem só elementos distantes. Confira a cena removendo um objeto por vez. Para poços, água e espuma defina water e a caixa falls. Sem água, omita ambas. Se necessário, em contacts defina o papel e o ponto atingível da margem. A máscara walkable deixa branco o chão transitável e preto o obstáculo fixo. O consumidor acrescenta as colisões dos objetos.
 - Defina spawn e route para provar a travessia. Um ponto consecutivo repetido tenta colher. Use o exemplo de teste da clareira para conferir a ordem e as máscaras. Ajuste a cena à grade de cada consumidor antes de importar.
 
+## Receita a partir de uma referência
+
+Para um lugar novo no padrão da Praia e do Bosque, comece por uma pintura vista de cima, sem interface, sem personagens e com o miolo aberto. A Enseada e a Clareira foram pintadas com ImageGen e guardadas em art/. Uma captura do jogo não serve, porque os botões, as barras e os bichinhos viram peças.
+
+```bash
+uv run --frozen asset-scene-draft art/pico/referencia.png --name pico-neve --style "snowy mountain peak, packed white snow, dark teal snow-capped pines, grey granite rocks"
+```
+
+O rascunho, sem GPU, recorta a pintura pelo meio na proporção 376 × 600 e reduz para a guia com até 64 cores. A cor e a textura do miolo definem o chão. A maior mancha de chão vira a área andável, e o resto vira o anel das bordas, no mesmo formato das receitas aprovadas. As manchas soltas dentro da área andável viram peças, até oito, com contorno, pé, raio e copa quando são altas. Variações do próprio chão ficam de fora. O terreno é o maior trecho limpo na proporção da guia. O ponto de partida fica no ponto mais livre do miolo, e o percurso dá uma volta em chão livre.
+
+A pasta runs/rascunhos/NOME guarda art/NOME/referencia.png e guia.png, profiles/NOME.yaml, scenes/NOME.yaml e NOME-marcado.png. A prévia marcada mostra o anel em vermelho, as peças em verde com o pé e o percurso em amarelo. Revise nela:
+
+- Peças que são só desenho do chão, como manchas de flores, saem da receita e de instances.
+- Peças que encostam na borda ficam no anel, que é decoração fixa. Uma árvore da borda que precisa de profundidade ou vento ganha contorno à mão, como o coqueiro da Praia.
+- Cada peça ganha um nome estável e um prompt próprio. Árvores recebem centers em animation.
+- Água e cascata, quando houver, recebem water, falls e contacts à mão.
+
+Com --install, a fábrica copia art/, profiles/ e scenes/ para o repositório sem sobrescrever nada. Depois rode build-scene com a receita, confira em movimento e, quando aprovar, acrescente o nome no formulário Cenário. O formulário Cenário novo faz o rascunho e o primeiro build-scene pelo GitHub e entrega os dois no ZIP.
+
 ## Entrega
 
 Cada build-scene e remake cria bundle/bundle.json no formato 1 e PNGs com nomes estáveis e SHA-256. Os arquivos separam layers, assets com parts e instances. Cada parte declara file, at, pivot, amplitude, period, phase e role. A posição é relativa à origem da peça, ou do campo para uma camada. O registro stream aponta para uma sequência uniforme. A máscara de colisão, os contatos e os quadros não dependem do personagem de demonstração.

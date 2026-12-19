@@ -1,5 +1,5 @@
 name: Cenário modular
-description: Refaça a Praia ou o Bosque e receba o pacote bundle com terreno, camadas, peças e colisão para o CardLine.
+description: Refaça um cenário que já tem receita aprovada e receba o pacote bundle com terreno, camadas, peças e colisão para o CardLine.
 title: "[Cenário] "
 body:
   - type: markdown
@@ -7,7 +7,7 @@ body:
       value: |
         **O que sai:** a pasta `bundle/` (bundle.json no formato 1 e os PNGs com nomes estáveis), a prévia e as partes. No CardLine, importe com `scripts/import_scene.py`.
 
-        A composição, as máscaras e os objetos vêm da receita versionada de cada cenário. Um cenário novo ainda precisa de receita própria, feita à mão com a skill cena-modular.
+        A composição, as máscaras e os objetos vêm da receita versionada de cada cenário. Para um lugar novo, use o formulário Cenário novo.
   - type: dropdown
     id: scene
     attributes:

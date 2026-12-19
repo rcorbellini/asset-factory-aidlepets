@@ -3,6 +3,7 @@
 import io
 import json
 import re
+import shutil
 import subprocess
 import tempfile
 import time
@@ -28,7 +29,14 @@ ROOT = af.ROOT
 LIMIT = 8 * 1024 * 1024
 FORM_URL = f"https://github.com/{REPO}/issues/new/choose"
 # Cada formulário tem o seu prefixo no título. [Asset] é o formulário antigo, ainda aceito para reabrir pedidos.
-PREFIXES = ("[Personagem]", "[Cenário]", "[Peça]", "[Atualizar]", "[Asset]")
+PREFIXES = (
+    "[Personagem]",
+    "[Cenário novo]",
+    "[Cenário]",
+    "[Peça]",
+    "[Atualizar]",
+    "[Asset]",
+)
 PIECES = {
     "Item do rancho (32×32)": "item-rancho",
     "Coisa do cenário (64×64)": "coisa-cenario",
@@ -85,7 +93,7 @@ def _reference(text, required=False):
     if text and len(urls) != 1:
         raise ValueError("Use uma única imagem anexada ao GitHub na referência.")
     if required and not urls:
-        raise ValueError("Inclua a imagem de referência do personagem.")
+        raise ValueError("Inclua a imagem de referência.")
     return urls[0] if urls else None
 
 
@@ -94,6 +102,8 @@ def parse(body):
     fields = fields_of(body)
     if "Nome da espécie" in fields:
         return parse_character(fields)
+    if "Nome do cenário" in fields:
+        return parse_new_scene(fields)
     if "Tipo de peça" in fields:
         return parse_piece(fields)
     if "Cenário" in fields:
@@ -142,10 +152,36 @@ def parse_character(fields):
     }
 
 
+def parse_new_scene(fields):
+    name = fields.get("Nome do cenário", "").strip().lower()
+    style = " ".join(fields.get("Estilo", "").split())
+    if not re.fullmatch(r"[a-z][a-z0-9-]{1,30}", name):
+        raise ValueError(
+            "Confira o nome do cenário: letras minúsculas, números e hífen (ex.: pico-neve)."
+        )
+    if (ROOT / "scenes" / f"{name}.yaml").exists():
+        raise ValueError(
+            "Use outro nome: já existe uma receita com esse nome. Para refazê-la, use o formulário Cenário."
+        )
+    if not 10 <= len(style) <= 600:
+        raise ValueError(
+            "Confira o estilo: descreva a direção de arte do lugar em uma ou duas frases."
+        )
+    return {
+        "mode": "cenario-novo",
+        "name": name,
+        "style": style,
+        "seed": _seed(fields),
+        "count": 1,
+        "url": _reference(fields.get("Referência", ""), required=True),
+    }
+
+
 def parse_scene(fields):
-    profile = fields.get("Cenário", "").lower()
+    # Qualquer receita versionada em scenes/ vale; o formulário lista as que já foram aprovadas.
+    profile = "-".join(fields.get("Cenário", "").lower().split())
     prompt = fields.get("Terreno", "")
-    if profile not in ("praia", "bosque"):
+    if not re.fullmatch(r"[a-z][a-z0-9-]{1,30}", profile) or not (ROOT / "scenes" / f"{profile}.yaml").exists():
         raise ValueError("Confira o cenário.")
     if len(prompt) > 1200:
         raise ValueError("Confira o terreno (até 1200 caracteres).")
@@ -325,6 +361,19 @@ def generate(job, stage):
             ROOT / "runs",
         )
         return folder, "preview.gif"
+    if job["mode"] == "cenario-novo":
+        from scene_draft import draft_scene
+
+        draft = stage / "rascunho"
+        draft_scene(download(job["url"]), job["name"], job["style"], draft)
+        shutil.copytree(ROOT / "workflows", draft / "workflows")
+        with comfy():
+            folder = build_scene(
+                draft / "scenes" / f"{job['name']}.yaml", job["seed"], ROOT / "runs"
+            )
+        shutil.rmtree(draft / "workflows")
+        shutil.copytree(draft, folder / "rascunho")
+        return folder, "preview.png"
     profile = job["profile"]
     with comfy():
         if job["mode"] == "cenario":
@@ -428,8 +477,6 @@ class UpdateRefused(ValueError):
 
 
 def _uv():
-    import shutil
-
     for candidate in (
         shutil.which("uv"),
         Path.home() / ".local/bin/uv",
