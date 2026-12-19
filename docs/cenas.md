@@ -37,6 +37,18 @@ Duplique scenes/bosque.yaml e o perfil correspondente. Dê nomes estáveis às p
 - rim e backfill cobrem só elementos distantes. Confira a cena removendo um objeto por vez. Para poços, água e espuma defina water e a caixa falls. Sem água, omita ambas. Se necessário, em contacts defina o papel e o ponto atingível da margem. A máscara walkable deixa branco o chão transitável e preto o obstáculo fixo. O consumidor acrescenta as colisões dos objetos.
 - Defina spawn e route para provar a travessia. Um ponto consecutivo repetido tenta colher. Use o exemplo de teste da clareira para conferir a ordem e as máscaras. Ajuste a cena à grade de cada consumidor antes de importar.
 
+## Montagem com as peças do Bosque
+
+O Bosque ficou bom porque a guia veio de um gerador de imagem forte (ImageGen), e o SD 1.5 do PC só retocou com denoise 0,2. Sozinho, o SD 1.5 com a LoRA de pixel art não chega nesse nível partindo de uma estrutura do Blender: com pouca repintura ele copia as formas simples, com muita perde o conteúdo (issues #21, #24 e #25).
+
+`uv run --frozen asset-kit layouts/pico-neve.yaml` monta o cenário com os próprios pixels de examples/bosque: os três pinheiros, as pedras, o arbusto de bagas, a textura do chão, o riacho, o lago e as flores. Para a neve, cada peça vai para uma paleta fria: a folhagem em verde-azulado com neve na borda de cima de cada camada, mais forte do lado da luz, as pedras com capa de neve, o arbusto vira azevinho com as bagas vermelhas, o chão vira neve com os mesmos desenhos da grama e o riacho vira gelo turquesa. A silhueta e o pontilhado de cada peça ficam iguais.
+
+O layout dá a clareira, as bordas, o lado da água e os objetos soltos. A borda é baked em rim.png: mata fechada longe da clareira, tufos soltos perto dela, sombra azul entre as árvores e o alto mais escuro, como a profundidade do Bosque. Os objetos da clareira saem separados, com copa e base, e o pacote passa pelo bundle.export, igual ao do Bosque. A pasta traz NOME-comparacao.png com o Bosque à esquerda e o cenário novo à direita, na mesma escala.
+
+Limites: só chão de neve ou grama e água à direita, à esquerda ou sem água, porque o riacho é o do Bosque. O cristal e o penhasco usam a pedra até ganharem peça própria. A variedade é a das peças do Bosque; para mais tipos, a peça nova entra em examples/bosque e no PIECES do kitbash.py.
+
+Pelo GitHub, o pedido Cenário 3D faz isso com o acabamento **Peças do Bosque**, que é o padrão e não usa a GPU.
+
 ## Estrutura no Blender
 
 **Pelo GitHub, sem terminal:** abra um pedido **Instalar** uma vez, depois **Cenário 3D** com o layout e a descrição, e por fim **Escolher pintura** com a seed que você preferir. Os comandos abaixo são o mesmo caminho na máquina da GPU. Veja [docs/pedidos.md](pedidos.md).

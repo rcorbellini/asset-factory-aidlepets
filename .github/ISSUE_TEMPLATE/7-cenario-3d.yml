@@ -5,7 +5,9 @@ body:
   - type: markdown
     attributes:
       value: |
-        **Como funciona:** o Blender monta a estrutura vista de cima, com a mesma câmera de sempre, e exporta profundidade, contornos e uma máscara por objeto. Depois o SD 1.5 pinta essa estrutura, preso por dois ControlNets, e devolve uma folha com as pinturas candidatas, cada uma com a sua seed. A receita do cenário sai das máscaras, então vale para qualquer pintura.
+        **Dois acabamentos.** **Peças do Bosque** monta o cenário com os próprios pixels do Bosque, recoloridos para a neve, e devolve o pacote do jogo e a comparação lado a lado com o Bosque. **Pintura com IA** é o caminho abaixo.
+
+        **Pintura com IA:** o Blender monta a estrutura vista de cima, com a mesma câmera de sempre, e exporta profundidade, contornos e uma máscara por objeto. Depois o SD 1.5 pinta essa estrutura, preso por dois ControlNets, e devolve uma folha com as pinturas candidatas, cada uma com a sua seed. A receita do cenário sai das máscaras, então vale para qualquer pintura.
 
         **Para usar uma pintura,** abra depois um pedido **Escolher pintura** com o número desta issue e a seed. Ele monta o pacote bundle.
 
@@ -28,6 +30,18 @@ body:
       options:
         - "Nenhum: monto pelos campos abaixo"
         - "pico-neve"
+      default: 0
+    validations:
+      required: true
+  - type: dropdown
+    id: finish
+    attributes:
+      label: Acabamento
+      description: |
+        Peças do Bosque monta o cenário com os pixels das árvores, pedras, chão e riacho do Bosque, recoloridos para o chão pedido (neve ou grama), e entrega o pacote do jogo pronto. É o caminho que chega no traço do Bosque. Pintura com IA usa o Blender e os ControlNets e devolve pinturas candidatas; o SD 1.5 do PC ainda não chega no nível do Bosque.
+      options:
+        - "Peças do Bosque: monta com os pixels da família, sem GPU"
+        - "Pintura com IA: Blender e ControlNets na GPU"
       default: 0
     validations:
       required: true

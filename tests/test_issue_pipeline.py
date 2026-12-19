@@ -25,6 +25,7 @@ def scene_body(**changes):
     values = {
         "Nome do layout": "lago-teste",
         "Layout pronto": ops.READY,
+        "Acabamento": "Pintura com IA: Blender e ControlNets na GPU",
         "Chão": "Grama",
         "Bordas": "Pinheiro, Arbusto",
         "Densidade das bordas": "Normal",
@@ -52,6 +53,7 @@ def test_templates_match_the_parsers_and_the_queue():
     assert list(by_label) == [
         "Nome do layout",
         "Layout pronto",
+        "Acabamento",
         "Chão",
         "Bordas",
         "Densidade das bordas",
@@ -75,6 +77,7 @@ def test_templates_match_the_parsers_and_the_queue():
     assert set(by_label["Clareira"]["options"]) == set(ops.CLEARINGS)
     assert set(by_label["Densidade das bordas"]["options"]) == set(ops.DENSITIES)
     assert list(by_label["Quanto repintar"]["options"]) == list(ops.REPAINTS)
+    assert list(by_label["Acabamento"]["options"]) == list(ops.FINISHES)
     assert set(ops.REPAINTS.values()) == set(paint.CHANGE)
     pick, fields = labels("8-escolher-pintura.yml")
     assert pick["title"].strip() in ops.PREFIXES
@@ -237,7 +240,6 @@ def test_scene_order_needs_the_install(monkeypatch, tmp_path):
 def test_scene_order_and_pick(monkeypatch, tmp_path):
     import contextlib
 
-
     blender = tmp_path / "python"
     blender.write_text("")
     monkeypatch.setenv("ASSET_BLENDER_PYTHON", str(blender))
@@ -328,3 +330,26 @@ def test_delivery_comment_shows_every_image(monkeypatch, tmp_path):
     assert str(folder / "m.png") in release
     text = next(c[-1] for c in calls if c[-1].startswith("body=**Geração"))
     assert "Nota." in text and "![m.png](" in text
+
+
+def test_scene_form_with_family_pieces(monkeypatch, tmp_path):
+    kit = scene_body(
+        **{
+            "Acabamento": "",
+            "Layout pronto": "pico-neve",
+            "Nome do layout": "pico-kit",
+        }
+    )
+    job = ops.parse(kit)
+    assert job["finish"] == "pecas"
+    with pytest.raises(ValueError, match="neve ou de grama"):
+        ops.parse(scene_body(Acabamento="", Chão="Areia", Água="Sem água"))
+    with pytest.raises(ValueError, match="Confira o acabamento"):
+        ops.parse(scene_body(Acabamento="Outro"))
+    monkeypatch.setattr(ops, "ROOT", tmp_path)
+    # Sem Blender e sem ControlNets: a montagem não precisa deles.
+    monkeypatch.setenv("ASSET_BLENDER_PYTHON", str(tmp_path / "sem-blender"))
+    folder, preview, extras, note = ops.generate(job | {"issue": 30}, tmp_path)
+    assert preview == "pico-kit-comparacao.png" and (folder / preview).exists()
+    assert extras == ["preview.png"] and (folder / "bundle/bundle.json").exists()
+    assert "Bosque" in note
