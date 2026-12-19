@@ -86,3 +86,23 @@ def test_left_water_mirrors_the_stream_and_grass_keeps_colors(tmp_path):
 def test_kit_refuses_what_it_cannot_build(change):
     with pytest.raises(ValueError):
         kitbash.validate(dict(PICO, **change))
+
+
+def test_border_has_a_feature_tree_and_accents(pico):
+    scene = json.loads((pico / "scene.json").read_text())
+    oak = [i for i in scene["instances"] if i[0] == "oak"]
+    assert len(oak) == 1 and "oak" in scene["assets"]
+    _, fx, fy = oak[0]
+    for piece, x, y in scene["instances"]:
+        if piece != "oak":
+            assert not (abs(x - fx) < 70 and -20 < y - fy < 110)
+    rim = np.asarray(Image.open(pico / "rim.png").convert("RGBA")).astype(int)
+    seen = rim[rim[..., 3] > 200][:, :3]
+    gold = (seen[:, 0] > seen[:, 2] + 60) & (seen[:, 1] > seen[:, 2] + 20)
+    assert gold.sum() > 200  # os lariços dourados aparecem na mata
+
+
+def test_feature_can_be_turned_off(tmp_path):
+    folder = kitbash.build_kit(dict(PICO, feature=False), tmp_path)
+    scene = json.loads((folder / "scene.json").read_text())
+    assert all(i[0] != "oak" for i in scene["instances"])
