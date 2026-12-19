@@ -18,10 +18,73 @@ from PIL import Image, ImageDraw, ImageOps
 GRID = (376, 600)
 SLUG = re.compile(r"[a-z][a-z0-9-]{1,30}")
 MAX_ASSETS = 8
+# O que a Clareira e a Enseada têm em comum no perfil. Dá a mesma família visual a um lugar novo.
+FAMILY_STYLE = (
+    "masterpiece, lush detailed naturalistic pixel art, overhead view straight down, top down fantasy RPG map, "
+    "hand painted pixel clusters, organic natural shapes, light from the upper left, rich deep shadows"
+)
+# Quanto a repintura pode se afastar da referência (denoise do img2img).
+CHANGE = {"nenhuma": 0.0, "pouco": 0.35, "medio": 0.55, "muito": 0.75}
 NEGATIVE = (
     "horizon, sky, mountains, perspective, text, watermark, letters, interface, buildings, people, character, "
     "animals, road, path, pavement, grid lines, border, collage, blurry"
 )
+
+
+def split_brief(text):
+    """Separa a descrição em positivo e negativo: cada item que começa com "No" ou "Sem" vira negativo.
+
+    O modelo do PC lê palavras-chave, não instruções. Títulos como "Output requirements:" saem, e o resto vai
+    em ordem, porque o começo pesa mais no prompt.
+    """
+    positive, negative = [], []
+    for raw in re.split(r"\n+|(?<=[.;])\s+", text):
+        line = raw.strip().lstrip("-•* ").strip()
+        if not line or line.endswith(":"):
+            continue
+        match = re.match(r"(?i)^(no|sem|without)\s+(.*)", line)
+        if match:
+            negative.append(match.group(2).rstrip(". "))
+        else:
+            positive.append(line.rstrip("."))
+    return ", ".join(positive), ", ".join(negative)
+
+
+def repaint(reference, brief, change, seed, folder, generate=None):
+    """Repinta a referência inteira no estilo da família, guiada pela descrição. Precisa do ComfyUI.
+
+    Devolve a pintura nova em 376 × 600, que passa a ser a referência do rascunho.
+    """
+    import asset_factory as af
+
+    generate = generate or af.generate
+    folder = Path(folder)
+    folder.mkdir(parents=True, exist_ok=True)
+    painting, _ = fit(reference)
+    painting.save(folder / "source.png")
+    positive, negative = split_brief(brief)
+    profile = {
+        "reference": "source.png",
+        "workflow": str(Path(__file__).resolve().parent / "workflows/img2img-v1.json"),
+        "checkpoint": "v1-5-pruned-emaonly-fp16.safetensors",
+        "lora": "sedatal-kohya.safetensors",
+        "strength": 0.55,
+        "style": FAMILY_STYLE,
+        "negative": ", ".join(filter(None, [NEGATIVE, negative])),
+        "steps": 28,
+        "cfg": 6.5,
+        "denoise": change,
+        "grid": list(GRID),
+        "cell": 2,
+        "scale": 1,
+        "mask": False,
+        "palette": "none",
+    }
+    (folder / "repintura.yaml").write_text(
+        yaml.safe_dump(profile, sort_keys=False, allow_unicode=True)
+    )
+    run = generate(folder / "repintura.yaml", positive, seed, 1, output=folder)
+    return Image.open(Path(run) / str(seed) / "native.png").convert("RGB")
 
 
 def fit(reference):
@@ -51,6 +114,11 @@ def ground_mask(guide):
     lab = cv2.GaussianBlur(lab, (0, 0), 2.2)
     h, w = lab.shape[:2]
     core = lab[h * 3 // 10 : h * 7 // 10, w * 3 // 10 : w * 7 // 10].reshape(-1, 3)
+    # O chão é o grupo de cor mais comum do miolo. A média de neve e rio, por exemplo, não é nenhum dos dois.
+    criteria = (cv2.TERM_CRITERIA_EPS + cv2.TERM_CRITERIA_MAX_ITER, 30, 0.5)
+    cv2.setRNGSeed(7)
+    _, labels, _ = cv2.kmeans(core, 3, None, criteria, 3, cv2.KMEANS_PP_CENTERS)
+    core = core[labels.ravel() == np.bincount(labels.ravel(), minlength=3).argmax()]
     color = np.median(core, axis=0)
     distance = np.linalg.norm(lab - color, axis=2)
     spread = np.percentile(np.linalg.norm(core - color, axis=1), 90)
@@ -192,11 +260,10 @@ def draft_scene(reference, name, style, output="runs"):
         raise ValueError(
             "Use um nome de cenário com letras minúsculas, números e hífen (ex.: pico-neve)."
         )
-    style = " ".join(style.split())
-    if not 10 <= len(style) <= 600:
-        raise ValueError(
-            "Confira o estilo: descreva a direção de arte do lugar em uma ou duas frases."
-        )
+    if not 10 <= len(" ".join(style.split())) <= 4000:
+        raise ValueError("Confira a descrição: de 10 a 4000 caracteres.")
+    positive, _ = split_brief(style)
+    style = positive[:400].rsplit(",", 1)[0] if len(positive) > 400 else positive
     painting, box = fit(reference)
     scale = painting.width / GRID[0]
     guide = guide_of(painting)
@@ -221,8 +288,7 @@ def draft_scene(reference, name, style, output="runs"):
         "checkpoint": "v1-5-pruned-emaonly-fp16.safetensors",
         "lora": "sedatal-kohya.safetensors",
         "strength": 0.55,
-        "style": "naturalistic pixel art, overhead view straight down, top down RPG map, "
-        + style,
+        "style": FAMILY_STYLE + ", " + style,
         "negative": NEGATIVE,
         "steps": 20,
         "cfg": 5.0,
@@ -273,6 +339,8 @@ def draft_scene(reference, name, style, output="runs"):
         "spawn": spawn,
         "route": route,
         "animation": animation,
+        "piece_style": "hand painted game sprite, naturalistic pixel art, isolated on plain background, "
+        + style,
         "draft": {
             "from": "scene_draft",
             "pieces": len(assets),

@@ -152,9 +152,18 @@ def parse_character(fields):
     }
 
 
+CHANGES = {
+    "Nenhuma: usa a pintura como está": 0.0,
+    "Pouco: troca o acabamento e mantém o desenho": 0.35,
+    "Médio: redesenha mantendo a composição": 0.55,
+    "Muito: usa a referência só como composição": 0.75,
+}
+
+
 def parse_new_scene(fields):
     name = fields.get("Nome do cenário", "").strip().lower()
-    style = " ".join(fields.get("Estilo", "").split())
+    # O formulário chamava o campo de Estilo; pedidos antigos ainda o usam.
+    style = fields.get("Descrição", fields.get("Estilo", "")).strip()
     if not re.fullmatch(r"[a-z][a-z0-9-]{1,30}", name):
         raise ValueError(
             "Confira o nome do cenário: letras minúsculas, números e hífen (ex.: pico-neve)."
@@ -163,14 +172,18 @@ def parse_new_scene(fields):
         raise ValueError(
             "Use outro nome: já existe uma receita com esse nome. Para refazê-la, use o formulário Cenário."
         )
-    if not 10 <= len(style) <= 600:
-        raise ValueError(
-            "Confira o estilo: descreva a direção de arte do lugar em uma ou duas frases."
-        )
+    if not 10 <= len(" ".join(style.split())) <= 4000:
+        raise ValueError("Confira a descrição: de 10 a 4000 caracteres.")
+    change = CHANGES.get(
+        fields.get("Quanto mudar", "") or "Médio: redesenha mantendo a composição"
+    )
+    if change is None:
+        raise ValueError("Confira o quanto mudar.")
     return {
         "mode": "cenario-novo",
         "name": name,
         "style": style,
+        "change": change,
         "seed": _seed(fields),
         "count": 1,
         "url": _reference(fields.get("Referência", ""), required=True),
@@ -181,7 +194,10 @@ def parse_scene(fields):
     # Qualquer receita versionada em scenes/ vale; o formulário lista as que já foram aprovadas.
     profile = "-".join(fields.get("Cenário", "").lower().split())
     prompt = fields.get("Terreno", "")
-    if not re.fullmatch(r"[a-z][a-z0-9-]{1,30}", profile) or not (ROOT / "scenes" / f"{profile}.yaml").exists():
+    if (
+        not re.fullmatch(r"[a-z][a-z0-9-]{1,30}", profile)
+        or not (ROOT / "scenes" / f"{profile}.yaml").exists()
+    ):
         raise ValueError("Confira o cenário.")
     if len(prompt) > 1200:
         raise ValueError("Confira o terreno (até 1200 caracteres).")
@@ -362,12 +378,26 @@ def generate(job, stage):
         )
         return folder, "preview.gif"
     if job["mode"] == "cenario-novo":
-        from scene_draft import draft_scene
+        from scene_draft import draft_scene, repaint
 
         draft = stage / "rascunho"
-        draft_scene(download(job["url"]), job["name"], job["style"], draft)
-        shutil.copytree(ROOT / "workflows", draft / "workflows")
+        original = painting = download(job["url"])
         with comfy():
+            if job.get("change", 0) > 0:
+                # A referência vira pintura nova no estilo da família antes de virar receita.
+                painting = repaint(
+                    painting,
+                    job["style"],
+                    job["change"],
+                    job["seed"],
+                    stage / "repintura",
+                )
+            draft_scene(painting, job["name"], job["style"], draft)
+            if painting is not original:
+                original.convert("RGB").save(
+                    draft / "art" / job["name"] / "original.png"
+                )
+            shutil.copytree(ROOT / "workflows", draft / "workflows")
             folder = build_scene(
                 draft / "scenes" / f"{job['name']}.yaml", job["seed"], ROOT / "runs"
             )

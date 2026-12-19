@@ -343,16 +343,32 @@ def test_new_scene_form():
     form, fields = labels("3-cenario-novo.yml")
     assert form["title"].strip() in ops.PREFIXES and fields == [
         "Nome do cenário",
-        "Estilo",
+        "Descrição",
         "Referência",
+        "Quanto mudar",
         "Seed",
     ]
+    options = next(x for x in form["body"] if x.get("id") == "change")["attributes"][
+        "options"
+    ]
+    assert [ops.CHANGES[o] for o in options] == [0.0, 0.35, 0.55, 0.75]
     body = (
         "### Nome do cenário\n\npico-neve\n\n### Estilo\n\nsnowy mountain peak with pines\n\n"
         f"### Referência\n\n![pico]({URL})\n\n### Seed\n\n813\n"
     )
     job = ops.parse(body)
     assert (job["mode"], job["name"], job["url"]) == ("cenario-novo", "pico-neve", URL)
+    assert job["change"] == 0.55
+    brief = (
+        "Create a snowy alpine clearing. " * 60
+        + "\n\nOutput requirements:\n\n- No characters.\n"
+    )
+    new = (
+        f"### Nome do cenário\n\npico-neve\n\n### Descrição\n\n{brief}\n\n### Referência\n\n![pico]({URL})\n\n"
+        "### Quanto mudar\n\nMuito: usa a referência só como composição\n\n### Seed\n\n9\n"
+    )
+    job = ops.parse(new)
+    assert job["change"] == 0.75 and len(job["style"]) > 1500
     for bad in (
         body.replace("pico-neve", "praia"),
         body.replace(f"![pico]({URL})", "_No response_"),

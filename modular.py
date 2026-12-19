@@ -119,7 +119,10 @@ def build_scene(recipe, seed=722, output="runs", *, reuse=None):
                 "cell": min(12, round(512 / max(ref.size))),
                 "denoise": 0.28,
                 "mask": True,
-                "style": "hand painted game sprite, warm dappled sunlight, naturalistic pixel art, isolated on plain background",
+                "style": data.get(
+                    "piece_style",
+                    "hand painted game sprite, warm dappled sunlight, naturalistic pixel art, isolated on plain background",
+                ),
             },
         )
         result = result.crop((4, 4, w + 4, h + 4))
