@@ -2,6 +2,10 @@
 # Medidas em pixels da guia de 376 × 600, a partir do canto superior esquerdo.
 name: pico-neve
 seed: 7
+brief: >
+  snowy alpine mountain clearing, soft white snow with blue-gray shadows, snow-covered dark evergreen pines,
+  rugged grey granite rocks, partially frozen turquoise mountain stream, cold daylight from the upper left.
+  No characters, no buildings, no interface, no text.
 ground: snow
 clearing:
   center: [176, 320]

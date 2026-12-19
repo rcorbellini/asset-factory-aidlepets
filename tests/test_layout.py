@@ -87,12 +87,7 @@ def test_layout_writes_maps_masks_and_a_recipe(tmp_path):
     control = folder / "controle"
     for name in ("color.png", "depth.png", "lineart.png", "index.png"):
         assert (control / name).exists()
-    plan = (
-        json.loads((control / "plan.json").read_text())
-        if (control / "plan.json").exists()
-        else None
-    )
-    assert plan is None or plan["name"] == "pico-neve"
+    assert json.loads((control / "plan.json").read_text())["name"] == "pico-neve"
     masks = sorted((control / "masks").glob("*.png"))
     assert len(masks) == len(
         json.loads((control / "objects.json").read_text())["objects"]

@@ -350,6 +350,8 @@ def build_layout(path, output="runs", render_fn=render):
         "layout-" + time.strftime("%Y%m%d-%H%M%S-") + uuid4().hex[:8]
     )
     control = folder / "controle"
+    control.mkdir(parents=True)
+    (control / "plan.json").write_text(json.dumps(plan, indent=1))
     render_fn(plan, control)
     info = maps(control)
     name = plan["name"]

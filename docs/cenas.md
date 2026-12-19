@@ -54,7 +54,22 @@ A pasta runs/layout-ID traz:
 - art/NOME/guia.png, profiles/NOME.yaml e scenes/NOME.yaml, com o anel das bordas, a água, as peças do meio com contorno e pé, a partida e o percurso tirados das máscaras, sem adivinhar pela cor;
 - NOME-marcado.png e NOME-mapas.png para conferir.
 
-A cor do render é só bloco de cor. Pintar por cima com os ControlNets de profundidade e contorno é a etapa 3, e gerar cada peça e o chão sem objetos com a mesma câmera é a etapa 4.
+A cor do render é só bloco de cor. Gerar cada peça e o chão sem objetos com a mesma câmera é a etapa 4.
+
+## Pintura com ControlNet
+
+A etapa 3 pinta a estrutura no estilo da Praia e do Bosque. Com o ComfyUI no ar:
+
+```bash
+uv run --frozen asset-paint runs/layout-ID --count 3
+uv run --frozen asset-paint runs/layout-ID --use 814 --build
+```
+
+O primeiro comando gera os candidatos em runs/layout-ID/pinturas e a folha NOME-pinturas.png. O grafo workflows/controlnet-v1.json usa só nós nativos: o SD 1.5 com a LoRA de pixel art parte do bloco de cor (denoise 0,9), e dois ControlNetApplyAdvanced em sequência seguram a geometria. A profundidade entra com força 0,8 até 85% dos passos e o contorno com 0,55 até 60%, para o fim da difusão ficar livre para a textura. O prompt é o estilo comum da Clareira e da Enseada mais o campo brief do layout, ou --brief. Itens que começam com "No" vão para o negativo. Os números ficam em profiles/NOME-pintura.yaml para ajustar sem mexer no código, e cada rodada guarda os mapas que recebeu, para o replay.
+
+O segundo comando escolhe a pintura de uma seed. Ela vira art/NOME/pintura.png, a referência do perfil, e a guia de 376 × 600. A receita das máscaras continua a mesma, porque a pintura segue a geometria. Com --build, a fábrica gera o terreno e as peças e monta o pacote bundle.
+
+O setup baixa os dois ControlNets FP16 do SD 1.5 (uns 1,4 GB) com scripts/controlnet.sh. A primeira execução grava em controlnet.lock a revisão e o SHA-256 que o Hugging Face publica para cada arquivo. Faça o commit desse arquivo para fixar a versão.
 
 ## Receita a partir de uma referência
 
