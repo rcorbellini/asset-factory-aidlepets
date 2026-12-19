@@ -39,6 +39,8 @@ Duplique scenes/bosque.yaml e o perfil correspondente. Dê nomes estáveis às p
 
 ## Estrutura no Blender
 
+**Pelo GitHub, sem terminal:** abra um pedido **Instalar** uma vez, depois **Cenário 3D** com o layout e a descrição, e por fim **Escolher pintura** com a seed que você preferir. Os comandos abaixo são o mesmo caminho na máquina da GPU. Veja [docs/pedidos.md](pedidos.md).
+
 A etapa 1 da pipeline de cenários monta o lugar em 3D antes de qualquer pintura, para a composição sair exata. A receita de layout em layouts/NOME.yaml diz o chão (snow, grass, sand ou stone), a clareira (centro e raios em pixels da guia), os tipos das bordas (pine, rock, bush, crystal, cliff) e a densidade, o lado da água (none, left, right, top, bottom) e a largura, e os objetos do meio com tipo, posição e tamanho. A seed espalha as bordas sempre do mesmo jeito.
 
 ```bash

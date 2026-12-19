@@ -2,6 +2,7 @@
 
 import io
 import json
+import math
 import re
 import shutil
 import subprocess
@@ -35,6 +36,9 @@ PREFIXES = (
     "[Cenário]",
     "[Peça]",
     "[Atualizar]",
+    "[Instalar]",
+    "[Cenário 3D]",
+    "[Escolher pintura]",
     "[Asset]",
 )
 PIECES = {
@@ -108,6 +112,14 @@ def parse(body):
         return parse_piece(fields)
     if "Cenário" in fields:
         return parse_scene(fields)
+    if "Nome do layout" in fields:
+        return parse_layout(fields)
+    if "Pintura escolhida" in fields:
+        return parse_pick(fields)
+    if "O que instalar" in fields:
+        if fields["O que instalar"] not in INSTALLS:
+            raise ValueError("Confira o que instalar.")
+        return {"mode": "instalar", "seed": 0, "count": 1, "url": None}
     if "Commit esperado" in fields:
         expected = fields["Commit esperado"].strip().lower()
         if expected and not re.fullmatch("[0-9a-f]{7,40}", expected):
@@ -149,6 +161,184 @@ def parse_character(fields):
         "url": _reference(fields.get("Referência", ""), required=True),
         "seed": 0,
         "count": 1,
+    }
+
+
+INSTALLS = ("Blender e ControlNets (etapas 1 e 3 dos cenários)",)
+GROUND_NAMES = {"Neve": "snow", "Grama": "grass", "Areia": "sand", "Pedra": "stone"}
+KIND_NAMES = {
+    "pinheiro": "pine",
+    "pinheiros": "pine",
+    "rocha": "rock",
+    "rochas": "rock",
+    "arbusto": "bush",
+    "arbustos": "bush",
+    "cristal": "crystal",
+    "cristais": "crystal",
+    "penhasco": "cliff",
+    "penhascos": "cliff",
+}
+DENSITIES = {"Rala": 0.7, "Normal": 1.0, "Densa": 1.4}
+CLEARINGS = {"Pequena": (100, 150), "Média": (125, 185), "Grande": (145, 215)}
+WATERS = {
+    "Sem água": "none",
+    "À direita": "right",
+    "À esquerda": "left",
+    "Em cima": "top",
+    "Embaixo": "bottom",
+}
+READY = "Nenhum: monto pelos campos abaixo"
+LAYOUT_NAME = re.compile(r"[a-z][a-z0-9-]{1,30}")
+
+
+def _count(fields):
+    count = fields.get("Pinturas") or "3"
+    if count not in {"1", "2", "3", "4"}:
+        raise ValueError("Confira as pinturas: de 1 a 4.")
+    return int(count)
+
+
+def _objects(text, center, radius, stream, seed):
+    """Cada linha é um tipo e uma quantidade (rocha 2) ou um tipo e a posição na guia (rocha 230 420)."""
+    import random
+
+    from layout import GRID, near
+
+    rng = random.Random(seed * 31 + 5)
+    placed, loose = [], []
+    for line in text.splitlines():
+        words = line.replace(",", " ").lower().split()
+        if not words:
+            continue
+        kind = KIND_NAMES.get(words[0].lstrip("-*• "))
+        numbers = words[1:]
+        if (
+            kind is None
+            or len(numbers) > 3
+            or not all(re.fullmatch(r"[0-9]{1,3}(\.[0-9])?", n) for n in numbers)
+        ):
+            raise ValueError(
+                "Confira os objetos: um por linha, como 'rocha 2' ou 'rocha 230 420'."
+            )
+        if len(numbers) >= 2:
+            x, y = float(numbers[0]), float(numbers[1])
+            size = float(numbers[2]) if len(numbers) == 3 else 1.0
+            if not (0 <= x < GRID[0] and 0 <= y < GRID[1] and 0.3 <= size <= 2):
+                raise ValueError(
+                    "Confira os objetos: posição dentro de 376 × 600 e tamanho de 0.3 a 2."
+                )
+            placed.append({"kind": kind, "at": [x, y], "size": size})
+        else:
+            amount = int(float(numbers[0])) if numbers else 1
+            if not 1 <= amount <= 8:
+                raise ValueError("Confira os objetos: de 1 a 8 de cada tipo.")
+            loose += [kind] * amount
+    if len(placed) + len(loose) > 16:
+        raise ValueError("Use no máximo 16 objetos na clareira.")
+    cx, cy = center
+    rx, ry = radius
+    taken = [tuple(o["at"]) for o in placed]
+    for kind in loose:
+        for _ in range(400):
+            angle, dist = rng.uniform(0, math.tau), math.sqrt(rng.uniform(0.08, 0.6))
+            x, y = cx + rx * dist * math.cos(angle), cy + ry * dist * math.sin(angle)
+            if not near(stream, x, y, 34) and all(
+                (x - a) ** 2 + (y - b) ** 2 > 44**2 for a, b in taken
+            ):
+                break
+        taken.append((x, y))
+        placed.append(
+            {
+                "kind": kind,
+                "at": [round(x), round(y)],
+                "size": round(rng.uniform(0.7, 1.0), 2),
+            }
+        )
+    return placed
+
+
+def parse_layout(fields):
+    """O formulário Cenário 3D: um layout pronto de layouts/ ou um montado pelos campos."""
+    import random
+
+    from layout import GRID, river
+
+    name = fields.get("Nome do layout", "").strip().lower()
+    if not LAYOUT_NAME.fullmatch(name):
+        raise ValueError(
+            "Confira o nome do layout: letras minúsculas, números e hífen (ex.: pico-neve)."
+        )
+    brief = " ".join(fields.get("Descrição", "").split())
+    if len(brief) > 4000:
+        raise ValueError("Confira a descrição: até 4000 caracteres.")
+    seed = _seed(fields)
+    ready = fields.get("Layout pronto") or READY
+    if ready != READY:
+        path = ROOT / "layouts" / f"{ready}.yaml"
+        if not LAYOUT_NAME.fullmatch(ready) or not path.exists():
+            raise ValueError("Confira o layout pronto.")
+        data = yaml.safe_load(path.read_text())
+    else:
+        ground = GROUND_NAMES.get(fields.get("Chão") or "Neve")
+        density = DENSITIES.get(fields.get("Densidade das bordas") or "Normal")
+        radius = CLEARINGS.get(fields.get("Clareira") or "Média")
+        side = WATERS.get(fields.get("Água") or "Sem água")
+        names = [
+            x.strip() for x in (fields.get("Bordas") or "").split(",") if x.strip()
+        ]
+        kinds = [KIND_NAMES.get(x.lower()) for x in names] or ["pine", "rock"]
+        if None in (ground, density, radius, side) or None in kinds:
+            raise ValueError("Confira o chão, as bordas, a clareira e a água.")
+        w, h = GRID
+        shift = {"right": (-22, 0), "left": (22, 0), "top": (0, 26), "bottom": (0, -26)}
+        dx, dy = shift.get(side, (0, 0))
+        center = [w // 2 + dx, h // 2 + 20 + dy]
+        width = 26
+        # O mesmo sorteio do layout.expand: o riacho sai do primeiro número da seed.
+        stream = river(side, width, random.Random(seed)) if side != "none" else []
+        text = fields.get("Objetos na clareira") or "pinheiro\nrocha 2\narbusto"
+        data = {
+            "name": name,
+            "ground": ground,
+            "clearing": {"center": center, "radius": list(radius)},
+            "border": {"kinds": kinds, "density": density},
+            "water": {"side": side, "width": width},
+            "objects": _objects(text, center, radius, stream, seed),
+            "seed": seed,
+        }
+    # O layout pronto mantém a própria seed, que decide as bordas. A seed do formulário vale para a pintura.
+    data["name"] = name
+    if brief:
+        data["brief"] = brief
+    from layout import expand
+
+    expand(data)  # confere tudo antes de entrar na fila da GPU
+    return {
+        "mode": "cenario-3d",
+        "name": name,
+        "layout": data,
+        "seed": seed,
+        "count": _count(fields),
+        "url": None,
+    }
+
+
+def parse_pick(fields):
+    issue = fields.get("Pedido da pintura", "").strip().lstrip("#")
+    chosen = fields.get("Pintura escolhida", "").strip()
+    if not re.fullmatch(r"[0-9]{1,7}", issue):
+        raise ValueError("Confira o pedido da pintura: o número da issue, como #18.")
+    if not re.fullmatch(r"[0-9]{1,15}", chosen):
+        raise ValueError(
+            "Confira a pintura escolhida: o número da seed que aparece na folha."
+        )
+    return {
+        "mode": "escolher-pintura",
+        "issue": int(issue),
+        "chosen": int(chosen),
+        "seed": _seed(fields),
+        "count": 1,
+        "url": None,
     }
 
 
@@ -360,7 +550,169 @@ def cutout(image):
     return result
 
 
+def missing_extras():
+    """O que falta no PC para as etapas 1 e 3: o Python do Blender e os dois ControlNets."""
+    from layout import blender_python
+    from paint import DEPTH, LINEART
+
+    missing = []
+    try:
+        blender_python()
+    except RuntimeError:
+        missing.append("o Blender")
+    folder = ROOT / "runtime/ComfyUI/models/controlnet"
+    if not all((folder / name).exists() for name in (DEPTH, LINEART)):
+        missing.append("os ControlNets")
+    return missing
+
+
+def install_extras(run=subprocess.run):
+    """Instala o Blender (bpy fixado por hash no blender.lock) e os ControlNets, sem mexer no resto do setup.
+
+    Pode rodar de novo: o uv não reinstala o que já está igual e o controlnet.sh só baixa o arquivo que não
+    confere com o SHA-256 do lock.
+    """
+
+    def sh(*args, timeout):
+        return run(
+            list(args),
+            cwd=ROOT,
+            check=True,
+            capture_output=True,
+            text=True,
+            timeout=timeout,
+        ).stdout.strip()
+
+    uv = _uv()
+    steps = (
+        (
+            "criar o Python do Blender",
+            (uv, "venv", "--allow-existing", "runtime/blender", "--python", "3.11"),
+            600,
+        ),
+        (
+            "instalar o Blender",
+            (
+                uv,
+                "pip",
+                "install",
+                "--python",
+                "runtime/blender/bin/python",
+                "--require-hashes",
+                "-r",
+                "blender.lock",
+            ),
+            1500,
+        ),
+        (
+            "conferir o Blender",
+            (
+                "runtime/blender/bin/python",
+                "-c",
+                "import bpy; print(bpy.app.version_string)",
+            ),
+            300,
+        ),
+        ("baixar os ControlNets", ("bash", "scripts/controlnet.sh"), 1800),
+    )
+    out = {}
+    for what, command, timeout in steps:
+        try:
+            out[what] = sh(*command, timeout=timeout)
+        except (subprocess.CalledProcessError, subprocess.TimeoutExpired, OSError):
+            done = ", ".join(w for w, *_ in steps if w in out) or "nada"
+            raise UpdateRefused(
+                f"Não instalei: falhou ao {what}. Já feito: {done}. Reabra a issue para continuar de onde parou."
+            )
+    version = (
+        out["conferir o Blender"].splitlines()[-1] if out["conferir o Blender"] else "?"
+    )
+    lock = ROOT / "controlnet.lock"
+    note = "O `controlnet.lock` versionado na raiz conferiu os dois arquivos."
+    if not lock.exists():
+        text = (ROOT / "runtime/controlnet.lock").read_text().strip()
+        note = (
+            "Para fixar a versão dos ControlNets, faça o commit deste conteúdo como `controlnet.lock` na raiz:\n\n"
+            f"```\n{text}\n```"
+        )
+    return (
+        f"**Instalado.** Blender {version} em `runtime/blender` e os ControlNets de profundidade e contorno em "
+        f"`runtime/ComfyUI/models/controlnet`. Os pedidos [Cenário 3D] já podem rodar.\n\n{note}"
+    )
+
+
+def registry(number):
+    return ROOT / "runs" / "pedidos" / f"{number}.json"
+
+
+def generate_layout(job, stage):
+    """Etapas 1 e 3: o Blender monta a estrutura e a GPU pinta os candidatos com os dois ControlNets."""
+    from layout import build_layout
+    from paint import paint_layout
+
+    missing = missing_extras()
+    if missing:
+        raise ValueError(
+            f"Para o Cenário 3D falta {' e '.join(missing)}. Abra antes um pedido [Instalar]."
+        )
+    path = stage / "layout.yaml"
+    path.write_text(yaml.safe_dump(job["layout"], sort_keys=False, allow_unicode=True))
+    folder = build_layout(path, ROOT / "runs")
+    with comfy():
+        run = paint_layout(folder, None, job["seed"], job["count"])
+    name = job["name"]
+    registry(job["issue"]).parent.mkdir(parents=True, exist_ok=True)
+    registry(job["issue"]).write_text(
+        json.dumps({"folder": folder.name, "run": run.name, "name": name})
+    )
+    seeds = ", ".join(str(n) for n in range(job["seed"], job["seed"] + job["count"]))
+    note = (
+        f"Na folha, cada pintura tem a sua seed ({seeds}). Para usar uma, abra um pedido **[Escolher pintura]** "
+        f"com o pedido #{job['issue']} e a seed. A estrutura e os mapas vêm logo abaixo."
+    )
+    return (
+        folder,
+        f"{name}-pinturas.png",
+        [f"{name}-mapas.png", f"{name}-marcado.png"],
+        note,
+    )
+
+
+def generate_pick(job, stage):
+    """Etapa 3, escolha: a pintura vira guia e referência, e a fábrica monta o pacote do cenário."""
+    from paint import build, use_painting
+
+    entry = registry(job["issue"])
+    if not entry.exists():
+        raise ValueError(
+            f"Não achei a pintura do pedido #{job['issue']} neste PC. Confira o número da issue do Cenário 3D."
+        )
+    info = json.loads(entry.read_text())
+    folder = ROOT / "runs" / info["folder"]
+    run = folder / "pinturas" / info["run"]
+    if not re.fullmatch(r"layout-[\w-]+", info["folder"]) or not run.is_dir():
+        raise ValueError(f"Não achei a pintura do pedido #{job['issue']} neste PC.")
+    use_painting(folder, run, job["chosen"])
+    with comfy():
+        bundle = build(folder, job["seed"], ROOT / "runs")
+    name = info["name"]
+    keep = bundle / "estrutura"
+    for sub in ("art", "profiles", "scenes"):
+        shutil.copytree(folder / sub, keep / sub)
+    for extra in (f"{name}-mapas.png", f"{name}-marcado.png"):
+        shutil.copy(folder / extra, keep / extra)
+    note = (
+        f"Pintura da seed {job['chosen']} do pedido #{job['issue']}. A pasta `estrutura` traz a receita, o perfil "
+        "e a pintura escolhida, para versionar no repositório depois de conferir."
+    )
+    return bundle, "preview.png", [], note
+
+
 def generate(job, stage):
+    if job["mode"] == "cenario-3d":
+        return generate_layout(job, stage)
+    if job["mode"] == "escolher-pintura":
+        return generate_pick(job, stage)
     if job["mode"] == "ator-teste":
         return build_actor(ROOT / "actors/crab.yaml", ROOT / "runs"), "preview.gif"
     if job["mode"] == "personagem":
@@ -615,14 +967,23 @@ def process(issue):
             remove(name)
     try:
         job = parse(issue["body"] or "")
-        if job["mode"] == "atualizar":
-            comment(update_factory(job["expected"]))
+        if job["mode"] in ("atualizar", "instalar"):
+            if job["mode"] == "atualizar":
+                message = update_factory(job["expected"])
+                missing = missing_extras()
+                if missing:
+                    message += f"\n\nPara os pedidos [Cenário 3D] ainda falta {' e '.join(missing)}: abra um pedido [Instalar]."
+            else:
+                message = install_extras()
+            comment(message)
             label("asset-pronto")
             remove("asset-gerando")
             return
+        job["issue"] = number
         with tempfile.TemporaryDirectory() as temp:
             stage = Path(temp)
-            folder, preview = generate(job, stage)
+            folder, preview, *more = generate(job, stage)
+            extras, note = [*more, [], ""][:2]
             archive = package(folder, job, stage)
             latest = json.loads(api(path))
             if not allowed(latest) or latest["body"] != issue["body"]:
@@ -634,6 +995,7 @@ def process(issue):
                 tag,
                 str(archive),
                 str(folder / preview),
+                *(str(folder / x) for x in extras),
                 "--repo",
                 REPO,
                 "--target",
@@ -645,8 +1007,12 @@ def process(issue):
                 f"Entrega do pedido #{number}.",
             )
             base = f"https://github.com/{REPO}/releases/download/{tag}"
+            images = "".join(f"\n\n![{x}]({base}/{x})" for x in extras)
             comment(
-                f"**Geração concluída.** [Baixar ZIP]({base}/assets.zip) · [Abrir prévia]({base}/{preview})\n\n![Prévia]({base}/{preview})\n\nRodada `{folder.name}`."
+                f"**Geração concluída.** [Baixar ZIP]({base}/assets.zip) · [Abrir prévia]({base}/{preview})\n\n![Prévia]({base}/{preview})"
+                + (f"\n\n{note}" if note else "")
+                + images
+                + f"\n\nRodada `{folder.name}`."
             )
             label("asset-pronto")
     except (
@@ -664,7 +1030,15 @@ def process(issue):
             str(exc)
             if isinstance(exc, ValueError)
             and str(exc).startswith(
-                ("Use ", "Para ", "Confira ", "Inclua ", "Não achei ", "Não atualizei")
+                (
+                    "Use ",
+                    "Para ",
+                    "Confira ",
+                    "Inclua ",
+                    "Não achei ",
+                    "Não atualizei",
+                    "Não instalei",
+                )
             )
             else "Confira o formulário e o serviço local."
         )

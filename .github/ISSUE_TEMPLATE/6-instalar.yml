@@ -1,0 +1,21 @@
+name: Instalar o Blender e os ControlNets
+description: Faz o worker local instalar o que as etapas 1 e 3 dos cenários precisam. Rode uma vez depois de atualizar a fábrica.
+title: "[Instalar] Blender e ControlNets"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **O que acontece:** na próxima coleta, o PC da GPU cria o Python do Blender em `runtime/blender` com o `bpy` fixado por hash no `blender.lock` e baixa os ControlNets de profundidade e contorno do SD 1.5 (uns 1,4 GB) do Hugging Face, conferindo o SHA-256 de cada arquivo. Pode levar alguns minutos.
+
+        Pode rodar de novo sem problema: o que já está instalado e confere fica como está. Se cair no meio, reabra a issue e ele continua de onde parou. Na primeira vez, a resposta traz o conteúdo do `controlnet.lock` para você versionar.
+
+        Ele só roda os comandos fixos do repositório. Nada da issue vira comando.
+  - type: dropdown
+    id: what
+    attributes:
+      label: O que instalar
+      options:
+        - "Blender e ControlNets (etapas 1 e 3 dos cenários)"
+      default: 0
+    validations:
+      required: true

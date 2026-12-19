@@ -16,6 +16,9 @@ jobs:
         (startsWith(github.event.issue.title, '[Cenário novo]') && contains(github.event.issue.body, '### Nome do cenário')) ||
         (startsWith(github.event.issue.title, '[Peça]') && contains(github.event.issue.body, '### Tipo de peça')) ||
         (startsWith(github.event.issue.title, '[Atualizar]') && contains(github.event.issue.body, '### Commit esperado')) ||
+        (startsWith(github.event.issue.title, '[Instalar]') && contains(github.event.issue.body, '### O que instalar')) ||
+        (startsWith(github.event.issue.title, '[Cenário 3D]') && contains(github.event.issue.body, '### Nome do layout')) ||
+        (startsWith(github.event.issue.title, '[Escolher pintura]') && contains(github.event.issue.body, '### Pintura escolhida')) ||
         (startsWith(github.event.issue.title, '[Asset]') && contains(github.event.issue.body, '### Entrega'))
       )
     runs-on: ubuntu-latest
