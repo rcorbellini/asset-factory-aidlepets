@@ -20,13 +20,14 @@ asset-bundle = "bundle:main"
 asset-actor = "actors:main"
 asset-character = "character:main"
 asset-scene-draft = "scene_draft:main"
+asset-layout = "layout:main"
 
 [build-system]
 requires = ["setuptools>=70"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools]
-py-modules = ["asset_factory", "api", "modular", "scene_player", "bundle", "actors", "issue_ops", "character", "cardline_spec", "scene_draft"]
+py-modules = ["asset_factory", "api", "modular", "scene_player", "bundle", "actors", "issue_ops", "character", "cardline_spec", "scene_draft", "layout"]
 
 [dependency-groups]
 dev = [

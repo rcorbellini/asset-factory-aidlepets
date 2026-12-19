@@ -1,0 +1,20 @@
+# Pico de neve: a clareira aberta no meio, pinheiros e rochas nas bordas e o riacho meio congelado à direita.
+# Medidas em pixels da guia de 376 × 600, a partir do canto superior esquerdo.
+name: pico-neve
+seed: 7
+ground: snow
+clearing:
+  center: [176, 320]
+  radius: [132, 200]
+border:
+  kinds: [pine, pine, rock, cliff]
+  density: 1.1
+water:
+  side: right
+  width: 26
+objects:
+  - {kind: pine, at: [96, 250], size: 1.0}
+  - {kind: rock, at: [230, 420], size: 0.9}
+  - {kind: crystal, at: [130, 470], size: 0.8}
+  - {kind: rock, at: [250, 190], size: 0.6}
+  - {kind: bush, at: [90, 380], size: 0.7}

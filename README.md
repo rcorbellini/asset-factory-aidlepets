@@ -93,6 +93,10 @@ O arquivo scene.json referencia as camadas, os objetos e os pontos do percurso. 
 
 [Receita, gomos, estados, API e regeneração de uma peça](docs/cenas.md). Todo cenário gerado inclui a pasta bundle para o consumidor.
 
+## Estrutura de cenário no Blender
+
+`uv run --frozen asset-layout layouts/pico-neve.yaml` monta o lugar no Blender sem tela e exporta profundidade, contornos, uma máscara por objeto e a receita do cenário, com a composição exata do layout. Veja [docs/cenas.md](docs/cenas.md#estrutura-no-blender).
+
 ## Cenário a partir de uma referência
 
 `uv run --frozen asset-scene-draft pintura.png --name pico-neve --style "..."` monta, sem GPU, a guia, o perfil e o rascunho da receita de um lugar novo no padrão da Praia e do Bosque, com uma prévia marcada para revisar. Veja [docs/cenas.md](docs/cenas.md#receita-a-partir-de-uma-referência).
