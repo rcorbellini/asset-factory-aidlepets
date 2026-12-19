@@ -28,7 +28,7 @@ ROOT = af.ROOT
 LIMIT = 8 * 1024 * 1024
 FORM_URL = f"https://github.com/{REPO}/issues/new/choose"
 # Cada formulário tem o seu prefixo no título. [Asset] é o formulário antigo, ainda aceito para reabrir pedidos.
-PREFIXES = ("[Personagem]", "[Cenário]", "[Peça]", "[Asset]")
+PREFIXES = ("[Personagem]", "[Cenário]", "[Peça]", "[Atualizar]", "[Asset]")
 PIECES = {
     "Item do rancho (32×32)": "item-rancho",
     "Coisa do cenário (64×64)": "coisa-cenario",
@@ -98,6 +98,19 @@ def parse(body):
         return parse_piece(fields)
     if "Cenário" in fields:
         return parse_scene(fields)
+    if "Commit esperado" in fields:
+        expected = fields["Commit esperado"].strip().lower()
+        if expected and not re.fullmatch("[0-9a-f]{7,40}", expected):
+            raise ValueError(
+                "Confira o commit esperado: de 7 a 40 caracteres hexadecimais, ou em branco."
+            )
+        return {
+            "mode": "atualizar",
+            "expected": expected,
+            "seed": 0,
+            "count": 1,
+            "url": None,
+        }
     if "Entrega" in fields:
         return parse_legacy(fields)
     raise ValueError("Use um dos formulários de pedido.")
@@ -410,6 +423,78 @@ def package(folder, job, stage):
     return target
 
 
+class UpdateRefused(ValueError):
+    """A atualização parou antes de mudar o checkout, ou voltou ao commit anterior."""
+
+
+def _uv():
+    import shutil
+
+    for candidate in (
+        shutil.which("uv"),
+        Path.home() / ".local/bin/uv",
+        Path.home() / ".cargo/bin/uv",
+    ):
+        if candidate and Path(candidate).is_file():
+            return str(candidate)
+    raise UpdateRefused(
+        "Não atualizei: o uv não está no PATH do serviço nem em ~/.local/bin."
+    )
+
+
+def update_factory(expected="", run=subprocess.run):
+    """Avança o checkout local para a main deste repositório, sem merge e sem código de issue ou PR.
+
+    Só aceita avanço rápido de origin/main, com a cópia limpa e na main. Reinstala com o lock, roda os testes e,
+    se algo falhar, volta ao commit anterior. No fim reinicia o timer, e a próxima coleta já usa o código novo.
+    """
+
+    def sh(*args, timeout=600):
+        return run(
+            list(args),
+            cwd=ROOT,
+            check=True,
+            capture_output=True,
+            text=True,
+            timeout=timeout,
+        ).stdout.strip()
+
+    if sh("git", "rev-parse", "--abbrev-ref", "HEAD") != "main":
+        raise UpdateRefused("Não atualizei: a cópia local não está na main.")
+    if sh("git", "status", "--porcelain", "--untracked-files=no"):
+        raise UpdateRefused("Não atualizei: a cópia local tem mudanças sem commit.")
+    old = sh("git", "rev-parse", "HEAD")
+    sh("git", "fetch", "--quiet", "origin", "main", timeout=180)
+    new = sh("git", "rev-parse", "origin/main")
+    if expected and not new.startswith(expected):
+        raise UpdateRefused(
+            f"Não atualizei: a main está em {new[:12]}, não em {expected}."
+        )
+    if old == new:
+        return f"**Já estava atualizada.** A fábrica roda o commit `{new[:12]}`."
+    try:
+        sh("git", "merge-base", "--is-ancestor", old, new)
+    except subprocess.CalledProcessError:
+        raise UpdateRefused(
+            "Não atualizei: a main não avança a partir do commit local. Confira o checkout à mão."
+        )
+    log = sh("git", "log", "--format=- %h %s", f"{old}..{new}")
+    uv = _uv()
+    sh("git", "merge", "--ff-only", "--quiet", new)
+    try:
+        sh(uv, "sync", "--frozen", timeout=900)
+        sh(uv, "run", "--frozen", "-q", "pytest", "-q", timeout=900)
+    except (subprocess.CalledProcessError, subprocess.TimeoutExpired):
+        sh("git", "reset", "--hard", "--quiet", old)
+        sh(uv, "sync", "--frozen", timeout=900)
+        raise UpdateRefused(
+            f"Não atualizei: a instalação ou os testes de `{new[:12]}` falharam, e a fábrica voltou para `{old[:12]}`."
+        )
+    sh("systemctl", "--user", "daemon-reload")
+    sh("systemctl", "--user", "restart", "asset-factory.timer")
+    return f"**Fábrica atualizada** de `{old[:12]}` para `{new[:12]}`. Os testes passaram e o timer reiniciou.\n\n{log}"
+
+
 def gh(*args):
     return subprocess.run(
         ["gh", *args], check=True, capture_output=True, text=True, timeout=150
@@ -453,6 +538,11 @@ def process(issue):
             remove(name)
     try:
         job = parse(issue["body"] or "")
+        if job["mode"] == "atualizar":
+            comment(update_factory(job["expected"]))
+            label("asset-pronto")
+            remove("asset-gerando")
+            return
         with tempfile.TemporaryDirectory() as temp:
             stage = Path(temp)
             folder, preview = generate(job, stage)
@@ -495,9 +585,9 @@ def process(issue):
         label("asset-erro")
         note = (
             str(exc)
-            if type(exc) is ValueError
+            if isinstance(exc, ValueError)
             and str(exc).startswith(
-                ("Use ", "Para ", "Confira ", "Inclua ", "Não achei ")
+                ("Use ", "Para ", "Confira ", "Inclua ", "Não achei ", "Não atualizei")
             )
             else "Confira o formulário e o serviço local."
         )

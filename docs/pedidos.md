@@ -7,12 +7,15 @@ Abra [um pedido novo](https://github.com/rcorbellini/asset-factory-aidlepets/iss
 | **Personagem** `[Personagem]` | Um bichinho, monstro ou chefão a partir de uma imagem | nome da espécie, fase, corpo, elemento, referência e, numa prancha, o recorte | o kit no formato do CardLine: manifesto, atlas dos 18 clipes, quadro de 48×48, prévia e relatório |
 | **Cenário** `[Cenário]` | Refazer a Praia ou o Bosque | cenário, terreno opcional e seed | o pacote bundle, a prévia e as partes |
 | **Peça avulsa** `[Peça]` | Um item, ícone, comida, monstrinho ou objeto | tipo, estilo, descrição e referência (uma das duas ou ambas), seed e candidatos | cada candidato na medida do tipo, com transparência e o pé na linha do jogo |
+| **Atualizar a fábrica** `[Atualizar]` | Levar a main deste repositório ao PC da GPU | commit esperado, opcional | um comentário com os commits que entraram, ou o motivo de não ter atualizado |
 
 As medidas e o caminho da referência até o kit estão em [docs/cardline.md](cardline.md).
 
 - **Personagem** não usa a GPU. A referência é obrigatória. Um PNG transparente é o melhor. Com fundo, o fundo em volta do personagem precisa ser liso. Numa prancha com vários desenhos, informe a caixa do personagem como esquerda, topo, direita, base, em pixels da imagem. Cada fase pede uma referência e um pedido. Esta primeira passada move o corpo inteiro. Os membros, os olhos, o segundo elemento, os chapéus e o equipamento ainda ficam para a etapa do rig.
 - **Cenário** usa um candidato. A composição, as máscaras e os objetos vêm da receita versionada. Um cenário novo precisa de receita própria.
 - **Peça avulsa** gera de um a quatro candidatos com seeds consecutivas. Só com texto usa o grafo text2img-v1. Com referência usa img2img-v1. Use PNG, JPEG ou WebP estático de até 8 MiB e 12 megapixels, ou a URL raw deste projeto em art ou examples. A geração acontece na grade de 128 × 128 e depois a peça vai para a medida do tipo. Descreva uma peça por pedido, preferencialmente em inglês.
+
+- **Atualizar a fábrica** traz a main deste repositório só por avanço rápido, roda `uv sync --frozen` e os testes e reinicia o timer. Se algo falhar, volta ao commit anterior. Ele para sem mexer em nada se a cópia local tiver mudanças sem commit, não estiver na main ou, com o commit esperado preenchido, se a main estiver em outro commit. Mudanças em `scripts/install-worker.sh` ainda pedem rodar o script à mão.
 
 Os pedidos antigos com `[Asset]` ainda rodam ao serem reabertos. O modo Ator articulado do formulário antigo exporta só o caranguejo de teste. Para um personagem novo, use o formulário Personagem.
 
@@ -32,4 +35,4 @@ systemctl --user start asset-factory.service
 systemctl --user disable --now asset-factory.timer
 ```
 
-O último comando interrompe novas coletas. Uma rodada em andamento continua. Se houver queda do PC, a próxima coleta retoma primeiro os pedidos em asset-gerando. Em falha de rede durante a publicação, confira as releases antes de repetir. Para atualizar a instalação local, revise e aplique as mudanças no checkout antes de reiniciar o timer. Não faça pull automático de código de issues ou pull requests. Nenhuma entrega altera o CardLine.
+O último comando interrompe novas coletas. Uma rodada em andamento continua. Se houver queda do PC, a próxima coleta retoma primeiro os pedidos em asset-gerando. Em falha de rede durante a publicação, confira as releases antes de repetir. Para atualizar a instalação local, revise e faça o merge na main e abra um pedido Atualizar a fábrica, ou aplique à mão e reinicie o timer. A primeira vez, antes de o worker conhecer esse pedido, é à mão: `git pull --ff-only`, `uv sync --frozen` e `systemctl --user restart asset-factory.timer`. A fábrica nunca traz código de issues, de pull requests ou de outras branches. Nenhuma entrega altera o CardLine.

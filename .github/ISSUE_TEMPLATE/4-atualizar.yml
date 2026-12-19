@@ -1,0 +1,16 @@
+name: Atualizar a fábrica
+description: Faz o worker local avançar para a main deste repositório, reinstalar, rodar os testes e reiniciar o timer.
+title: "[Atualizar] fábrica"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **O que acontece:** na próxima coleta, o PC da GPU traz a main deste repositório só por avanço rápido, roda `uv sync --frozen` e os testes e reinicia o timer. A próxima coleta já usa o código novo. Se a instalação ou os testes falharem, ele volta ao commit anterior e comenta o motivo.
+
+        Ele nunca traz código de issue, de pull request ou de outra branch, e para se a cópia local tiver mudanças sem commit ou não estiver na main.
+  - type: input
+    id: expected
+    attributes:
+      label: Commit esperado
+      description: Opcional. Os primeiros caracteres do commit da main que você quer instalar. Se a main estiver em outro commit, ele não atualiza.
+      placeholder: de79f1c
