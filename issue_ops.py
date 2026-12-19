@@ -188,6 +188,10 @@ WATERS = {
     "Embaixo": "bottom",
 }
 READY = "Nenhum: monto pelos campos abaixo"
+FINISHES = {
+    "Peças do Bosque: monta com os pixels da família, sem GPU": "pecas",
+    "Pintura com IA: Blender e ControlNets na GPU": "pintura",
+}
 REPAINTS = {
     "Pouco: mantém as cores da estrutura": "pouco",
     "Médio: refaz o acabamento e guarda as cores": "medio",
@@ -318,6 +322,16 @@ def parse_layout(fields):
     from layout import expand
 
     expand(data)  # confere tudo antes de entrar na fila da GPU
+    finish = FINISHES.get(
+        fields.get("Acabamento")
+        or "Peças do Bosque: monta com os pixels da família, sem GPU"
+    )
+    if finish is None:
+        raise ValueError("Confira o acabamento.")
+    if finish == "pecas":
+        from kitbash import validate
+
+        validate(data)  # confere o que a montagem aceita antes de entrar na fila
     repaint = REPAINTS.get(
         fields.get("Quanto repintar") or "Médio: refaz o acabamento e guarda as cores"
     )
@@ -327,6 +341,7 @@ def parse_layout(fields):
         "mode": "cenario-3d",
         "name": name,
         "layout": data,
+        "finish": finish,
         "repaint": repaint,
         "seed": seed,
         "count": _count(fields),
@@ -656,8 +671,22 @@ def registry(number):
     return ROOT / "runs" / "pedidos" / f"{number}.json"
 
 
+def generate_kit(job):
+    """A montagem com as peças da família: o pacote sai pronto, com a prévia ao lado do Bosque."""
+    from kitbash import build_kit
+
+    folder = build_kit(job["layout"], ROOT / "runs")
+    note = (
+        "Montado com os próprios pixels das peças do Bosque, recoloridos para o chão pedido. A primeira imagem "
+        "mostra o Bosque à esquerda e o cenário novo à direita, na mesma escala. O ZIP traz o pacote bundle."
+    )
+    return folder, f"{job['name']}-comparacao.png", ["preview.png"], note
+
+
 def generate_layout(job, stage):
     """Etapas 1 e 3: o Blender monta a estrutura e a GPU pinta os candidatos com os dois ControlNets."""
+    if job.get("finish") == "pecas":
+        return generate_kit(job)
     from layout import build_layout
     from paint import CHANGE, paint_layout
 

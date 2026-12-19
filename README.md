@@ -95,7 +95,7 @@ O arquivo scene.json referencia as camadas, os objetos e os pontos do percurso. 
 
 ## Estrutura de cenário no Blender
 
-`uv run --frozen asset-layout layouts/pico-neve.yaml` monta o lugar no Blender sem tela e exporta profundidade, contornos, uma máscara por objeto e a receita do cenário, com a composição exata do layout. Depois, `uv run --frozen asset-paint runs/layout-ID` pinta a estrutura com os ControlNets de profundidade e contorno no estilo da Praia e do Bosque. Pelo GitHub, os pedidos Instalar, Cenário 3D e Escolher pintura fazem o mesmo sem terminal. Veja [docs/cenas.md](docs/cenas.md#estrutura-no-blender).
+`uv run --frozen asset-layout layouts/pico-neve.yaml` monta o lugar no Blender sem tela e exporta profundidade, contornos, uma máscara por objeto e a receita do cenário, com a composição exata do layout. Depois, `uv run --frozen asset-paint runs/layout-ID` pinta a estrutura com os ControlNets de profundidade e contorno no estilo da Praia e do Bosque. `uv run --frozen asset-kit layouts/pico-neve.yaml` monta o mesmo lugar com os próprios pixels das peças do Bosque, recoloridos para a neve, e é o caminho que chega no traço do Bosque. Pelo GitHub, os pedidos Instalar, Cenário 3D e Escolher pintura fazem o mesmo sem terminal. Veja [docs/cenas.md](docs/cenas.md#estrutura-no-blender).
 
 ## Cenário a partir de uma referência
 
