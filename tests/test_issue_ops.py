@@ -261,3 +261,79 @@ def test_cutout_keeps_enclosed_background():
     assert result.getpixel((10, 10))[3] == 255
     image.paste("red", (0, 0, 24, 2))
     assert ops.cutout(image) is None
+
+
+class Shell:
+    """Finge o git, o uv e o systemctl. Guarda cada comando na ordem."""
+
+    def __init__(self, branch="main", dirty="", old="a" * 40, new="b" * 40, fail=()):
+        self.calls = []
+        self.out = {
+            "--abbrev-ref": branch,
+            "--porcelain": dirty,
+            "HEAD": old,
+            "origin/main": new,
+        }
+        self.fail = fail
+
+    def __call__(self, args, **kwargs):
+        self.calls.append(args)
+        if any(word in args for word in self.fail):
+            raise ops.subprocess.CalledProcessError(1, args)
+        key = next((a for a in args if a in self.out), None)
+        out = self.out[key] if key else ("- bbbbbbb Muda algo" if "log" in args else "")
+        return ops.subprocess.CompletedProcess(args, 0, out, "")
+
+
+def test_update_form_and_template():
+    form, fields = labels("4-atualizar.yml")
+    assert form["title"].startswith("[Atualizar]") and fields == ["Commit esperado"]
+    assert ops.parse("### Commit esperado\n\n_No response_\n")["mode"] == "atualizar"
+    assert ops.parse("### Commit esperado\n\nDE79F1C\n")["expected"] == "de79f1c"
+    with pytest.raises(ValueError):
+        ops.parse("### Commit esperado\n\nmain; rm -rf /\n")
+
+
+def test_update_moves_forward_and_restarts_the_timer(monkeypatch):
+    monkeypatch.setattr(ops, "_uv", lambda: "uv")
+    shell = Shell()
+    message = ops.update_factory("bbbbbbb", run=shell)
+    assert "atualizada" in message and "bbbbbbb Muda algo" in message
+    flat = [" ".join(c) for c in shell.calls]
+    assert flat.index("git merge --ff-only --quiet " + "b" * 40) < flat.index(
+        "uv sync --frozen"
+    )
+    assert flat[-1] == "systemctl --user restart asset-factory.timer"
+    assert not any("reset" in c for c in flat)
+
+
+@pytest.mark.parametrize(
+    "shell, expected",
+    [
+        (Shell(branch="outra"), ""),
+        (Shell(dirty=" M issue_ops.py"), ""),
+        (Shell(), "cccccc"),
+        (Shell(fail=("--is-ancestor",)), ""),
+    ],
+)
+def test_update_refuses_before_touching_the_checkout(monkeypatch, shell, expected):
+    monkeypatch.setattr(ops, "_uv", lambda: "uv")
+    with pytest.raises(ops.UpdateRefused):
+        ops.update_factory(expected, run=shell)
+    assert not any("merge" in c and "--ff-only" in c for c in shell.calls)
+    assert not any("systemctl" in c for c in shell.calls)
+
+
+def test_update_rolls_back_when_the_tests_fail(monkeypatch):
+    monkeypatch.setattr(ops, "_uv", lambda: "uv")
+    shell = Shell(fail=("pytest",))
+    with pytest.raises(ops.UpdateRefused, match="voltou"):
+        ops.update_factory(run=shell)
+    flat = [" ".join(c) for c in shell.calls]
+    assert "git reset --hard --quiet " + "a" * 40 in flat
+    assert not any("systemctl" in c for c in flat)
+
+
+def test_update_says_when_nothing_changed(monkeypatch):
+    monkeypatch.setattr(ops, "_uv", lambda: "uv")
+    assert "Já estava" in ops.update_factory(run=Shell(new="a" * 40))
