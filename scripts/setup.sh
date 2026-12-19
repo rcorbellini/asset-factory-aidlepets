@@ -17,4 +17,5 @@ uv pip install --python runtime/venv/bin/python -r backend.lock
 uv venv --allow-existing runtime/blender --python 3.11
 uv pip install --python runtime/blender/bin/python --require-hashes -r blender.lock
 bash scripts/models.sh
+bash scripts/controlnet.sh
 runtime/venv/bin/python scripts/convert.py

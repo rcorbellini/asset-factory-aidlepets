@@ -146,6 +146,10 @@ def versions(cfg):
         "sha256": {
             key: digest(BACKEND / "models" / folder / cfg[key])
             for key, folder in [("checkpoint", "checkpoints"), ("lora", "loras")]
+        }
+        | {
+            f"control-{name}": digest(BACKEND / "models/controlnet" / spec["model"])
+            for name, spec in cfg.get("controls", {}).items()
         },
         "factory": digest(Path(__file__)),
         "dependencies": digest(ROOT / "uv.lock"),
@@ -176,6 +180,19 @@ def generate(
     frozen = dict(cfg, reference="reference.png", workflow="workflow.json")
     (folder / "profile.yaml").write_text(yaml.safe_dump(frozen, allow_unicode=True))
     canvas.save(folder / "input.png")
+    # Mapas de controle (profundidade, contorno): vão no tamanho exato da tela que o ComfyUI recebe.
+    controls = {}
+    for name, spec in cfg.get("controls", {}).items():
+        if name not in ("depth", "lineart"):
+            raise ValueError("Use os controles depth e lineart.")
+        target = folder / f"control-{name}.png"
+        Image.open(profile.parent / spec["image"]).convert("RGB").resize(
+            canvas.size, NEAREST
+        ).save(target)
+        controls[name] = dict(spec, image=target.name)
+    if controls:
+        frozen["controls"] = controls
+        (folder / "profile.yaml").write_text(yaml.safe_dump(frozen, allow_unicode=True))
     meta = {
         "prompt": prompt,
         "seed": seed,
@@ -186,6 +203,7 @@ def generate(
         "hashes": {
             name: digest(folder / name)
             for name in ("reference.png", "profile.yaml", "input.png", "workflow.json")
+            + tuple(f"control-{n}.png" for n in controls)
         },
     }
     save_json(folder / "manifest.json", meta)
@@ -201,6 +219,26 @@ def generate(
             )
         },
     ).json()
+    params = {}
+    for name, spec in controls.items():
+        sent = request(
+            "POST",
+            "/upload/image",
+            data={"overwrite": "true"},
+            files={
+                "image": (
+                    "af-" + meta["hashes"][f"control-{name}.png"] + ".png",
+                    (folder / f"control-{name}.png").read_bytes(),
+                    "image/png",
+                )
+            },
+        ).json()
+        params |= {
+            f"{name}_image": sent["name"],
+            f"{name}_model": spec["model"],
+            f"{name}_strength": spec["strength"],
+            f"{name}_end": spec["end"],
+        }
     size = tuple(v * cfg["scale"] for v in native.size)
     items = [("Referência", native.resize(size, NEAREST))]
     for n in range(seed, seed + count):
@@ -209,7 +247,11 @@ def generate(
         graph = render(
             template,
             dict(
-                cfg, seed=n, image=upload["name"], positive=cfg["style"] + ", " + prompt
+                cfg,
+                **params,
+                seed=n,
+                image=upload["name"],
+                positive=cfg["style"] + ", " + prompt,
             ),
         )
         save_json(target / "prompt.json", graph)
