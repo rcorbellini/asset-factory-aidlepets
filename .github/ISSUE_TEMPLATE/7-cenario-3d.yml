@@ -80,6 +80,16 @@ body:
       label: Descrição
       description: O lugar, em inglês, do mais importante para o menos importante. Itens que começam com "No" ou "Sem" viram o prompt negativo. Com um layout pronto, em branco usa a descrição dele.
       placeholder: snowy alpine mountain clearing, soft white snow with blue-gray shadows, snow-covered dark evergreen pines, grey granite rocks, partially frozen turquoise stream. No characters, no text.
+  - type: dropdown
+    id: repaint
+    attributes:
+      label: Quanto repintar
+      description: Quanto a pintura se afasta das cores do Blender. Com pouco, cada objeto guarda a cor da estrutura; com muito, só a forma, e os pinheiros podem virar pedras.
+      options:
+        - "Pouco: mantém as cores da estrutura"
+        - "Médio: refaz o acabamento e guarda as cores"
+        - "Muito: só a forma da estrutura"
+      default: 1
   - type: input
     id: seed
     attributes:

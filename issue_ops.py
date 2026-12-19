@@ -188,6 +188,11 @@ WATERS = {
     "Embaixo": "bottom",
 }
 READY = "Nenhum: monto pelos campos abaixo"
+REPAINTS = {
+    "Pouco: mantém as cores da estrutura": "pouco",
+    "Médio: refaz o acabamento e guarda as cores": "medio",
+    "Muito: só a forma da estrutura": "muito",
+}
 LAYOUT_NAME = re.compile(r"[a-z][a-z0-9-]{1,30}")
 
 
@@ -313,10 +318,16 @@ def parse_layout(fields):
     from layout import expand
 
     expand(data)  # confere tudo antes de entrar na fila da GPU
+    repaint = REPAINTS.get(
+        fields.get("Quanto repintar") or "Médio: refaz o acabamento e guarda as cores"
+    )
+    if repaint is None:
+        raise ValueError("Confira o quanto repintar.")
     return {
         "mode": "cenario-3d",
         "name": name,
         "layout": data,
+        "repaint": repaint,
         "seed": seed,
         "count": _count(fields),
         "url": None,
@@ -648,7 +659,7 @@ def registry(number):
 def generate_layout(job, stage):
     """Etapas 1 e 3: o Blender monta a estrutura e a GPU pinta os candidatos com os dois ControlNets."""
     from layout import build_layout
-    from paint import paint_layout
+    from paint import CHANGE, paint_layout
 
     missing = missing_extras()
     if missing:
@@ -659,7 +670,8 @@ def generate_layout(job, stage):
     path.write_text(yaml.safe_dump(job["layout"], sort_keys=False, allow_unicode=True))
     folder = build_layout(path, ROOT / "runs")
     with comfy():
-        run = paint_layout(folder, None, job["seed"], job["count"])
+        change = CHANGE[job.get("repaint", "medio")]
+        run = paint_layout(folder, None, job["seed"], job["count"], change=change)
     name = job["name"]
     registry(job["issue"]).parent.mkdir(parents=True, exist_ok=True)
     registry(job["issue"]).write_text(
