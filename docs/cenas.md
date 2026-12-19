@@ -37,6 +37,25 @@ Duplique scenes/bosque.yaml e o perfil correspondente. Dê nomes estáveis às p
 - rim e backfill cobrem só elementos distantes. Confira a cena removendo um objeto por vez. Para poços, água e espuma defina water e a caixa falls. Sem água, omita ambas. Se necessário, em contacts defina o papel e o ponto atingível da margem. A máscara walkable deixa branco o chão transitável e preto o obstáculo fixo. O consumidor acrescenta as colisões dos objetos.
 - Defina spawn e route para provar a travessia. Um ponto consecutivo repetido tenta colher. Use o exemplo de teste da clareira para conferir a ordem e as máscaras. Ajuste a cena à grade de cada consumidor antes de importar.
 
+## Estrutura no Blender
+
+A etapa 1 da pipeline de cenários monta o lugar em 3D antes de qualquer pintura, para a composição sair exata. A receita de layout em layouts/NOME.yaml diz o chão (snow, grass, sand ou stone), a clareira (centro e raios em pixels da guia), os tipos das bordas (pine, rock, bush, crystal, cliff) e a densidade, o lado da água (none, left, right, top, bottom) e a largura, e os objetos do meio com tipo, posição e tamanho. A seed espalha as bordas sempre do mesmo jeito.
+
+```bash
+uv run --frozen asset-layout layouts/pico-neve.yaml
+```
+
+O Blender 4.2 roda sem tela no Python de runtime/blender, instalado pelo setup a partir de blender.lock. A câmera é ortográfica, inclinada 35° da vertical, e o sol vem de cima à esquerda. Um ponto do layout cai no mesmo pixel da guia, e a altura dos objetos sobe na tela. O Cycles no processador leva uns segundos.
+
+A pasta runs/layout-ID traz:
+
+- controle/color.png, depth.png (perto é claro), lineart.png (linhas brancas no preto) e index.png (um inteiro por objeto, em 16 bits), em 752 × 1200, o tamanho que o SD 1.5 recebe com célula 2;
+- controle/masks/NOME.png, uma máscara por objeto, e controle/objects.json com o índice, o tipo, a borda e o pé de cada um;
+- art/NOME/guia.png, profiles/NOME.yaml e scenes/NOME.yaml, com o anel das bordas, a água, as peças do meio com contorno e pé, a partida e o percurso tirados das máscaras, sem adivinhar pela cor;
+- NOME-marcado.png e NOME-mapas.png para conferir.
+
+A cor do render é só bloco de cor. Pintar por cima com os ControlNets de profundidade e contorno é a etapa 3, e gerar cada peça e o chão sem objetos com a mesma câmera é a etapa 4.
+
 ## Receita a partir de uma referência
 
 Para um lugar novo no padrão da Praia e do Bosque, comece por uma pintura vista de cima, sem interface, sem personagens e com o miolo aberto. A Enseada e a Clareira foram pintadas com ImageGen e guardadas em art/. Uma captura do jogo não serve, porque os botões, as barras e os bichinhos viram peças.

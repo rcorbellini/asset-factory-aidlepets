@@ -11,3 +11,5 @@ Use uv run -q pytest -q e confira o cenário em movimento. As pastas runtime, re
 Para personagens, monstros, chefes e poderes visuais use .agents/skills/ator-modular/SKILL.md.
 
 O formato de entrega ao CardLine está em docs/cardline.md e em cardline_spec.py. Ao mudar uma medida, mude os dois e os testes. Cada formulário de pedido usa todos os seus campos. Campo que a geração ignora não entra no formulário.
+
+A estrutura de um cenário novo nasce no Blender (layout.py, blender_scene.py, layouts/). O blender_scene.py roda no Python de runtime/blender, separado do resto, e só fala com a fábrica por arquivos.

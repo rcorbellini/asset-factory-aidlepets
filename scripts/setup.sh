@@ -13,5 +13,8 @@ test "$(git -C runtime/ComfyUI rev-parse HEAD)" = "$revision" || { echo "Confira
 uv venv --allow-existing runtime/venv --python 3.12
 uv pip install --python runtime/venv/bin/python --index-url https://download.pytorch.org/whl/cu128 torch==2.9.1 torchvision==0.24.1 torchaudio==2.9.1
 uv pip install --python runtime/venv/bin/python -r backend.lock
+# O Blender da etapa de estrutura, como pacote Python fixado por hash. Roda sem tela, no processador.
+uv venv --allow-existing runtime/blender --python 3.11
+uv pip install --python runtime/blender/bin/python --require-hashes -r blender.lock
 bash scripts/models.sh
 runtime/venv/bin/python scripts/convert.py
