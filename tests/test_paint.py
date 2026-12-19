@@ -47,6 +47,9 @@ def test_paint_sends_both_controls_and_the_brief(tmp_path):
     assert (
         "alpine mountain clearing" in seen["prompt"] and "characters" in cfg["negative"]
     )
+    # Os pinheiros entram no prompt como copas vistas de cima, e a pintura guarda as cores da estrutura.
+    assert paint.KIND_WORDS["pine"] in seen["prompt"] and "stream" in seen["prompt"]
+    assert cfg["denoise"] == paint.CHANGE["medio"] < 0.9
     assert (folder / "pico-neve-pinturas.png").exists()
     guide = paint.use_painting(folder, run, 6)
     assert Image.open(guide).size == (376, 600)

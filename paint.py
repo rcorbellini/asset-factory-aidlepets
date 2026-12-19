@@ -18,11 +18,27 @@ from scene_draft import FAMILY_STYLE, NEGATIVE, split_brief
 ROOT = Path(__file__).resolve().parent
 DEPTH = "control_v11f1p_sd15_depth_fp16.safetensors"
 LINEART = "control_v11p_sd15_lineart_fp16.safetensors"
+# Quanto a pintura se afasta do bloco de cor do Blender (denoise). Com 0.9, o Pico de neve da issue #21 perdeu o verde
+# dos pinheiros e o riacho numa das seeds: tudo virou pedra cinza. O padrão agora guarda as cores da estrutura.
+CHANGE = {"pouco": 0.5, "medio": 0.65, "muito": 0.85}
+# Vistos de cima, os cones do Blender viram círculos no contorno, e o modelo lê círculo cinza como pedra. Cada tipo
+# presente no layout entra no prompt com o que ele é visto de cima.
+KIND_WORDS = {
+    "pine": "dark green pine tree crowns seen from above",
+    "bush": "round green shrubs",
+    "rock": "grey boulders",
+    "crystal": "glowing ice crystals",
+    "cliff": "rocky cliff ledges",
+}
 
 
-def settings(name, brief):
+def settings(name, brief, change=CHANGE["medio"], kinds=()):
     """O perfil da pintura. Os números são o ponto de partida e ficam no YAML para ajustar sem mexer no código."""
     positive, negative = split_brief(brief)
+    words = [KIND_WORDS[k] for k in dict.fromkeys(kinds) if k in KIND_WORDS]
+    positive = ", ".join(filter(None, [positive, *words]))
+    if not 0.3 <= change <= 0.95:
+        raise ValueError("Use o quanto repintar entre 0.3 e 0.95.")
     profile = {
         "reference": f"../art/{name}/estrutura.png",
         "crop": [0, 0, 752, 1200],
@@ -34,8 +50,8 @@ def settings(name, brief):
         "negative": ", ".join(filter(None, [NEGATIVE, negative])),
         "steps": 30,
         "cfg": 6.5,
-        # O bloco de cor só sugere a paleta; quase tudo vem da difusão, presa pelos dois controles.
-        "denoise": 0.9,
+        # O bloco de cor do Blender dá as cores de cada objeto; a difusão refaz o acabamento, presa pelos controles.
+        "denoise": change,
         "grid": [376, 600],
         "cell": 2,
         "scale": 1,
@@ -51,15 +67,18 @@ def settings(name, brief):
             "lineart": {
                 "image": "../controle/lineart.png",
                 "model": LINEART,
-                "strength": 0.55,
-                "end": 0.6,
+                # Mais fraco e mais curto que a profundidade: o contorno só segura a silhueta no começo.
+                "strength": 0.45,
+                "end": 0.5,
             },
         },
     }
     return profile, positive
 
 
-def paint_layout(folder, brief=None, seed=813, count=3, generate=None):
+def paint_layout(
+    folder, brief=None, seed=813, count=3, generate=None, change=CHANGE["medio"]
+):
     """Gera os candidatos de pintura de uma pasta de layout. Precisa do ComfyUI no ar."""
     import asset_factory as af
 
@@ -68,7 +87,10 @@ def paint_layout(folder, brief=None, seed=813, count=3, generate=None):
     plan = json.loads((folder / "controle/plan.json").read_text())
     name = plan["name"]
     brief = brief or plan.get("brief") or f"{plan['ground']} landscape"
-    profile, positive = settings(name, brief)
+    kinds = sorted({o["kind"] for o in plan["objects"]})
+    profile, positive = settings(name, brief, change, kinds)
+    if plan["stream"]:
+        positive += ", winding blue stream"
     path = folder / "profiles" / f"{name}-pintura.yaml"
     path.write_text(yaml.safe_dump(profile, sort_keys=False, allow_unicode=True))
     run = Path(generate(path, positive, seed, count, output=folder / "pinturas"))
@@ -127,6 +149,12 @@ def main():
     parser.add_argument("--seed", type=int, default=813)
     parser.add_argument("--count", type=int, default=3)
     parser.add_argument(
+        "--change",
+        type=float,
+        default=CHANGE["medio"],
+        help="quanto a pintura se afasta das cores da estrutura (denoise, de 0.3 a 0.95)",
+    )
+    parser.add_argument(
         "--use",
         type=int,
         metavar="SEED",
@@ -137,7 +165,11 @@ def main():
     )
     args = parser.parse_args()
     if args.use is None:
-        print(paint_layout(args.folder, args.brief, args.seed, args.count))
+        print(
+            paint_layout(
+                args.folder, args.brief, args.seed, args.count, change=args.change
+            )
+        )
         return
     runs = sorted((args.folder / "pinturas").iterdir())
     if not runs:

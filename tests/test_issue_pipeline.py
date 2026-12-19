@@ -8,6 +8,7 @@ from PIL import Image
 
 import issue_ops as ops
 import layout
+import paint
 
 
 def labels(name):
@@ -31,6 +32,7 @@ def scene_body(**changes):
         "Água": "À direita",
         "Objetos na clareira": "pinheiro\nrocha 2\ncristal 130 470 0.8",
         "Descrição": "green forest clearing, mossy rocks. No text",
+        "Quanto repintar": "Pouco: mantém as cores da estrutura",
         "Seed": "813",
         "Pinturas": "3",
     }
@@ -57,6 +59,7 @@ def test_templates_match_the_parsers_and_the_queue():
         "Água",
         "Objetos na clareira",
         "Descrição",
+        "Quanto repintar",
         "Seed",
         "Pinturas",
     ]
@@ -71,6 +74,8 @@ def test_templates_match_the_parsers_and_the_queue():
     assert set(by_label["Água"]["options"]) == set(ops.WATERS)
     assert set(by_label["Clareira"]["options"]) == set(ops.CLEARINGS)
     assert set(by_label["Densidade das bordas"]["options"]) == set(ops.DENSITIES)
+    assert list(by_label["Quanto repintar"]["options"]) == list(ops.REPAINTS)
+    assert set(ops.REPAINTS.values()) == set(paint.CHANGE)
     pick, fields = labels("8-escolher-pintura.yml")
     assert pick["title"].strip() in ops.PREFIXES
     assert [f["attributes"]["label"] for f in fields] == [
@@ -99,6 +104,8 @@ def test_install_form():
 def test_scene_form_builds_a_valid_layout():
     job = ops.parse(scene_body())
     assert job["mode"] == "cenario-3d" and job["count"] == 3 and job["seed"] == 813
+    assert job["repaint"] == "pouco"
+    assert ops.parse(scene_body(**{"Quanto repintar": ""}))["repaint"] == "medio"
     data = job["layout"]
     assert data["ground"] == "grass" and data["border"]["kinds"] == ["pine", "bush"]
     assert data["water"]["side"] == "right" and data["brief"].endswith("No text")
@@ -155,6 +162,7 @@ def test_scene_form_defaults_and_ready_layouts():
         {"Pinturas": "9"},
         {"Seed": "abc"},
         {"Descrição": "x" * 4001},
+        {"Quanto repintar": "Tudo"},
     ],
 )
 def test_invalid_scene_form(changes):
@@ -229,7 +237,6 @@ def test_scene_order_needs_the_install(monkeypatch, tmp_path):
 def test_scene_order_and_pick(monkeypatch, tmp_path):
     import contextlib
 
-    import paint
 
     blender = tmp_path / "python"
     blender.write_text("")
@@ -251,7 +258,8 @@ def test_scene_order_and_pick(monkeypatch, tmp_path):
             Image.new("RGB", (4, 4)).save(folder / f"{data['name']}-{extra}.png")
         return folder
 
-    def fake_paint(folder, brief, seed, count):
+    def fake_paint(folder, brief, seed, count, change):
+        assert change == paint.CHANGE["pouco"]
         run = folder / "pinturas" / "20261219-000001"
         run.mkdir(parents=True)
         return run
