@@ -49,6 +49,29 @@ def _hex(*codes):
 
 SNOW = _hex("#bccddd", "#c8d7e5", "#d3e0ec", "#dde8f1", "#e7eff6", "#f1f6fa")
 TEAL = _hex("#0f1f28", "#173239", "#1f4547", "#295a56", "#357064", "#468474")
+# Acentos de cor, como os carvalhos dourados do Bosque: lariços dourados na neve e copas de outono na grama.
+GOLD = _hex("#3a2410", "#6b3f12", "#9c5f17", "#c98a23", "#e3b043", "#f2d27a")
+# A árvore de destaque na neve: o carvalho do Bosque com a copa coberta de gelo.
+FROST = _hex("#2b3b52", "#3f5774", "#5d7a96", "#86a2bd", "#b5cadc", "#e6eef6")
+BARK = _hex("#211c1e", "#3a302f", "#56463f", "#76604f", "#94806b")
+
+
+def frost_oak(a, crown):
+    """O carvalho no inverno: a copa coberta de gelo e o tronco em casca escura, com neve por cima das raízes."""
+    out = snow_tree(a, cover=0.25, palette=FROST)
+    opaque = a[..., 3] > 127
+    trunk = opaque.copy()
+    trunk[:crown] = False
+    hsv = _hsv(a)
+    # No meio da copa, o tronco aparece entre as folhas: os tons escuros e pouco saturados.
+    trunk[:crown] |= opaque[:crown] & (hsv[:crown, ..., 2] < 90)
+    out[..., :3][trunk] = ramp(lum(a), BARK, trunk)[trunk]
+    above = np.zeros_like(opaque)
+    above[1:] = opaque[:-1]
+    out[..., :3][trunk & ~above] = WHITE
+    return out
+
+
 STONE = _hex("#262e3a", "#414c5a", "#5f6b79", "#8592a0")
 ICE = _hex("#174a5c", "#1f6474", "#2a7f88", "#3d9c9f", "#69c1bd", "#bde8e4")
 BANK = _hex("#4a5563", "#67737f", "#8b97a3", "#dce7f1")
@@ -84,7 +107,7 @@ def _hsv(a):
     ).astype(np.float32)
 
 
-def snow_tree(a, cover=0.18):
+def snow_tree(a, cover=0.18, palette=TEAL):
     """Folhagem em verde-azulado frio e neve na borda de cima de cada camada, mais forte do lado da luz."""
     opaque = a[..., 3] > 127
     shade = lum(a)
@@ -93,7 +116,7 @@ def snow_tree(a, cover=0.18):
     trunk = opaque & (rows > h * 0.86) & (_hsv(a)[..., 0] < 30)
     leaf = opaque & ~trunk
     rgb = a[..., :3].copy()
-    rgb[leaf] = ramp(shade, TEAL, leaf)[leaf]
+    rgb[leaf] = ramp(shade, palette, leaf)[leaf]
     above = np.zeros_like(opaque)
     above[1:] = opaque[:-1]
     top = leaf & ~above
@@ -181,7 +204,7 @@ def recolor(theme, kind, a):
 
 
 def kind_of(piece):
-    if piece in TREES or piece == "oak":
+    if piece in TREES or piece == "oak" or piece.startswith("gold-"):
         return "tree"
     return {"boulder": "rock", "stone": "rock", "berries": "bush"}[piece]
 
@@ -232,6 +255,7 @@ def validate(data):
         "density": density,
         "objects": objects,
         "seed": int(data.get("seed", 7)),
+        "feature": bool(data.get("feature", True)),
     }
 
 
@@ -259,16 +283,32 @@ def mirror(a, side):
     return a[:, ::-1] if side == "left" else a
 
 
+def accent(theme, a):
+    """A mesma árvore em cor de destaque: dourada com neve no inverno, de outono na grama."""
+    if theme == "snow":
+        return snow_tree(a, cover=0.14, palette=GOLD)
+    out = a.copy()
+    opaque = a[..., 3] > 127
+    trunk = opaque & (np.indices(opaque.shape)[0] > a.shape[0] * 0.86)
+    leaf = opaque & ~trunk
+    out[..., :3][leaf] = ramp(lum(a), GOLD, leaf)[leaf]
+    return out
+
+
 def sprites(theme):
     """As peças da família já recoloridas: inteira, copa e base (para o jogo esconder o bichinho atrás)."""
     spec = json.loads((FAMILY / "scene.json").read_text())["assets"]
     out = {}
-    for piece in (*TREES, "boulder", "stone", "berries"):
+    for piece in (*TREES, "boulder", "stone", "berries", "oak"):
         full = recolor(theme, kind_of(piece), load(piece))
+        if piece == "oak" and theme == "snow":
+            full = frost_oak(load(piece), spec[piece]["crown"])
         entry = {"full": full, "spec": spec[piece]}
         if piece == "berries":
             entry["empty"] = recolor(theme, "bush", load("berries-empty"))
         out[piece] = entry
+    for piece in TREES:
+        out["gold-" + piece] = {"full": accent(theme, load(piece)), "spec": spec[piece]}
     return out
 
 
@@ -353,6 +393,20 @@ def build_kit(data, output="runs"):
     # As pedras são detalhe: no máximo uma peça em cinco da borda.
     share = min(0.2, len(rocks) / max(1, len(plan["kinds"])))
     step = 23 / math.sqrt(plan["density"])
+    # A árvore de destaque, como o carvalho do Bosque: na borda da clareira, no alto, do lado sem água.
+    feature = None
+    if plan["feature"]:
+        cx, cy, rx, ry = plan["clearing"]
+        sign = 1 if side == "left" else -1
+        fx, fy = cx + sign * 0.62 * rx, cy - 0.70 * ry
+        fx = min(max(fx, 70), W - 70)
+        # Sobe a árvore até sair da frente dos objetos soltos do layout.
+        while fy > 60 and any(
+            abs(x - fx) < 70 and -20 < y - fy < 110 for _, x, y in plan["objects"]
+        ):
+            fy -= 10
+        if not near_water[int(fy), int(fx)]:
+            feature = ("oak", int(fx), int(fy))
     border = []
     y = -30.0
     while y < H + 60:
@@ -362,13 +416,21 @@ def build_kit(data, output="runs"):
             d = float(distance(plan, px, py))
             xi, yi = int(min(max(px, 0), W - 1)), int(min(max(py, 0), H - 1))
             clump = 0.5 + 0.5 * math.sin(px / 37 + seed) * math.sin(py / 29 + 0.3)
+            if feature and abs(px - feature[1]) < 70 and -150 < py - feature[2] < 25:
+                x += step - 3
+                continue
             if (
                 d >= 1.08
                 and not near_water[yi, xi]
                 and rng.random()
                 <= min(1.0, 0.4 + 0.9 * (d - 1.08)) * (0.45 + 0.8 * clump)
             ):
-                if trees and rng.random() >= share:
+                roll = rng.random()
+                if trees and roll < 0.1:
+                    piece = "gold-" + rng.choice(TREES)
+                elif roll < 0.17:
+                    piece = "berries"
+                elif trees and rng.random() >= share:
                     piece = rng.choice(TREES)
                 else:
                     piece = rng.choice(
@@ -390,6 +452,10 @@ def build_kit(data, output="runs"):
     # Peças soltas na clareira: separadas, com copa e base, como no Bosque.
     scene_assets, instances, used = {}, [], {}
     ground_img = image(ground)
+    if feature:
+        used["oak"] = pieces["oak"]
+        instances.append(list(feature))
+        shadow(ground_img, feature[1] + 6, feature[2], 18, SHADOW[theme])
     for i, (kind, x, y) in enumerate(plan["objects"]):
         piece = PIECES[kind][i % len(PIECES[kind])]
         if wet[int(y), int(x)]:

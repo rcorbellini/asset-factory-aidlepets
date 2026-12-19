@@ -45,6 +45,8 @@ O Bosque ficou bom porque a guia veio de um gerador de imagem forte (ImageGen), 
 
 O layout dá a clareira, as bordas, o lado da água e os objetos soltos. A borda é baked em rim.png: mata fechada longe da clareira, tufos soltos perto dela, sombra azul entre as árvores e o alto mais escuro, como a profundidade do Bosque. Os objetos da clareira saem separados, com copa e base, e o pacote passa pelo bundle.export, igual ao do Bosque. A pasta traz NOME-comparacao.png com o Bosque à esquerda e o cenário novo à direita, na mesma escala.
 
+A borda ganha variedade como a do Bosque: uma árvore de destaque (o carvalho, de copa gelada na neve) no alto da clareira, do lado sem água, que vira peça separada e sai da frente dos objetos soltos (desligue com `feature: false` no layout); um em cada dez pinheiros da mata em cor de destaque (lariço dourado na neve, outono na grama); e arbustos de bagas entre as árvores.
+
 Limites: só chão de neve ou grama e água à direita, à esquerda ou sem água, porque o riacho é o do Bosque. O cristal e o penhasco usam a pedra até ganharem peça própria. A variedade é a das peças do Bosque; para mais tipos, a peça nova entra em examples/bosque e no PIECES do kitbash.py.
 
 Pelo GitHub, o pedido Cenário 3D faz isso com o acabamento **Peças do Bosque**, que é o padrão e não usa a GPU.
