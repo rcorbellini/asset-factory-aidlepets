@@ -1,7 +1,11 @@
 ---
 name: ator-modular
-description: Use para desenhar, redesenhar, animar ou revisar pets do AIdlePets na Asset Factory, incluindo fases, afinidades, sprites separados, monstros e efeitos de combate.
+description: Use na Asset Factory para desenhar, animar ou revisar pets, monstrinhos da defesa, chefes e efeitos de combate, incluindo anatomias, idades, afinidades e sprites separados.
 ---
+
+## Antes de gerar um monstrinho
+
+Leia o [guia de monstrinhos](../../../docs/arte-monstrinhos.md). Proponha duas silhuetas, separe as peças pela anatomia e confira os seis clipes nas duas direções. Identifique os eventos que o jogo realmente usa. Guarde a prova em uma leva. O estudo do Caranguejo ainda aguarda validação visual.
 
 ## Antes de gerar um pet
 

@@ -1,6 +1,6 @@
 # Asset Factory
 
-Para pets, consulte o [guia de arte, peças e animações](docs/arte-pets.md).
+Para pets, consulte o [guia de arte, peças e animações](docs/arte-pets.md). Para a defesa, siga o [guia dos monstrinhos](docs/arte-monstrinhos.md). Para lugares, siga o [guia de cenários vivos](docs/arte-cenarios.md).
 
 
 Gerador de assets do projeto **asset-factory-aidlepets**.

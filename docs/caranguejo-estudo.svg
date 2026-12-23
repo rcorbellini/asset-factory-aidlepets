@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="364" viewBox="0 0 960 364" role="img" aria-labelledby="title desc">
+<title id="title">Estudo de leitura do Caranguejo da Praia</title>
+<desc id="desc">As mesmas massas em silhueta, em cor e com as articulações afastadas. A pinça maior fica à esquerda, os olhos passam da linha do casco e as patas formam dois planos.</desc>
+<defs>
+  <g id="legs" fill="#542c3c"><path d="M7 15h14v3h3v2h1v3h-2v-2h-2v-2h-4v2h-6v-2H7v2H5v2H3v-4h2v-2h2z"/></g>
+  <g id="front" fill="#9b3c34"><path d="M9 18h3v2h-1v2H9v2H7v-3h2zM16 18h3v3h2v3h-2v-2h-2v-2h-1z"/></g>
+  <g id="eyes"><path fill="#462938" d="M10 14V9H9V6h1V5h3v1h1v3h-1v5zM16 14V9h-1V6h1V5h3v1h1v3h-1v5z"/><path fill="#fff4c9" d="M10 6h2v1h-2zM16 6h2v1h-2z"/></g>
+  <g id="shell"><path fill="#5e2a36" d="M6 12h2v-2h12v1h2v2h1v4h-2v2h-3v1h-8v-1H7v-2H6z"/><path fill="#b54532" d="M7 13h2v-2h11v1h1v2h1v2h-2v2h-3v1h-6v-1H8v-2H7z"/><path fill="#ec713b" d="M7 13h2v-2h10v1h2v2h-4v1h-6v-1H7z"/><path fill="#ffbc70" d="M9 12h2v-1h4v1h-3v1H9z"/><path fill="#642d38" d="M13 16h4v1h-4z"/></g>
+  <g id="big"><path fill="#612b39" d="M1 7h2V5h2v4h1V7h2V6h1v7H8v2h2v3H6v-2H3v-2H1z"/><path fill="#ce4a2a" d="M2 8h1V6h1v4h3V8h1v5H6v2H4v-2H2z"/><path fill="#ff9b4e" d="M2 8h1V6h1v4H3v2H2zM5 10h2v1H5z"/></g>
+  <g id="small"><path fill="#612b39" d="M20 15h2v-5h2v2h1V9h2v6h-2v2h-5z"/><path fill="#e26739" d="M23 11h1v2h2v2h-3zM25 10h1v2h-1z"/></g>
+  <g id="crab"><use href="#legs"/><use href="#eyes"/><use href="#shell"/><use href="#front"/><use href="#small"/><use href="#big"/></g>
+  <filter id="ink" color-interpolation-filters="sRGB"><feFlood flood-color="#292639"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+</defs>
+<rect width="960" height="364" rx="14" fill="#f8eed7"/>
+<path stroke="#decfae" d="M320 25V340M640 25V340"/>
+<g font-family="sans-serif" text-anchor="middle" fill="#312d3d">
+<g font-size="19" font-weight="bold"><text x="160" y="44">01  Silhueta</text><text x="480" y="44">02  Luz e material</text><text x="800" y="44">03  Grupos de movimento</text></g>
+<g shape-rendering="crispEdges">
+<use href="#crab" transform="translate(48 56) scale(8)" filter="url(#ink)"/>
+<use href="#crab" transform="translate(368 56) scale(8)"/>
+<g transform="translate(716 82) scale(6)">
+<use href="#eyes" y="-7"/><use href="#big" x="-7" y="-1"/><use href="#small" x="7" y="-1"/>
+<use href="#shell"/><use href="#legs" y="6"/><use href="#front" y="10"/>
+</g></g>
+<g font-size="16"><text x="160" y="314">Olhos altos, pinças desiguais</text><text x="480" y="314">Casco quente, juntas frias</text><text x="800" y="314">Dois planos de apoio</text></g>
+</g></svg>

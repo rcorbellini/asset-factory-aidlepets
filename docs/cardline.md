@@ -1,6 +1,6 @@
 # O que o CardLine carrega
 
-Para pets, consulte o [guia de arte, peças e animações](arte-pets.md).
+Para pets, consulte o [guia de arte, peças e animações](arte-pets.md). Para a defesa, siga o [guia dos monstrinhos](arte-monstrinhos.md). Para lugares, siga o [guia de cenários vivos](arte-cenarios.md).
 
 
 A fábrica entrega no formato que o CardLine já lê, para que um pedido vire arquivo do jogo sem conversão à mão. As medidas ficam em `cardline_spec.py`, que confere cada entrega antes de ela sair. Elas vêm do próprio CardLine: `cardline/web/pets/*/manifest.json`, `scripts/bichinho_atlas_384.py`, `tests/test_petlayers.py` e a tabela "As medidas" de `docs/bichinho-arte.md`. Quando o jogo mudar uma medida, mude `cardline_spec.py` e os testes no mesmo commit.

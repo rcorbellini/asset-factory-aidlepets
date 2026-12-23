@@ -1,5 +1,7 @@
 # Do conceito às peças animadas
 
+Antes de montar a receita, leia o [guia de cenários vivos](arte-cenarios.md) e planeje as passagens e os contatos.
+
 ## Fluxo curto
 
 Rode os comandos na raiz. Para difusão, deixe `bash scripts/start.sh` em outro terminal. A exportação do exemplo aprovado funciona offline e dispensa a GPU.

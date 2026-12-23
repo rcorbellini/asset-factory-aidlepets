@@ -1,9 +1,11 @@
 ---
 name: cena-modular
-description: Use no Asset Factory para produzir ou revisar cenários de jogo, refazer peças com ComfyUI, recortar partes animáveis e exportar pacotes independentes. Serve para biomas novos e para atualizar o Bosque.
+description: Use na Asset Factory para criar ou revisar cenários vivos, separar planos e peças, planejar oclusão, água, vento, fauna e interações, regenerar com ComfyUI e exportar pacotes.
 ---
 
 # Cena modular
+
+Leia o [guia de cenários vivos](../../../docs/arte-cenarios.md). Esboce a travessia, os apoios e os alvos antes de gerar. Use a Praça como referência de comportamento. Registre quais ações foram testadas no consumidor e quais ainda dependem de integração.
 
 1. Leia AGENTS.md e docs/cenas.md. Abra a guia aprovada e a última prévia. Para esta família, use art/bosque/clareira.png e art/bosque/bosque-722.png. A interface do consumidor só informa o espaço livre, a escala e as sobreposições.
 2. Escolha a operação mais barata. Para reposicionar ou mudar o vento, edite a receita e reexporte. Para variar uma única peça, use remake. Para uma nova composição, comece pelo rascunho de asset-scene-draft a partir da pintura do lugar, revise a prévia marcada e gere com build-scene.
