@@ -912,6 +912,10 @@ def package(folder, job, stage):
             if path.name == "manifest.json":
                 meta = json.loads(path.read_text())
                 env = meta.get("environment", {})
+                # O kit assina os bytes do manifesto interno, inclusive a formatação.
+                if "system" not in env and "device" not in env:
+                    out.write(path, rel)
+                    continue
                 env.pop("system", None)
                 env.pop("device", None)
                 out.writestr(str(rel), json.dumps(meta, indent=2))

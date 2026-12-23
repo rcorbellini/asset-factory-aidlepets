@@ -241,8 +241,13 @@ def test_archive(tmp_path):
     (folder / "manifest.json").write_text(
         json.dumps({"environment": {"system": {"argv": ["privado"]}}})
     )
+    kit = folder / "kit"
+    kit.mkdir()
+    original = '{"nome":"Mineração"}\n'.encode()
+    (kit / "manifest.json").write_bytes(original)
     with zipfile.ZipFile(ops.package(folder, ops.parse(BODY), tmp_path)) as z:
-        assert sorted(z.namelist()) == ["manifest.json", "pedido.json"]
+        assert z.read("kit/manifest.json") == original
+        assert sorted(z.namelist()) == ["kit/manifest.json", "manifest.json", "pedido.json"]
         assert b"privado" not in z.read("manifest.json")
 
 
