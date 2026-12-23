@@ -150,6 +150,40 @@ def check_kit(folder):
                 break
         src = seq.get("overrides", {}).get("base", {}).get("src", "body.png")
         problems += _check_atlas(folder / src, count, name)
+    if m.get("factory", {}).get("pass") in ("mino", "bolota"):
+        from round_rig import CONTACTS, LAYERS
+
+        if [layer.get("id") for layer in m["layers"]] != list(LAYERS):
+            problems.append("Confira a ordem das camadas da bolota.")
+        for name, (count, ms, loop) in (CLIPS | CONTACTS).items():
+            seq = clips.get(name, {})
+            if (
+                seq.get("frameDurationMs") != ms
+                or seq.get("loop") is not loop
+                or seq.get("frames") != list(range(count))
+            ):
+                problems.append(f"Confira a duração de {name}.")
+            if name in CONTACTS and (
+                seq.get("contactFrame") != 4
+                or not all(
+                    "contact" in frame.get("anchors", {})
+                    for frame in seq.get("frameData", [])
+                )
+            ):
+                problems.append(f"Confira o contato de {name}.")
+            if len(seq.get("frameData", [])) != count:
+                problems.append(f"Faltam âncoras em {name}.")
+            for layer in LAYERS:
+                src = seq.get("overrides", {}).get(layer, {}).get("src")
+                if not src:
+                    problems.append(f"Falta a camada {layer} em {name}.")
+                elif layer == "light" and name not in ("critical", "power"):
+                    if not (folder / src).is_file():
+                        problems.append(f"Falta {src}.")
+                elif layer != "base" or name in CONTACTS:
+                    problems += _check_atlas(
+                        folder / src, count, name, allow_empty=layer == "light"
+                    )
     base = next(
         (layer for layer in m.get("layers", []) if layer.get("id") == "base"), None
     )
@@ -186,7 +220,7 @@ def _int_point(p):
     )
 
 
-def _check_atlas(path, count, name):
+def _check_atlas(path, count, name, allow_empty=False):
     try:
         with Image.open(path) as im:
             if im.mode != "RGBA":
@@ -204,6 +238,8 @@ def _check_atlas(path, count, name):
             for i in range(count):
                 x, y = i % COLUMNS * FRAME, i // COLUMNS * FRAME
                 box = alpha.crop((x, y, x + FRAME, y + FRAME)).getbbox()
+                if not box and allow_empty:
+                    continue
                 if not box:
                     return [f"O quadro {i} de {name} está vazio."]
                 if box[0] == 0 or box[2] == FRAME or box[1] == 0:

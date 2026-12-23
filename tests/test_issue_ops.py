@@ -60,6 +60,7 @@ def test_each_template_matches_its_parser():
     character, fields = labels("1-personagem.yml")
     assert character["title"].strip() in ops.PREFIXES
     assert fields == [
+        "Animação",
         "Nome da espécie",
         "Fase",
         "Corpo",
@@ -376,3 +377,17 @@ def test_new_scene_form():
     ):
         with pytest.raises(ValueError):
             ops.parse(bad)
+
+
+def test_mino_form():
+    body = (
+        CHARACTER.replace("Golem", "Bolota")
+        .replace("Brasa", "Rocha")
+        .replace("Adulto", "Veterano")
+    )
+    body += "\n### Animação\n\nRedesenhar como Mino"
+    assert ops.parse(body)["rig"] == "mino"
+    with pytest.raises(ValueError, match="Rocha"):
+        ops.parse(body.replace("Rocha", "Maré"))
+    with pytest.raises(ValueError, match="inteira"):
+        ops.parse(body.replace("Redesenhar como Mino", "Prancha articulada"))

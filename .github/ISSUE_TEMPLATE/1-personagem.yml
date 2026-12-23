@@ -1,15 +1,23 @@
-name: Personagem para o CardLine
-description: Mande a imagem de um bichinho, monstro ou chefão e receba o kit animado no formato que o CardLine carrega.
+name: Personagem para o AIdlePets
+description: Gere um bichinho com animações, partes, atlas e prévia. Para monstros de 28 px escolha Peça avulsa.
 title: "[Personagem] "
 body:
   - type: markdown
     attributes:
       value: |
-        **O que sai:** a pasta `cardline/web/pets/NOME/` com o manifesto e os atlas de 384 px dos 18 clipes do jogo (idle, andar, correr, ataque, crítico, poder, dano, esquiva, comer, dormir, piscar, vitória, derrota, guarda, olhar, feliz, bravo e triste), o quadro parado de 48×48 em `cardline/petNOME_art/` e a prévia em GIF. Tudo passa pela conferência do contrato antes de chegar aqui.
+        **Bichinho** entrega o modelo de 384 px, quadro nativo de 48 px e GIF. A pasta cardline é o nome interno do jogo. Nenhum pedido instala a arte nas contas.
 
-        **Esta primeira passada** anima o corpo inteiro. Os membros ainda não se articulam, e o segundo elemento, os chapéus, a carta do lendário e o equipamento ficam para a etapa do rig. Veja [o contrato](https://github.com/rcorbellini/asset-factory-aidlepets/blob/main/docs/cardline.md).
+        **Redesenhar como Mino** usa as cores do sprite enviado e a anatomia de cristal do Mino. Escolha Bolota, Rocha, Adulto ou Veterano. **Prancha articulada** usa [o mapa das sete peças](https://github.com/rcorbellini/asset-factory-aidlepets/blob/main/art/mino/partes.png) sem recorte. Ambos entregam 20 clipes. **Silhueta** aceita os demais corpos e move a figura inteira em 18 clipes.
 
-        **Pedido público.** A referência e o resultado ficam visíveis. Use só arte que possa publicar.
+        Pedido público. Envie só desenhos que possa publicar.
+  - type: dropdown
+    id: rig
+    attributes:
+      label: Animação
+      options: [Silhueta, Redesenhar como Mino, Prancha articulada]
+      default: 0
+    validations:
+      required: true
   - type: input
     id: name
     attributes:

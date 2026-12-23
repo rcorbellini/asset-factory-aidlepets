@@ -2,6 +2,8 @@
 
 Gerador de assets do projeto **asset-factory-aidlepets**.
 
+[Ver o Mino em movimento](examples/mino/movimentos.gif) · [Pedir um bichinho](https://github.com/rcorbellini/asset-factory-aidlepets/issues/new?template=1-personagem.yml) · [Recriar as sete peças e os 20 clipes](docs/cardline.md#bolota-articulada-do-aidlepets)
+
 [**Pedir um asset no GitHub**](https://github.com/rcorbellini/asset-factory-aidlepets/issues/new/choose) · [Os três formulários](docs/pedidos.md) · [O que o CardLine carrega](docs/cardline.md) · [Entregas](https://github.com/rcorbellini/asset-factory-aidlepets/releases)
 
 Variações de sprites e cenários por imagem de referência, com geração local em série. Os perfis de exemplo leem arquivos do CardLine na pasta vizinha. O motor só conhece imagens, YAML e grafos JSON.

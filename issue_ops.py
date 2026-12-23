@@ -151,8 +151,25 @@ def parse_character(fields):
         raise ValueError("Confira a fase, o corpo e o elemento.")
     from character import parse_crop
 
+    rigs = {
+        "Silhueta": None,
+        "Redesenhar como Mino": "mino",
+        "Prancha articulada": "bolota",
+    }
+    mode = fields.get("Animação", "Silhueta")
+    if mode not in rigs:
+        raise ValueError("Confira a animação.")
+    rig = rigs[mode]
+    if rig and (body != "bolota" or stage not in ("adulto", "veterano")):
+        raise ValueError("Use Bolota adulta ou veterana para articular.")
+    if rig == "mino" and element != "rocha":
+        raise ValueError("Escolha Rocha para o Mino.")
+    if rig == "bolota" and fields.get("Recorte"):
+        raise ValueError("Use a prancha inteira sem recorte.")
+
     return {
         "mode": "personagem",
+        **({"rig": rig} if rig else {}),
         "name": name,
         "stage": stage,
         "body": body,
@@ -768,7 +785,15 @@ def generate(job, stage):
             job["element"],
             job["crop"],
             ROOT / "runs",
+            rig=job.get("rig"),
         )
+        if job.get("rig"):
+            return (
+                folder,
+                "preview.gif",
+                ["movimentos.gif", "sheet.png"],
+                "20 clipes. O ZIP inclui as peças, os atlas e as animações individuais.",
+            )
         return folder, "preview.gif"
     if job["mode"] == "cenario-novo":
         from scene_draft import draft_scene, repaint

@@ -1,8 +1,6 @@
 """Da imagem de referência ao kit do personagem no formato que o CardLine carrega.
 
-Primeira passada, sem GPU: recorta o personagem, reduz para o quadro nativo de 48 px com a paleta da própria
-referência, anima o corpo inteiro nos 18 clipes do jogo e monta os atlas de 384 px com âncoras por quadro.
-Os membros ainda não se articulam. As camadas de elemento, chapéu, carta e equipamento ficam para a etapa do rig.
+O modo simples anima a silhueta. A prancha de bolota separa as peças, as expressões e os contatos.
 """
 
 import argparse
@@ -361,6 +359,8 @@ def build_character(
     element="brasa",
     crop=None,
     output="runs",
+    *,
+    rig=None,
 ):
     if not SLUG.fullmatch(name):
         raise ValueError(
@@ -373,34 +373,62 @@ def build_character(
     ):
         raise ValueError("Confira a fase, o corpo e o elemento.")
     folder_name, height = spec.STAGES[stage]
-    source = isolate(reference, crop)
-    sprite = reduce(source, height)
+    batch = None
+    if rig is not None:
+        from round_rig import compile_rig, split
+
+        if (
+            rig not in ("bolota", "mino")
+            or body != "bolota"
+            or stage not in ("veterano", "adulto")
+            or (rig == "bolota" and crop)
+            or (rig == "mino" and element != "rocha")
+        ):
+            raise ValueError("Use a prancha de bolota adulta ou veterana sem recorte.")
+        if rig == "mino":
+            from round_rig import repaint
+
+            original = isolate(reference, crop)
+            source, batch, seed = repaint(original, output)
+        else:
+            source = reference.convert("RGBA")
+        parts = split(source)
+        sprite = parts["body"]
+    else:
+        source = isolate(reference, crop)
+        sprite = reduce(source, height)
     folder = Path(output) / (time.strftime("%Y%m%d-%H%M%S-") + uuid4().hex[:8])
     kit = folder / "cardline/web/pets" / name / folder_name
     native = folder / "cardline" / f"pet{name.replace('-', '')}_art"
     kit.mkdir(parents=True)
     native.mkdir(parents=True)
     source.save(folder / "recorte.png")
-    clips = {}
-    for clip, steps in MOTION.items():
-        count = spec.CLIPS[clip][0]
-        if len(steps) != count:
-            raise AssertionError(f"O movimento de {clip} precisa de {count} quadros.")
-        clips[clip] = [pose(sprite, *step) for step in steps]
-    still = clips["idle"][0]
-    still.save(native / f"{stage}.png")
-    animations = {}
-    for clip, frames in clips.items():
-        count, ms, loop = spec.CLIPS[clip]
-        seq = {"frames": list(range(count)), "frameDurationMs": ms, "loop": loop}
-        if clip in spec.STRIKES:
-            seq["releaseFrame"] = spec.RELEASE
-        if clip != "attack":
-            atlas(frames).save(kit / f"pose-{clip}.png")
-            seq["frameData"] = [{"anchors": anchors(f)} for f in frames]
-            seq["overrides"] = {"base": {"src": f"pose-{clip}.png"}}
-        animations[clip] = seq
-    atlas(clips["attack"]).save(kit / "body.png")
+    if rig:
+        clips, animations, layers = compile_rig(parts, folder, kit)
+        clips["idle"][0].save(native / f"{stage}.png")
+    else:
+        clips = {}
+        for clip, steps in MOTION.items():
+            count = spec.CLIPS[clip][0]
+            if len(steps) != count:
+                raise AssertionError(
+                    f"O movimento de {clip} precisa de {count} quadros."
+                )
+            clips[clip] = [pose(sprite, *step) for step in steps]
+        still = clips["idle"][0]
+        still.save(native / f"{stage}.png")
+        animations = {}
+        for clip, frames in clips.items():
+            count, ms, loop = spec.CLIPS[clip]
+            seq = {"frames": list(range(count)), "frameDurationMs": ms, "loop": loop}
+            if clip in spec.STRIKES:
+                seq["releaseFrame"] = spec.RELEASE
+            if clip != "attack":
+                atlas(frames).save(kit / f"pose-{clip}.png")
+                seq["frameData"] = [{"anchors": anchors(f)} for f in frames]
+                seq["overrides"] = {"base": {"src": f"pose-{clip}.png"}}
+            animations[clip] = seq
+        atlas(clips["attack"]).save(kit / "body.png")
     manifest = {
         "version": 1,
         "species": name,
@@ -413,7 +441,9 @@ def build_character(
         "portraitPad": 32,
         "origin": list(spec.ORIGIN),
         "animations": animations,
-        "layers": [
+        "layers": layers
+        if rig
+        else [
             {
                 "id": "base",
                 "src": "body.png",
@@ -426,20 +456,23 @@ def build_character(
             }
         ],
         "skinColors": skin_colors(sprite),
-        "frames": [{"anchors": anchors(f)} for f in clips["attack"]],
+        "frames": animations["attack"]["frameData"]
+        if rig
+        else [{"anchors": anchors(f)} for f in clips["attack"]],
         "sceneScale": 1,
         "factory": {
             "body": body,
             "element": element,
             "stage": stage,
-            "pass": "corpo-inteiro",
+            "pass": rig or "corpo-inteiro",
         },
     }
     (kit / "manifest.json").write_text(
         json.dumps(manifest, indent=1, ensure_ascii=False) + "\n"
     )
     problems = spec.check_kit(kit)
-    preview(clips, folder)
+    if not rig:
+        preview(clips, folder)
     report(
         folder,
         name,
@@ -450,8 +483,11 @@ def build_character(
         kit.relative_to(folder),
         native.relative_to(folder),
         problems,
+        rig,
     )
     meta = {
+        "rig": rig,
+        "clips": list(animations),
         "kind": "character",
         "version": 1,
         "species": name,
@@ -464,6 +500,18 @@ def build_character(
         ),
         "problems": problems,
     }
+    if batch:
+        original.save(folder / "referencia.png")
+        model = json.loads((batch / "manifest.json").read_text())["environment"]
+        meta["repaint"] = {
+            "seed": seed,
+            "model": model["sha256"],
+            "comfyui": model["comfyui"],
+            "profile": digest(Path(__file__).parent / "profiles/mino.yaml"),
+            "master": digest(Path(__file__).parent / "art/mino/partes.png"),
+        }
+        (folder / "workflow.json").write_bytes((batch / "workflow.json").read_bytes())
+        (folder / "profile.yaml").write_bytes((batch / "profile.yaml").read_bytes())
     meta["hashes"] = {
         str(p.relative_to(folder)): digest(p)
         for p in sorted(folder.rglob("*"))
@@ -492,7 +540,7 @@ def preview(clips, folder, zoom=4):
             bg.paste(big, mask=big)
             sheet.paste(bg, (label + i * size, row * size))
             gif.append(bg)
-            durations.append(spec.CLIPS[clip][1])
+            durations.append(spec.CLIPS.get(clip, (8, 125, False))[1])
     sheet.save(folder / "sheet.png")
     gif[0].save(
         folder / "preview.gif",
@@ -503,7 +551,7 @@ def preview(clips, folder, zoom=4):
     )
 
 
-def report(folder, name, stage, body, element, sprite, kit, native, problems):
+def report(folder, name, stage, body, element, sprite, kit, native, problems, rig=None):
     colors = len(np.unique(np.asarray(sprite)[np.asarray(sprite)[..., 3] > 0], axis=0))
     lines = [
         f"# Kit de {name} ({stage})",
@@ -528,6 +576,14 @@ def report(folder, name, stage, body, element, sprite, kit, native, problems):
         "- As outras fases precisam de uma referência própria cada uma.",
         "- No CardLine, ligue a espécie em petart.MODULAR_SPECIES e confira com a skill receber-ator.",
     ]
+    if rig:
+        lines = lines[:4] + [
+            f"Modelo em `{kit}/`. São 20 clipes, quatro camadas e sete peças em parts. Use clips para inspecionar cada ação.",
+            "Ataque, crítico e poder disparam no quadro 6. Beber e colher fazem contato no quadro 4.",
+            "Os atlas de cada ação se completam. Carregue todas as camadas do manifesto.",
+            "Sem equipamento, afinidade secundária ou fases adicionais. Confira no compositor antes de integrar a espécie.",
+            "Conferência concluída." if not problems else str(problems),
+        ]
     (folder / "relatorio.md").write_text("\n".join(lines) + "\n")
 
 
@@ -565,6 +621,7 @@ def main():
     parser.add_argument(
         "--crop", help="esquerda,topo,direita,base em pixels da referência"
     )
+    parser.add_argument("--rig", choices=["bolota", "mino"])
     parser.add_argument("--output", default="runs")
     args = parser.parse_args()
     with Image.open(args.reference) as image:
@@ -577,5 +634,6 @@ def main():
                 args.element,
                 parse_crop(args.crop),
                 args.output,
+                rig=args.rig,
             )
         )

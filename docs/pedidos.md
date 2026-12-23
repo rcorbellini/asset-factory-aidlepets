@@ -4,7 +4,7 @@ Abra [um pedido novo](https://github.com/rcorbellini/asset-factory-aidlepets/iss
 
 | Formulário | Para quê | Campos | O que volta |
 |---|---|---|---|
-| **Personagem** `[Personagem]` | Um bichinho, monstro ou chefão a partir de uma imagem | nome da espécie, fase, corpo, elemento, referência e, numa prancha, o recorte | o kit no formato do CardLine: manifesto, atlas dos 18 clipes, quadro de 48×48, prévia e relatório |
+| **Personagem** `[Personagem]` | Um bichinho do AIdlePets | animação, nome, fase, corpo, elemento, referência e recorte opcional | pacote de 18 ou 20 clipes, atlas, quadro de 48×48, prévia e relatório |
 | **Cenário** `[Cenário]` | Refazer a Praia ou o Bosque | cenário, terreno opcional e seed | o pacote bundle, a prévia e as partes |
 | **Cenário novo** `[Cenário novo]` | Um lugar novo no padrão da Praia e do Bosque | nome do cenário, descrição, referência, quanto mudar e seed | o rascunho da receita com a guia, o perfil e a prévia marcada, mais o primeiro pacote bundle |
 | **Peça avulsa** `[Peça]` | Um item, ícone, comida, monstrinho ou objeto | tipo, estilo, descrição e referência (uma das duas ou ambas), seed e candidatos | cada candidato na medida do tipo, com transparência e o pé na linha do jogo |
@@ -15,7 +15,7 @@ Abra [um pedido novo](https://github.com/rcorbellini/asset-factory-aidlepets/iss
 
 As medidas e o caminho da referência até o kit estão em [docs/cardline.md](cardline.md).
 
-- **Personagem** não usa a GPU. A referência é obrigatória. Um PNG transparente é o melhor. Com fundo, o fundo em volta do personagem precisa ser liso. Numa prancha com vários desenhos, informe a caixa do personagem como esquerda, topo, direita, base, em pixels da imagem. Cada fase pede uma referência e um pedido. Esta primeira passada move o corpo inteiro. Os membros, os olhos, o segundo elemento, os chapéus e o equipamento ainda ficam para a etapa do rig.
+- **Personagem** aceita uma referência em PNG, JPEG ou WebP. Para o Mino, escolha Redesenhar como Mino, nome mino, Veterano, Bolota e Rocha. Anexe o sprite antigo sem equipamento. A GPU usa as cores dele e a guia de cristal. Para outras bolotas com uma prancha de sete peças use Prancha articulada. Para outro corpo, Silhueta move a figura inteira sem GPU. Veja [os exemplos e limites](cardline.md#bolota-articulada-do-aidlepets).
 - **Cenário** usa um candidato. A composição, as máscaras e os objetos vêm da receita versionada em scenes/. Para um lugar novo, use o formulário Cenário novo.
 - **Cenário novo** repinta a referência com a descrição no estilo da Praia e do Bosque, monta o rascunho da receita a partir da pintura nova e depois gera o terreno e as peças com o ComfyUI. A referência dá a composição. A descrição dá o acabamento e o conteúdo, e o modelo lê palavras-chave, não instruções. As peças vêm com nomes genéricos e precisam de revisão antes de a receita entrar no formulário Cenário ([como revisar](cenas.md#receita-a-partir-de-uma-referência)).
 - **Peça avulsa** gera de um a quatro candidatos com seeds consecutivas. Só com texto usa o grafo text2img-v1. Com referência usa img2img-v1. Use PNG, JPEG ou WebP estático de até 8 MiB e 12 megapixels, ou a URL raw deste projeto em art ou examples. A geração acontece na grade de 128 × 128 e depois a peça vai para a medida do tipo. Descreva uma peça por pedido, preferencialmente em inglês.

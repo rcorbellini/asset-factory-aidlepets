@@ -61,7 +61,38 @@ Na linha de comando, sem GPU:
 uv run --frozen asset-character referencia.png --name golem-de-brasa --stage adulto --body golem --element brasa --crop 730,35,975,272
 ```
 
-## Próximas etapas
+## Bolota articulada do AIdlePets
+
+O pacote mantém o caminho interno cardline/web/pets porque o AIdlePets usa esse nome de módulo. Para ver o resultado, abra a [comparação animada](../examples/mino/movimentos.gif) e a [sequência completa](../examples/mino/preview.gif). A referência do Mino é o desenho do jogo sem equipamento. A guia original de peças foi desenhada com ImageGen a partir desse sprite e da direção de arte da Clareira do Ent.
+
+### Repetir o exemplo
+
+O primeiro comando usa a GPU, o perfil profiles/mino.yaml e o ComfyUI local. A fábrica extrai a paleta da referência e deriva a seed dos pixels visíveis do recorte. Uma difusão repinta a prancha inteira. A anatomia continua sendo a do Mino. O segundo comando remonta as animações a partir da prancha pronta, sem GPU. Cada comando imprime a pasta da rodada.
+
+```bash
+uv run --frozen asset-character art/mino/referencia.png --name mino --body bolota --stage veterano --element rocha --rig mino
+uv run --frozen asset-character examples/mino/recorte.png --name mino --body bolota --stage veterano --element rocha --rig bolota
+```
+
+A API recebe o PNG diretamente e devolve o ID e o manifesto. Os arquivos ficam em GET /runs/ID/CAMINHO.
+
+```bash
+curl --data-binary @art/mino/referencia.png -H 'Content-Type: image/png' 'http://127.0.0.1:8190/characters?name=mino&body=bolota&element=rocha&stage=veterano&rig=mino'
+```
+
+### Adaptar a outra bolota
+
+Use a [prancha](../art/mino/partes.png) como gabarito. O PNG deve ser quadrado, transparente, com pelo menos 256 px de lado. O corpo sem membros ocupa a esquerda dos 71% superiores, até 61% da largura. As orelhas ficam à direita, separadas em 80% da largura. Na faixa inferior, separe os dois punhos e os dois pés, nessa ordem, nas divisões de 26%, 52% e 77%. Preserve espaço transparente entre as peças. Confira as coordenadas em round_rig.PARTS. O rosto é desenhado na grade local de 30 × 36 do corpo. Se os olhos ou a boca mudarem de posição, ajuste expression e os pontos de contato em render.
+
+O kit usa quatro camadas. A base reúne orelhas, pés e mão de trás. O corpo inclui o rosto. Os punhos à frente e o brilho do poder têm camadas próprias. Consulte o manifesto para carregar todas. As sete peças de origem ficam em parts. Em clips, cada ação tem uma tira horizontal PNG de quadros 48 × 48 e um GIF. Aos 18 clipes somam-se drink e pick com oito quadros de 125 ms e contactFrame 4. Ataque, crítico e poder mantêm releaseFrame 6. A fábrica entrega arte e pontos de contato. Dano, alvo e trajetória ficam no jogo.
+
+Para conferir no compositor real sem tocar em uma conta, execute o comando abaixo. O script intercepta todos os acessos do navegador e serve apenas o modelo local. Para um personagem com outra anatomia, use Silhueta ou prepare uma guia nova. O modo Mino aceita Bolota de Rocha adulta ou veterana. Não inclui estágios adicionais, equipamento, afinidade secundária nem cadastro automático da espécie.
+
+```bash
+uv run --with playwright python scripts/qa_character.py runs/ID/cardline/web/pets/mino ../aidlepets/cardline/web/petlayers.js
+```
+
+## Próximas etapas para os demais corpos
 
 A primeira passada entrega um kit que carrega e se mexe, mas ainda não substitui o trabalho de arte. O que falta, em ordem:
 

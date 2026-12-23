@@ -79,3 +79,48 @@ def test_pieces_land_on_the_cardline_size(kind):
 def test_bad_names_are_refused(tmp_path):
     with pytest.raises(ValueError):
         build_character(drawing(), "Golem", output=tmp_path)
+
+
+def test_mino_rig_and_api(tmp_path, monkeypatch):
+    from pathlib import Path
+
+    from fastapi.testclient import TestClient
+
+    import api
+
+    monkeypatch.setattr(api, "RUNS", tmp_path)
+    client = TestClient(api.app)
+    image = Path("art/mino/partes.png").read_bytes()
+    response = client.post(
+        "/characters?name=mino&rig=bolota",
+        content=image,
+        headers={"Content-Type": "image/png"},
+    )
+    assert response.status_code == 200, response.text
+    folder = tmp_path / response.json()["run"]
+    kit = folder / "cardline/web/pets/mino"
+    model = json.loads((kit / "manifest.json").read_text())
+    clips = model["animations"]
+    assert set(clips) == set(spec.CLIPS) | {"drink", "pick"}
+    assert len(list((folder / "parts").glob("*.png"))) == 7
+    assert len(list((folder / "clips").glob("*.gif"))) == 20
+
+    def point(clip, index, key):
+        return clips[clip]["frameData"][index]["anchors"][key]
+
+    assert point("walk", 2, "footLeft")[1] < point("walk", 2, "footRight")[1]
+    assert point("walk", 6, "footLeft")[1] > point("walk", 6, "footRight")[1]
+    assert point("attack", 6, "projectile")[0] > point("attack", 3, "projectile")[0]
+    assert point("drink", 4, "mouth") == point("drink", 4, "contact")
+    assert point("pick", 4, "handLeft") == point("pick", 4, "contact")
+    (kit / "pose-walk-fists.png").unlink()
+    assert any("fists" in p for p in spec.check_kit(kit))
+
+
+def test_invalid_sheet_and_body(tmp_path):
+    with pytest.raises(ValueError, match="prancha"):
+        build_character(
+            drawing(), "teste", body="bolota", rig="bolota", output=tmp_path
+        )
+    with pytest.raises(ValueError, match="bolota"):
+        build_character(drawing(), "teste", body="ave", rig="mino", output=tmp_path)
