@@ -1,0 +1,41 @@
+import json
+import runpy
+from pathlib import Path
+
+import pytest
+import yaml
+from PIL import Image
+
+build = runpy.run_path(
+    str(Path(__file__).resolve().parents[1] / "scripts/painted_scene.py")
+)["build"]
+
+RECIPE = Path(__file__).resolve().parents[1] / "scenes/vulcao.yaml"
+
+
+def test_volcano_replay_and_layers(tmp_path):
+    source = build(RECIPE, tmp_path / "first")
+    replay = build(RECIPE, tmp_path / "replay")
+    assert (source / "bundle.json").read_bytes() == (
+        replay / "bundle.json"
+    ).read_bytes()
+    plan = json.loads((source / "bundle.json").read_text())
+    assert plan["size"] == [1024, 1536]
+    assert len(plan["assets"]["firebush"]["parts"]) == 5
+    with Image.open(source / "walkable.png") as floor:
+        for name, x, y in plan["instances"]:
+            if name == "glow":
+                continue
+            assert floor.getpixel((x, y))[0] == 255
+            for part in plan["assets"][name]["parts"]:
+                with Image.open(source / (part["file"] + ".png")) as tile:
+                    assert tile.getchannel("A").getextrema() == (0, 255)
+
+
+def test_empty_outline_has_a_message(tmp_path):
+    spec = yaml.safe_load(RECIPE.read_text())
+    spec["assets"]["basalt"]["outline"] = "1200,50 1400,50 1450,200"
+    recipe = tmp_path / "invalid.yaml"
+    recipe.write_text(yaml.safe_dump(spec))
+    with pytest.raises(ValueError, match="contorno de basalt"):
+        build(recipe, tmp_path / "invalid", RECIPE.parent / spec["guide"])

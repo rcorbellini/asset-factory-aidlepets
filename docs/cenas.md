@@ -129,3 +129,16 @@ uv run --frozen asset-factory remake "$lote" shell --seed 941
 ```
 
 As seis passagens locais são areia, coqueiro, barco, concha, estrela e pedra. Em scenes/praia.yaml, key retira a cor da areia entre as folhas pela distância RGB antes da difusão. bark falso conserva a curva original do tronco. A copa usa cinco gomos no pacote. surf é a amplitude em pixels do avanço da espuma, com ciclo de 16 quadros. A máscara da água permanece fixa. Rochedos e folhagem periférica compõem o recorte de borda. O centro fica vazio para os personagens. Os dois contatos de água são medidos na beira da espuma. Ao alterar a maré, confira os dois no jogo.
+
+## Vulcão
+
+A [prévia da travessia](../examples/vulcao.mp4) usa o compositor do AIdlePets com um percurso de demonstração a 8 quadros por segundo. A [pintura da forja](../art/vulcao/forja.png) fornece o chão e a matéria das peças. As áreas de onde saem os recortes pertencem à paisagem distante. Cada exemplar novo entra em uma área livre. Remover um deles revela o piso original.
+
+```bash
+PYTHONPATH=. uv run --frozen python scripts/painted_scene.py scenes/vulcao.yaml runs/vulcao
+(cd ../aidlepets && uv run python scripts/import_scene.py ../asset-factory/runs/vulcao/bundle --place vulcao)
+```
+
+A [receita](../scenes/vulcao.yaml) usa pixels da pintura de 1024 × 1536. Cada polígono define o alfa do recorte. A âncora é local, a posição de instância é absoluta e o raio físico só ocupa a base. Para mover a peça, altere `at`. Para mudar o formato, revise `outline`, `anchor` e `radius` juntos. Os cinco centros da moita viram gomos independentes com o exportador comum. Os contatos de braseiro, carrinho e lava estão em `contacts`. A saída usa a receita e a pintura versionadas e dispensa difusão, GPU e seed aleatória.
+
+As quedas, os focos de fogo e o voo são desenhados em `cardline/web/petscenery.js` pelo jogo. Se o enquadramento mudar, confira as faixas incandescentes, os pousos e os acessos no consumidor. A prévia mostra passagem atrás e à frente do basalto, aproximação à moita e voo. O teste de ações usa o passeio real em [qa_scene.py](https://github.com/rcorbellini/aidlepets/blob/main/scripts/qa_scene.py). Consulte o [checklist por material](https://github.com/rcorbellini/aidlepets/blob/main/docs/checklist-arte.md) para registrar a próxima revisão.

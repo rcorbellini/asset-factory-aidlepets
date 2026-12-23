@@ -1,5 +1,7 @@
 # Asset Factory
 
+Veja a [travessia do Vulcão](examples/vulcao.mp4), a [receita de montagem](docs/cenas.md#vulcão) e o [checklist de arte do AIdlePets](https://github.com/rcorbellini/aidlepets/blob/main/docs/checklist-arte.md).
+
 Para pets, consulte o [guia de arte, peças e animações](docs/arte-pets.md). Para a defesa, siga o [guia dos monstrinhos](docs/arte-monstrinhos.md). Para lugares, siga o [guia de cenários vivos](docs/arte-cenarios.md).
 
 
