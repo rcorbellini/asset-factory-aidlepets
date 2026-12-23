@@ -1,5 +1,8 @@
 # O que o CardLine carrega
 
+Para pets, consulte o [guia de arte, peças e animações](arte-pets.md).
+
+
 A fábrica entrega no formato que o CardLine já lê, para que um pedido vire arquivo do jogo sem conversão à mão. As medidas ficam em `cardline_spec.py`, que confere cada entrega antes de ela sair. Elas vêm do próprio CardLine: `cardline/web/pets/*/manifest.json`, `scripts/bichinho_atlas_384.py`, `tests/test_petlayers.py` e a tabela "As medidas" de `docs/bichinho-arte.md`. Quando o jogo mudar uma medida, mude `cardline_spec.py` e os testes no mesmo commit.
 
 ## Personagem
@@ -86,7 +89,7 @@ Use a [prancha](../art/mino/partes.png) como gabarito. O PNG deve ser quadrado, 
 
 O kit usa quatro camadas. A base reúne orelhas, pés e mão de trás. O corpo inclui o rosto. Os punhos à frente e o brilho do poder têm camadas próprias. Consulte o manifesto para carregar todas. As sete peças de origem ficam em parts. Em clips, cada ação tem uma tira horizontal PNG de quadros 48 × 48 e um GIF. Aos 18 clipes somam-se drink e pick com oito quadros de 125 ms e contactFrame 4. Ataque, crítico e poder mantêm releaseFrame 6. A fábrica entrega arte e pontos de contato. Dano, alvo e trajetória ficam no jogo.
 
-Para conferir no compositor real sem tocar em uma conta, execute o comando abaixo. O script intercepta todos os acessos do navegador e serve apenas o modelo local. Para um personagem com outra anatomia, use Silhueta ou prepare uma guia nova. O modo Mino aceita Bolota de Rocha adulta ou veterana. Não inclui estágios adicionais, equipamento, afinidade secundária nem cadastro automático da espécie.
+Para conferir no compositor real sem tocar em uma conta, execute o comando abaixo. O script intercepta todos os acessos do navegador e serve apenas o modelo local. Para um personagem com outra anatomia, use Silhueta ou prepare uma guia nova. O modo Mino aceita Bolota de Rocha adulta ou veterana. Mino, Breu e Brotinho incluem a forma pura e cinco afinidades. Os atlas são compartilhados pelas fases. As escalas e as instruções de montagem estão no [pacote de seis famílias](../examples/afinidades). Equipamento e cadastro ficam no jogo.
 
 ```bash
 uv run --with playwright python scripts/qa_character.py runs/ID/cardline/web/pets/mino ../aidlepets/cardline/web/petlayers.js

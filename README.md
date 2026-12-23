@@ -1,5 +1,8 @@
 # Asset Factory
 
+Para pets, consulte o [guia de arte, peças e animações](docs/arte-pets.md).
+
+
 Gerador de assets do projeto **asset-factory-aidlepets**.
 
 [Ver o Mino em movimento](examples/mino/movimentos.gif) · [Pedir um bichinho](https://github.com/rcorbellini/asset-factory-aidlepets/issues/new?template=1-personagem.yml) · [Recriar as sete peças e os 20 clipes](docs/cardline.md#bolota-articulada-do-aidlepets)

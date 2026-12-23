@@ -474,6 +474,11 @@ def build_character(
             **({"element2": "brasa"} if rig == "breu" else {}),
         },
     }
+    from affinities import PRIMARY, ages, install
+
+    install(kit, manifest, rig)
+    if rig in PRIMARY:
+        ages(kit, manifest)
     (kit / "manifest.json").write_text(
         json.dumps(manifest, indent=1, ensure_ascii=False) + "\n"
     )
@@ -588,7 +593,9 @@ def report(folder, name, stage, body, element, sprite, kit, native, problems, ri
             f"Modelo em `{kit}/`. São 20 clipes, quatro camadas e sete peças em parts. Use clips para inspecionar cada ação.",
             "Ataque, crítico e poder disparam no quadro 6. Beber e colher fazem contato no quadro 4.",
             "Os atlas de cada ação se completam. Carregue todas as camadas do manifesto.",
-            "Sem equipamento, afinidade secundária ou fases adicionais. Confira no compositor antes de integrar a espécie.",
+            "As cinco afinidades incluem apêndices e paletas. Filhote e jovem usam o atlas em escalas diferentes."
+            if rig in ("mino", "brotinho", "breu")
+            else "A prancha avulsa não inclui afinidades.",
             "Conferência concluída." if not problems else str(problems),
         ]
     (folder / "relatorio.md").write_text("\n".join(lines) + "\n")

@@ -1,6 +1,6 @@
 # Brotinho
 
-Bolota adulta de Folha sem afinidade secundária. O broto lança uma semente no quadro 6 do ataque. A folha direita alcança o fruto e a boca encontra a água no quadro 4 de cada gesto.
+Bolota de Folha. Cada afinidade secundária abre uma flor diferente na haste. O broto lança uma semente no quadro 6 do ataque. A folha direita alcança o fruto e a boca encontra a água no quadro 4 de cada gesto.
 
 [Movimentos](../../examples/brotinho/movimentos.gif) · [Todas as animações](../../examples/brotinho/preview.gif)
 

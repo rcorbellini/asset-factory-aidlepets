@@ -8,7 +8,7 @@ Entregue terreno limpo, camadas, peças com transparência, partes móveis, esta
 
 Use uv run -q pytest -q e confira o cenário em movimento. As pastas runtime, references e runs são locais. Ao trocar o formato, atualize o exportador, os testes e docs/cenas.md. Avise sobre incompatibilidades com o importador do consumidor.
 
-Para personagens, monstros, chefes e poderes visuais use .agents/skills/ator-modular/SKILL.md.
+Para personagens, monstros, chefes e poderes visuais use .agents/skills/ator-modular/SKILL.md. Antes de desenhar um pet, leia docs/arte-pets.md e compare com examples/afinidades/pacote-idle.png.
 
 O formato de entrega ao CardLine está em docs/cardline.md e em cardline_spec.py. Ao mudar uma medida, mude os dois e os testes. Cada formulário de pedido usa todos os seus campos. Campo que a geração ignora não entra no formulário.
 

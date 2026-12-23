@@ -12,4 +12,4 @@ Para repetir a partir da raiz da fábrica, com os modelos instalados, rode
 uv run asset-character art/breu/referencia.png --name breu --body golem --element sombra --stage adulto --rig breu
 ```
 
-Pela API, use `POST /characters?name=breu&body=golem&element=sombra&stage=adulto&rig=breu` com o PNG no corpo. O pacote guarda a seed, o workflow, as versões e os hashes. No AIdlePets, preserve o emblema lendário de Sombra ao importar e limite o modelo à combinação acima.
+Pela API, use `POST /characters?name=breu&body=golem&element=sombra&stage=adulto&rig=breu` com o PNG no corpo. O pacote guarda a seed, o workflow, as versões e os hashes. No AIdlePets, preserve o emblema lendário de Sombra ao importar e mantenha as cinco variações de afinidade. A forma pura de Sombra usa luz violeta.

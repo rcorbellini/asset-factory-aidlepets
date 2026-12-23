@@ -155,8 +155,24 @@ def check_kit(folder):
         import sprout_rig
         from round_rig import CONTACTS, LAYERS
 
+        if rig != "bolota":
+            expected = set(ELEMENTS) - {m.get("primary")}
+            growth = [layer for layer in m["layers"] if layer.get("anchor") == "growth"]
+            if {
+                layer.get("when", {}).get("element2") for layer in growth
+            } != expected or len(growth) != 5:
+                problems.append(
+                    "Gere um crescimento para cada uma das cinco afinidades."
+                )
+            if set(m.get("affinityColors", {})) != set(ELEMENTS):
+                problems.append("Faltam as paletas de afinidade.")
+            for layer in growth:
+                if not (folder / layer["src"]).is_file():
+                    problems.append(f"Falta {layer['src']}.")
         planes = sprout_rig.LAYERS if rig == "brotinho" else LAYERS
-        if [layer.get("id") for layer in m["layers"]] != list(planes):
+        if [layer.get("id") for layer in m["layers"] if layer.get("atlas")] != list(
+            planes
+        ):
             problems.append("Confira a ordem das camadas do personagem.")
         for name, (count, ms, loop) in (CLIPS | CONTACTS).items():
             seq = clips.get(name, {})
