@@ -155,13 +155,17 @@ def parse_character(fields):
         "Silhueta": None,
         "Redesenhar como Mino": "mino",
         "Redesenhar como Breu": "breu",
+        "Redesenhar como Brotinho": "brotinho",
         "Prancha articulada": "bolota",
     }
     mode = fields.get("Animação", "Silhueta")
     if mode not in rigs:
         raise ValueError("Confira a animação.")
     rig = rigs[mode]
-    if rig == "breu":
+    if rig == "brotinho":
+        if (body, element, stage) != ("bolota", "folha", "adulto"):
+            raise ValueError("Escolha Bolota adulta de Folha para o Brotinho.")
+    elif rig == "breu":
         if (body, element, stage) != ("golem", "sombra", "adulto"):
             raise ValueError("Escolha Golem adulto de Sombra para o Breu.")
     elif rig and (body != "bolota" or stage not in ("adulto", "veterano")):

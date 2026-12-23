@@ -150,11 +150,14 @@ def check_kit(folder):
                 break
         src = seq.get("overrides", {}).get("base", {}).get("src", "body.png")
         problems += _check_atlas(folder / src, count, name)
-    if m.get("factory", {}).get("pass") in ("mino", "bolota"):
+    rig = m.get("factory", {}).get("pass")
+    if rig in ("mino", "bolota", "brotinho", "breu"):
+        import sprout_rig
         from round_rig import CONTACTS, LAYERS
 
-        if [layer.get("id") for layer in m["layers"]] != list(LAYERS):
-            problems.append("Confira a ordem das camadas da bolota.")
+        planes = sprout_rig.LAYERS if rig == "brotinho" else LAYERS
+        if [layer.get("id") for layer in m["layers"]] != list(planes):
+            problems.append("Confira a ordem das camadas do personagem.")
         for name, (count, ms, loop) in (CLIPS | CONTACTS).items():
             seq = clips.get(name, {})
             if (
@@ -173,7 +176,7 @@ def check_kit(folder):
                 problems.append(f"Confira o contato de {name}.")
             if len(seq.get("frameData", [])) != count:
                 problems.append(f"Faltam âncoras em {name}.")
-            for layer in LAYERS:
+            for layer in planes:
                 src = seq.get("overrides", {}).get(layer, {}).get("src")
                 if not src:
                     problems.append(f"Falta a camada {layer} em {name}.")

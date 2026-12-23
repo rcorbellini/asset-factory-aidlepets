@@ -410,3 +410,14 @@ def test_breu_form():
     for old, new in [("Sombra", "Brasa"), ("Golem", "Bolota"), ("Adulto", "Veterano")]:
         with pytest.raises(ValueError, match="Breu"):
             ops.parse(body.replace(old, new))
+
+
+def test_sprout_form():
+    body = (
+        CHARACTER.replace("Brasa", "Folha").replace("Golem", "Bolota")
+        + "\n### Animação\n\nRedesenhar como Brotinho"
+    )
+    assert ops.parse(body)["rig"] == "brotinho"
+    for old, new in [("Folha", "Brasa"), ("Bolota", "Golem"), ("Adulto", "Veterano")]:
+        with pytest.raises(ValueError, match="Brotinho"):
+            ops.parse(body.replace(old, new))

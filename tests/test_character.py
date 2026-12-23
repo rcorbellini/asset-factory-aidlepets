@@ -147,3 +147,27 @@ def test_breu_joints_and_eyes():
     for clip, anchor in (("drink", "mouth"), ("pick", "handLeft")):
         points = frame(clip, 4)[2]
         assert points["contact"] == points[anchor]
+
+
+def test_sprout_seeds_and_leaf_contacts():
+    from pathlib import Path
+
+    import round_rig
+    import sprout_rig
+
+    with Image.open(Path(__file__).parents[1] / "art/brotinho/partes.png") as sheet:
+        parts = round_rig.split(sheet, "brotinho")
+    assert set(parts) == set(sprout_rig.PARTS)
+    for clip, (count, *_) in (spec.CLIPS | round_rig.CONTACTS).items():
+        for i in range(count):
+            frame, layers, points = sprout_rig.render(parts, clip, i)
+            left, top, right, bottom = frame.getbbox()
+            assert min(left, top) > 0 and max(right, bottom) < 48, (clip, i)
+            if clip in spec.STRIKES and i == spec.RELEASE:
+                assert points["projectile"][1] < points["eyes"][1]
+                assert layers["light"].getbbox()
+            if clip in round_rig.CONTACTS and i == 4:
+                assert (
+                    points["contact"]
+                    == points["mouth" if clip == "drink" else "handRight"]
+                )

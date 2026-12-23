@@ -1,0 +1,15 @@
+reference: ../art/brotinho/partes.png
+workflow: ../workflows/img2img-v1.json
+checkpoint: v1-5-pruned-emaonly-fp16.safetensors
+lora: sedatal-kohya.safetensors
+strength: 0.48
+style: "naturalistic pixel art RPG companion, soft green seedling, cream belly, pink smile, glossy dark eyes, curved leaves with dew, daisy, lime and pine greens, organic rounded shapes"
+negative: "text, interface, letters, landscape, additional eyes, extra limbs, blurry, watermark"
+steps: 20
+cfg: 5.0
+denoise: 0.15
+grid: [384,384]
+cell: 2
+scale: 1
+mask: true
+palette: none

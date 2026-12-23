@@ -6,6 +6,7 @@ import numpy as np
 from PIL import Image, ImageDraw
 
 import cardline_spec as spec
+import sprout_rig
 
 # Caixas em milésimos da prancha. As medidas de destino são pixels da grade de 48.
 PARTS = {
@@ -44,7 +45,8 @@ def split(image, rig=None):
     ):
         raise ValueError("Use a prancha quadrada transparente com sete peças.")
     parts = {}
-    for name, (box, size) in (GOLEM if rig == "breu" else PARTS).items():
+    boxes = {"breu": GOLEM, "brotinho": sprout_rig.PARTS}.get(rig, PARTS)
+    for name, (box, size) in boxes.items():
         crop = image.crop(tuple(round(n * image.width / 1000) for n in box))
         if not crop.convert("RGBA").getbbox():
             raise ValueError(f"Falta a peça {name} na prancha.")
@@ -297,6 +299,7 @@ def render(parts, clip, i, rig=None):
 def compile_rig(parts, folder, kit, rig=None):
     from character import atlas, preview
 
+    planes = sprout_rig.LAYERS if rig == "brotinho" else LAYERS
     assets = folder / "parts"
     assets.mkdir()
     for name, image in parts.items():
@@ -304,7 +307,12 @@ def compile_rig(parts, folder, kit, rig=None):
     clips = {}
     animations = {}
     for clip, (count, ms, loop) in (spec.CLIPS | CONTACTS).items():
-        poses = [render(parts, clip, i, rig) for i in range(count)]
+        poses = [
+            sprout_rig.render(parts, clip, i)
+            if rig == "brotinho"
+            else render(parts, clip, i, rig)
+            for i in range(count)
+        ]
         frames = [p[0] for p in poses]
         clips[clip] = frames
         seq = {
@@ -318,7 +326,7 @@ def compile_rig(parts, folder, kit, rig=None):
             seq["releaseFrame"] = spec.RELEASE
         if clip in CONTACTS:
             seq["contactFrame"] = 4
-        for key in LAYERS:
+        for key in planes:
             file = (
                 ("body" if clip == "attack" else "pose-" + clip)
                 + ("" if key == "base" else "-" + key)
@@ -343,7 +351,7 @@ def compile_rig(parts, folder, kit, rig=None):
             disposal=2,
         )
     layers = []
-    for i, key in enumerate(LAYERS):
+    for i, key in enumerate(planes):
         layer = {
             "id": key,
             "src": animations["attack"]["overrides"][key]["src"],
@@ -356,7 +364,7 @@ def compile_rig(parts, folder, kit, rig=None):
             layer["when"] = {"effects": True}
         layers.append(layer)
     preview(clips, folder, zoom=3)
-    gallery(clips, folder)
+    gallery(clips, folder, rig)
     return clips, animations, layers
 
 
@@ -397,7 +405,7 @@ def repaint(reference, output, rig="mino"):
     return sheet, batch, seed
 
 
-def gallery(clips, folder):
+def gallery(clips, folder, rig=None):
     """Mostra as ações lado a lado no relógio de cada clipe."""
     from PIL import ImageFont
 
@@ -406,7 +414,7 @@ def gallery(clips, folder):
         "idle": "Repouso",
         "walk": "Andar",
         "run": "Correr",
-        "attack": "Soco",
+        "attack": "Semente" if rig == "brotinho" else "Soco",
         "critical": "Crítico",
         "power": "Poder",
         "guard": "Guarda",

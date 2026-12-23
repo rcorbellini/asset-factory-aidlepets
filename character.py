@@ -377,7 +377,10 @@ def build_character(
     if rig is not None:
         from round_rig import compile_rig, split
 
-        if rig == "breu":
+        if rig == "brotinho":
+            if (body, element, stage) != ("bolota", "folha", "adulto"):
+                raise ValueError("Escolha Bolota adulta de Folha para o Brotinho.")
+        elif rig == "breu":
             if (body, element, stage) != ("golem", "sombra", "adulto"):
                 raise ValueError("Escolha Golem adulto de Sombra para o Breu.")
         elif (
@@ -388,7 +391,7 @@ def build_character(
             or (rig == "mino" and element != "rocha")
         ):
             raise ValueError("Use a prancha de bolota adulta ou veterana sem recorte.")
-        if rig in ("mino", "breu"):
+        if rig in ("mino", "breu", "brotinho"):
             from round_rig import repaint
 
             original = isolate(reference, crop)
@@ -625,7 +628,7 @@ def main():
     parser.add_argument(
         "--crop", help="esquerda,topo,direita,base em pixels da referência"
     )
-    parser.add_argument("--rig", choices=["bolota", "mino", "breu"])
+    parser.add_argument("--rig", choices=["bolota", "mino", "breu", "brotinho"])
     parser.add_argument("--output", default="runs")
     args = parser.parse_args()
     with Image.open(args.reference) as image:
