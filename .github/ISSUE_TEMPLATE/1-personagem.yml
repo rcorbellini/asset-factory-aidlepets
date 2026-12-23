@@ -7,6 +7,8 @@ body:
       value: |
         **Bichinho** entrega o modelo de 384 px, quadro nativo de 48 px e GIF. A pasta cardline é o nome interno do jogo. Nenhum pedido instala a arte nas contas.
 
+        **Redesenhar como Breu** usa a paleta enviada no Golem adulto de Sombra com Brasa. Escolha Golem, Sombra e Adulto.
+
         **Redesenhar como Mino** usa as cores do sprite enviado e a anatomia de cristal do Mino. Escolha Bolota, Rocha, Adulto ou Veterano. **Prancha articulada** usa [o mapa das sete peças](https://github.com/rcorbellini/asset-factory-aidlepets/blob/main/art/mino/partes.png) sem recorte. Ambos entregam 20 clipes. **Silhueta** aceita os demais corpos e move a figura inteira em 18 clipes.
 
         Pedido público. Envie só desenhos que possa publicar.
@@ -14,7 +16,7 @@ body:
     id: rig
     attributes:
       label: Animação
-      options: [Silhueta, Redesenhar como Mino, Prancha articulada]
+      options: [Silhueta, Redesenhar como Mino, Redesenhar como Breu, Prancha articulada]
       default: 0
     validations:
       required: true

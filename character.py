@@ -377,7 +377,10 @@ def build_character(
     if rig is not None:
         from round_rig import compile_rig, split
 
-        if (
+        if rig == "breu":
+            if (body, element, stage) != ("golem", "sombra", "adulto"):
+                raise ValueError("Escolha Golem adulto de Sombra para o Breu.")
+        elif (
             rig not in ("bolota", "mino")
             or body != "bolota"
             or stage not in ("veterano", "adulto")
@@ -385,14 +388,14 @@ def build_character(
             or (rig == "mino" and element != "rocha")
         ):
             raise ValueError("Use a prancha de bolota adulta ou veterana sem recorte.")
-        if rig == "mino":
+        if rig in ("mino", "breu"):
             from round_rig import repaint
 
             original = isolate(reference, crop)
-            source, batch, seed = repaint(original, output)
+            source, batch, seed = repaint(original, output, rig)
         else:
             source = reference.convert("RGBA")
-        parts = split(source)
+        parts = split(source, rig)
         sprite = parts["body"]
     else:
         source = isolate(reference, crop)
@@ -404,7 +407,7 @@ def build_character(
     native.mkdir(parents=True)
     source.save(folder / "recorte.png")
     if rig:
-        clips, animations, layers = compile_rig(parts, folder, kit)
+        clips, animations, layers = compile_rig(parts, folder, kit, rig)
         clips["idle"][0].save(native / f"{stage}.png")
     else:
         clips = {}
@@ -465,6 +468,7 @@ def build_character(
             "element": element,
             "stage": stage,
             "pass": rig or "corpo-inteiro",
+            **({"element2": "brasa"} if rig == "breu" else {}),
         },
     }
     (kit / "manifest.json").write_text(
@@ -507,8 +511,8 @@ def build_character(
             "seed": seed,
             "model": model["sha256"],
             "comfyui": model["comfyui"],
-            "profile": digest(Path(__file__).parent / "profiles/mino.yaml"),
-            "master": digest(Path(__file__).parent / "art/mino/partes.png"),
+            "profile": digest(Path(__file__).parent / f"profiles/{rig}.yaml"),
+            "master": digest(Path(__file__).parent / f"art/{rig}/partes.png"),
         }
         (folder / "workflow.json").write_bytes((batch / "workflow.json").read_bytes())
         (folder / "profile.yaml").write_bytes((batch / "profile.yaml").read_bytes())
@@ -621,7 +625,7 @@ def main():
     parser.add_argument(
         "--crop", help="esquerda,topo,direita,base em pixels da referência"
     )
-    parser.add_argument("--rig", choices=["bolota", "mino"])
+    parser.add_argument("--rig", choices=["bolota", "mino", "breu"])
     parser.add_argument("--output", default="runs")
     args = parser.parse_args()
     with Image.open(args.reference) as image:

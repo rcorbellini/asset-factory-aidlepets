@@ -247,7 +247,11 @@ def test_archive(tmp_path):
     (kit / "manifest.json").write_bytes(original)
     with zipfile.ZipFile(ops.package(folder, ops.parse(BODY), tmp_path)) as z:
         assert z.read("kit/manifest.json") == original
-        assert sorted(z.namelist()) == ["kit/manifest.json", "manifest.json", "pedido.json"]
+        assert sorted(z.namelist()) == [
+            "kit/manifest.json",
+            "manifest.json",
+            "pedido.json",
+        ]
         assert b"privado" not in z.read("manifest.json")
 
 
@@ -396,3 +400,13 @@ def test_mino_form():
         ops.parse(body.replace("Rocha", "Maré"))
     with pytest.raises(ValueError, match="inteira"):
         ops.parse(body.replace("Redesenhar como Mino", "Prancha articulada"))
+
+
+def test_breu_form():
+    body = (
+        CHARACTER.replace("Brasa", "Sombra") + "\n### Animação\n\nRedesenhar como Breu"
+    )
+    assert ops.parse(body)["rig"] == "breu"
+    for old, new in [("Sombra", "Brasa"), ("Golem", "Bolota"), ("Adulto", "Veterano")]:
+        with pytest.raises(ValueError, match="Breu"):
+            ops.parse(body.replace(old, new))

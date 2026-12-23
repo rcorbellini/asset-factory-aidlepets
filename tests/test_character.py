@@ -124,3 +124,26 @@ def test_invalid_sheet_and_body(tmp_path):
         )
     with pytest.raises(ValueError, match="bolota"):
         build_character(drawing(), "teste", body="ave", rig="mino", output=tmp_path)
+
+
+def test_breu_joints_and_eyes():
+    from pathlib import Path
+
+    import round_rig as rig
+
+    with Image.open(Path(__file__).parents[1] / "art/breu/partes.png") as image:
+        parts = rig.split(image, "breu")
+    assert set(parts) == set(rig.GOLEM)
+
+    def frame(clip, i):
+        return rig.render(parts, clip, i, "breu")
+
+    assert (
+        frame("blink", 2)[1]["body"].tobytes() != frame("idle", 0)[1]["body"].tobytes()
+    )
+    assert (
+        frame("attack", 6)[2]["projectile"][0] > frame("attack", 3)[2]["projectile"][0]
+    )
+    for clip, anchor in (("drink", "mouth"), ("pick", "handLeft")):
+        points = frame(clip, 4)[2]
+        assert points["contact"] == points[anchor]

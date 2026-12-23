@@ -1,0 +1,15 @@
+reference: ../art/breu/partes.png
+workflow: ../workflows/img2img-v1.json
+checkpoint: v1-5-pruned-emaonly-fp16.safetensors
+lora: sedatal-kohya.safetensors
+strength: 0.48
+style: "naturalistic pixel art RPG companion, squat obsidian golem, deep violet amethyst planes, amber ember eyes, gold cuffs, magma cracks, lavender crystal horns, top left light, clean clusters"
+negative: "text, interface, letters, landscape, additional eyes, extra limbs, blurry, watermark"
+steps: 20
+cfg: 5.0
+denoise: 0.19
+grid: [384,384]
+cell: 2
+scale: 1
+mask: true
+palette: none

@@ -1,4 +1,4 @@
-"""Articulação de bolotas com sete peças numa guia quadrada transparente."""
+"""Articulação de bolotas e golens com sete peças numa guia quadrada transparente."""
 
 import math
 
@@ -23,7 +23,18 @@ INK = "#101425"
 ICE = "#8ffafa"
 
 
-def split(image):
+GOLEM = {
+    "body": ((0, 0, 610, 690), (32, 30)),
+    "hornL": ((615, 0, 800, 690), (7, 10)),
+    "hornR": ((800, 0, 1000, 690), (7, 10)),
+    "handL": ((0, 690, 252, 1000), (13, 12)),
+    "handR": ((252, 690, 500, 1000), (13, 12)),
+    "footL": ((500, 690, 746, 1000), (12, 8)),
+    "footR": ((746, 690, 1000, 1000), (12, 8)),
+}
+
+
+def split(image, rig=None):
     from character import isolate
 
     if (
@@ -33,7 +44,7 @@ def split(image):
     ):
         raise ValueError("Use a prancha quadrada transparente com sete peças.")
     parts = {}
-    for name, (box, size) in PARTS.items():
+    for name, (box, size) in (GOLEM if rig == "breu" else PARTS).items():
         crop = image.crop(tuple(round(n * image.width / 1000) for n in box))
         if not crop.convert("RGBA").getbbox():
             raise ValueError(f"Falta a peça {name} na prancha.")
@@ -96,9 +107,33 @@ def expression(body, clip, i):
     return p
 
 
-def render(parts, clip, i):
+def golem_face(body, clip, i):
+    face = body.copy()
+    d = ImageDraw.Draw(face)
+    shut = (
+        clip in ("sleep", "defeat", "hurt")
+        or (clip == "blink" and i in (1, 2))
+        or (clip == "drink" and 3 <= i <= 5)
+    )
+    for x, side in ((19, 1), (24, -1)):
+        d.rectangle((x, 7, x + 2, 9), fill="#1c0c27")
+        if shut:
+            d.line((x, 9, x + 2, 9), fill="#633776")
+        elif clip in ("happy", "victory", "sad"):
+            rise = -1 if clip == "sad" else 1
+            d.line([(x, 8), (x + 1, 8 - rise), (x + 2, 8)], fill="#ffe88a")
+        else:
+            d.rectangle((x, 7, x + 2, 8), fill="#ff9b2c")
+            d.point((x + 1, 8), fill="#fff7b4")
+            if clip in ("angry", "guard", "attack", "critical"):
+                d.line((x + 1, 7, x + 1 + side, 7), fill="#1c0c27")
+    return face
+
+
+def render(parts, clip, i, rig=None):
     from character import MOTION, _effect, anchors
 
+    golem = rig == "breu"
     layers = {k: Image.new("RGBA", (48, 48)) for k in LAYERS}
     dx, dy, bend, fx = MOTION[clip][i] if clip in MOTION else (0, 0, 0, None)
     if isinstance(bend, str):
@@ -108,6 +143,10 @@ def render(parts, clip, i):
         bend = beat * 2
     x = 8 + dx + beat // 2
     y = 6 + max(-4, dy) + bend
+    if golem:
+        bend = min(9, bend)
+        x = min(14, x)
+        y = 11 + max(-3, dy) + bend
     # A sola fica presa durante a passada de apoio. O pé livre avança em arco.
     stride = (0, 2, 3, 2, 0, -2, -3, -2)[i % 8] if clip in ("walk", "run") else 0
     lift = (0, 2, 3, 2, 0, 0, 0, 0)
@@ -137,15 +176,28 @@ def render(parts, clip, i):
             "base",
             "foot" + side[0],
             (11 if left else 26) + travel + dx // 2,
-            39 - high + jump,
+            (38 if golem else 39) - high + jump,
         )
+        if golem:
+            place(
+                "base",
+                "horn" + side[0],
+                x + (13 if left else 21),
+                y - 6,
+                sign * min(8, bend * 2),
+            )
+            continue
         tilt = sign * (min(58, bend * 6) + stride * 2 + (-8 if clip == "watch" else 0))
         place(
             "base", "ear" + side[0], x + (3 if left else 19), y - 4 + min(5, bend), tilt
         )
-    body = expression(parts["body"], clip, i)
+    body = (
+        golem_face(parts["body"], clip, i)
+        if golem
+        else expression(parts["body"], clip, i)
+    )
     if bend:
-        body = body.resize((30, 36 - bend), Image.Resampling.NEAREST)
+        body = body.resize((body.width, body.height - bend), Image.Resampling.NEAREST)
     layers["body"].alpha_composite(body, (x, y))
     arm = round(stride * 1.3)
     front = [x - 3 - arm, 28 + dy + abs(arm) // 2]
@@ -172,6 +224,17 @@ def render(parts, clip, i):
     if clip in ("sleep", "defeat", "sad", "drink"):
         front[1] = 34
         back[1] = 33
+    if golem:
+        front[0] -= 2
+        front[1] += 3
+        back[1] += 4
+        if clip == "eat":
+            front = [x + 11, y + 11 + i % 3]
+            back = [x + 22, y + 12 + i % 3]
+        elif clip == "power":
+            back[1] -= max(0, swing // 3)
+        elif clip in ("attack", "critical"):
+            front[1] -= max(0, swing // 4)
     for key, pos in [("Right", back), ("Left", front)]:
         plane = (
             "base"
@@ -179,11 +242,18 @@ def render(parts, clip, i):
             else "fists"
         )
         u, v = place(plane, "hand" + key[0], *pos)
-        points["hand" + key] = (u, v - 4)
+        points["hand" + key] = (u, v - (5 if golem else 4))
     points["mouth"] = (x + 20, y + round(21 * (36 - bend) / 36))
     points["eyes"] = (x + 20, y + round(18 * (36 - bend) / 36))
     points["crest"] = (x + 16, y)
     points["core"] = (x + 20, y + round(26 * (36 - bend) / 36))
+    if golem:
+        points.update(
+            mouth=(x + 22, y + round(11 * (30 - bend) / 30)),
+            eyes=(x + 22, y + round(8 * (30 - bend) / 30)),
+            crest=(x + 20, y - 6),
+            core=(x + 21, y + round(19 * (30 - bend) / 30)),
+        )
     points["contact"] = points["handLeft"] if clip == "pick" else points["mouth"]
     u, v = points["handLeft"] if clip in ("attack", "critical") else points["handRight"]
     points["projectile"] = (u + 4, v)
@@ -196,13 +266,18 @@ def render(parts, clip, i):
                 round(22 + math.sin(a) * (16 - i)),
             )
             d.polygon(
-                [(px, py - 2), (px + 1, py), (px, py + 2), (px - 1, py)], fill=ICE
+                [(px, py - 2), (px + 1, py), (px, py + 2), (px - 1, py)],
+                fill=("#ff962d" if n % 2 else "#b466ff") if golem else ICE,
             )
             d.point((px, py), fill="white")
     if clip == "critical" and i in (6, 7):
         d = ImageDraw.Draw(layers["light"])
         for j in (-1, 1):
-            d.line((u + 2, v + j * 4, u + 4, v + j * (8 + i - 6)), fill=ICE, width=2)
+            d.line(
+                (u + 2, v + j * 4, u + 4, v + j * (8 + i - 6)),
+                fill="#ff962d" if golem else ICE,
+                width=2,
+            )
     if fx:
         for key in ("body", "base", "fists"):
             layers[key] = _effect(layers[key], fx)
@@ -219,7 +294,7 @@ def render(parts, clip, i):
     return frame, layers, marks
 
 
-def compile_rig(parts, folder, kit):
+def compile_rig(parts, folder, kit, rig=None):
     from character import atlas, preview
 
     assets = folder / "parts"
@@ -229,7 +304,7 @@ def compile_rig(parts, folder, kit):
     clips = {}
     animations = {}
     for clip, (count, ms, loop) in (spec.CLIPS | CONTACTS).items():
-        poses = [render(parts, clip, i) for i in range(count)]
+        poses = [render(parts, clip, i, rig) for i in range(count)]
         frames = [p[0] for p in poses]
         clips[clip] = frames
         seq = {
@@ -285,7 +360,7 @@ def compile_rig(parts, folder, kit):
     return clips, animations, layers
 
 
-def repaint(reference, output):
+def repaint(reference, output, rig="mino"):
     """Usa as cores do sprite antigo sobre a geometria da guia antes de uma única difusão."""
     import hashlib
     import tempfile
@@ -294,12 +369,12 @@ def repaint(reference, output):
     import asset_factory as af
     from issue_ops import comfy
 
-    profile = af.ROOT / "profiles/mino.yaml"
-    with Image.open(af.ROOT / "art/mino/partes.png") as guide:
+    profile = af.ROOT / f"profiles/{rig}.yaml"
+    with Image.open(af.ROOT / f"art/{rig}/partes.png") as guide:
         master = guide.convert("RGBA")
     original = reference.convert("RGBA")
     seed = int.from_bytes(hashlib.sha256(original.tobytes()).digest()[:4], "big")
-    # A paleta do veterano tinge as superfícies, sem tingir contornos e brilhos.
+    # A paleta da referência tinge as superfícies, sem tingir contornos e brilhos.
     rgb = np.asarray(original)
     ramp = Image.fromarray(rgb[rgb[:, :, 3] > 0, :3][None]).quantize(32)
     base = master.convert("RGB")
