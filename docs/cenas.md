@@ -185,3 +185,14 @@ O bloco com martelo e a carga amarrada têm máscaras próprias e deixam o centr
 PYTHONPATH=. uv run --frozen python scripts/painted_scene.py scenes/pedreira.yaml runs/pedreira
 (cd ../aidlepets && uv run python scripts/import_scene.py ../asset-factory/runs/pedreira/bundle --place pedreira)
 ```
+
+## Pântano
+
+A [receita do brejo](../scenes/pantano.yaml) usa a pintura aprovada em `art/pantano/brejo.png`. O barco é recortado com `lift`. O pivô fica em (909, 371) e a recomposição em repouso deve coincidir com a guia. O papel `float` indica ao AIdlePets que o barco flutua fora da área de passeio. Os juncos têm base fixa e quatro grupos de pontas. A raiz e os juncos usam máscaras separadas.
+
+O AIdlePets desenha o sapo, as bolhas, os vagalumes e a névoa. A [prévia](../examples/pantano.mp4) acompanha a visita à margem e ao barco. A reexportação é determinística e dispensa seed.
+
+```sh
+PYTHONPATH=. uv run --frozen python scripts/painted_scene.py scenes/pantano.yaml runs/pantano
+(cd ../aidlepets && uv run python scripts/import_scene.py ../asset-factory/runs/pantano/bundle --place pantano)
+```

@@ -71,6 +71,8 @@ Testes sem GPU com `uv run -q pytest -q`. Veja [pesquisa e validação](PESQUISA
 
 ## Bosque modular
 
+[Pântano em movimento](examples/pantano.mp4) · [Como reproduzir o barco, os juncos e o tronco](docs/cenas.md#pântano)
+
 [Pedreira em movimento](examples/pedreira.mp4) · [Como reproduzir a grua e a picareta](docs/cenas.md#pedreira)
 
 [Gruta em movimento](examples/gruta.mp4) · [Como reproduzir a trilha entre os cristais](docs/cenas.md#gruta)

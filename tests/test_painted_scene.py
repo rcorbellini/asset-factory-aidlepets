@@ -100,3 +100,26 @@ def test_quarry_lifts_and_approaches(tmp_path):
                 assert tile.getchannel("A").getextrema() == (0, 255)
                 ground.paste(tile, (x - ax, y - ay), tile)
         assert ground.convert("RGB").tobytes() == source.convert("RGB").tobytes()
+
+
+def test_marsh_bank_and_boat(tmp_path):
+    dest = build(RECIPE.with_name("pantano.yaml"), tmp_path)
+    doc = json.loads((dest / "bundle.json").read_text())
+    reeds = doc["assets"]["reeds"]["parts"]
+    assert reeds[0]["amplitude"] == 0
+    assert len({p["period"] for p in reeds if p["amplitude"]}) == 4
+    with Image.open(dest / "walkable.png") as floor:
+        for contact in doc["contacts"]:
+            assert floor.getpixel(tuple(contact["approach"]))[0] == 255
+            if contact["role"] == "pond":
+                assert floor.getpixel(tuple(contact["point"]))[0] == 0
+    with (
+        Image.open(dest / "terrain.png") as ground,
+        Image.open(RECIPE.parents[1] / "art/pantano/brejo.png") as source,
+        Image.open(dest / "skiff.png") as boat,
+    ):
+        _, x, y = next(i for i in doc["instances"] if i[0] == "skiff")
+        ax, ay = doc["assets"]["skiff"]["anchor"]
+        assert ground.getpixel((x, y))[:3] != source.getpixel((x, y))[:3]
+        ground.paste(boat, (x - ax, y - ay), boat)
+        assert ground.convert("RGB").tobytes() == source.convert("RGB").tobytes()
