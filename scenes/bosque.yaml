@@ -75,7 +75,7 @@ instances:
   - [boulder, 124, 170]
   - [stone, 291, 383]
   - [berries, 139, 425]
-  - [spruce, 279, 476]
+  - [spruce, 219, 421]
   - [fir, 292, 223]
   - [pine, 174, 532]
 spawn: [190, 311]
@@ -95,5 +95,7 @@ animation:
   boulder: {role: boulder}
   stone: {role: rock}
   berries: {role: berrybush, centers: [[.22,.58],[.54,.24],[.78,.62]]}
+# Os pés ficam na margem, a boca toca o primeiro pixel de água mais à direita.
+shore: "222,437 262,432 275,455 272,476 261,495 239,494 211,486"
 contacts:
-  - {role: pond, point: [278, 470]}
+  - {role: pond, point: [280, 480], approach: [258, 490]}

@@ -71,7 +71,7 @@ Testes sem GPU com `uv run -q pytest -q`. Veja [pesquisa e validação](PESQUISA
 
 ## Bosque modular
 
-[Veja o percurso de 10 segundos](examples/bosque.mp4) ou rode `./scripts/jogar-bosque.sh` no Ubuntu com sessão gráfica. O exemplo já está compilado e dispensa ComfyUI, GPU e geração de imagens. Depois de instalar as dependências, a prévia roda offline.
+[Veja a visita ao poço e a coleta no jogo](examples/bosque-agua.mp4), confira o [percurso original da fábrica](examples/bosque.mp4) ou rode `./scripts/jogar-bosque.sh` no Ubuntu com sessão gráfica. O exemplo já está compilado e dispensa ComfyUI, GPU e geração de imagens. Depois de instalar as dependências, a prévia roda offline.
 
 - Use WASD ou as setas para andar. Passe atrás e depois na frente do pinheiro à esquerda. O pé decide a ordem de desenho e a copa fica translúcida quando esconde o explorador.
 - Aproxime-se do arbusto com frutas vermelhas, abaixo e à esquerda do centro. Espaço colhe e as frutas voltam após seis segundos. É uma interação da prévia, sem inventário ou vínculo com o jogo.

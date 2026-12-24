@@ -142,3 +142,11 @@ PYTHONPATH=. uv run --frozen python scripts/painted_scene.py scenes/vulcao.yaml 
 A [receita](../scenes/vulcao.yaml) usa pixels da pintura de 1024 × 1536. Cada polígono define o alfa do recorte. A âncora é local, a posição de instância é absoluta e o raio físico só ocupa a base. Para mover a peça, altere `at`. Para mudar o formato, revise `outline`, `anchor` e `radius` juntos. Os cinco centros da moita viram gomos independentes com o exportador comum. Os contatos de braseiro, carrinho e lava estão em `contacts`. A saída usa a receita e a pintura versionadas e dispensa difusão, GPU e seed aleatória.
 
 As quedas, os focos de fogo e o voo são desenhados em `cardline/web/petscenery.js` pelo jogo. Se o enquadramento mudar, confira as faixas incandescentes, os pousos e os acessos no consumidor. A prévia mostra passagem atrás e à frente do basalto, aproximação à moita e voo. O teste de ações usa o passeio real em [qa_scene.py](https://github.com/rcorbellini/aidlepets/blob/main/scripts/qa_scene.py). Consulte o [checklist por material](https://github.com/rcorbellini/aidlepets/blob/main/docs/checklist-arte.md) para registrar a próxima revisão.
+
+## Margem do Bosque
+
+Veja [a chegada ao poço e a coleta](../examples/bosque-agua.mp4) e compare a [montagem](../examples/bosque/preview.png) com o [piso](../examples/bosque/walkable.png). O vídeo de 20 segundos usa o passeio e as poses do jogo em uma sessão de QA. A sequência foi dirigida para demonstrar a bebida e uma coleta bem-sucedida.
+
+Em [bosque.yaml](../scenes/bosque.yaml), o polígono `shore` abre uma faixa na margem. A máscara da água continua tendo prioridade. O contato `point` (280, 480) fica no poço e `approach` (258, 490) indica onde os pés param, em pixels da pintura. O pinheiro está em (219, 421). Preserve o acesso ao mover outras peças. A libélula e os anéis são desenhados pelo AIdlePets com as coordenadas do contato e da pedra.
+
+Ao alterar o piso, regenere a máscara a partir da borda e da água com `modular.walkable`. Confira o teste de contato em `tests/test_scene.py` e reexporte o pacote com o comando do início deste guia. Para uma receita nova, confira também a chegada por três caminhos no navegador. Uma elipse de obstáculo pode bloquear um ponto mesmo quando o chão está livre.

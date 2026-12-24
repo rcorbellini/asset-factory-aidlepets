@@ -106,3 +106,16 @@ def test_beach():
     for start, end in itertools.pairwise(world.data["route"]):
         world.move(end[0] - start[0], end[1] - start[1], 0.2)
         assert (world.x, world.y) == pytest.approx(end)
+
+
+def test_shore_has_dry_footing_and_water_at_the_muzzle():
+    import yaml
+
+    recipe = yaml.safe_load((EXAMPLE.parents[1] / "scenes/bosque.yaml").read_text())
+    pond = next(c for c in recipe["contacts"] if c["role"] == "pond")
+    world = World(EXAMPLE)
+    assert world.instances == recipe["instances"]
+    assert not world.blocked(*pond["approach"])
+    assert world.image("water").getpixel(tuple(pond["approach"]))[3] == 0
+    assert world.image("water").getpixel(tuple(pond["point"]))[3] == 255
+    assert world.blocked(*pond["point"])

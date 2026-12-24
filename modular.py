@@ -225,7 +225,14 @@ def layers(folder, guide, data):
         layer.paste((0, 0, 0), mask=alpha.point(lambda v: 255 if not v else 0))
         layer.putalpha(alpha)
         layer.save(folder / (name + ".png"))
+    walkable(folder, data)
+
+
+def walkable(folder, data):
+    """Abre o acesso em terra firme e mantém a água fora do passeio."""
     rim = Image.open(folder / "rim.png").getchannel("A")
+    if data.get("shore"):
+        rim.paste(0, mask=mask(rim.size, data["shore"]))
     water = Image.open(folder / "water.png").getchannel("A")
     rim.paste(255, mask=water)
     rim.point(lambda a: 255 if a < 150 else 0).save(folder / "walkable.png")

@@ -6,7 +6,7 @@
 | --- | --- | --- |
 | ![Textura de chão do Bosque](../examples/bosque/terrain.png) | ![Peças do Bosque](../examples/bosque/pieces.png) | ![Prévia do Bosque](../examples/bosque/preview.png) |
 
-Compare o [Bosque em movimento](../examples/bosque.mp4) e a [Praia em movimento](../examples/praia.mp4). A prévia ajuda a escolher a composição. Entregue também tudo que permite retirar uma árvore, caminhar atrás dela e tocar em um fruto.
+Compare o [Bosque em movimento](../examples/bosque-agua.mp4) e a [Praia em movimento](../examples/praia.mp4). A prévia ajuda a escolher a composição. Entregue também tudo que permite retirar uma árvore, caminhar atrás dela e tocar em um fruto.
 
 ## 1. Desenhe a experiência antes da pintura
 
