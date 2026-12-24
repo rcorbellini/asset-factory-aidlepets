@@ -1,4 +1,4 @@
-"""Reúne uma pintura de 1024 × 1536, recortes de cenário e piso de passeio."""
+"""Reúne uma pintura na grade da receita, recortes de cenário e piso de passeio."""
 
 import argparse
 import json
@@ -18,8 +18,11 @@ def build(recipe: Path, output: Path, guide=None):
     spec = yaml.safe_load(recipe.read_text())
     output.mkdir(parents=True, exist_ok=True)
     with Image.open(guide or recipe.parent / spec["guide"]) as source:
-        if source.size != (1024, 1536):
-            raise ValueError("Use uma pintura de 1024 × 1536.")
+        size = tuple(spec.get("size", [1024, 1536]))
+        if size not in {(376, 600), (1024, 1536)} or source.size != size:
+            raise ValueError(
+                "Confira a grade da receita e da pintura (376 × 600 ou 1024 × 1536)."
+            )
         floor = source.convert("RGBA")
     removed = Image.new("L", floor.size)
     mask(floor.size, spec["walkable"]).save(output / "walkable.png")
@@ -73,7 +76,15 @@ def build(recipe: Path, output: Path, guide=None):
         fill = cv2.inpaint(
             np.array(floor.convert("RGB")), np.asarray(removed), 4, cv2.INPAINT_TELEA
         )
-        floor = Image.fromarray(fill).convert("RGBA")
+        if size == (376, 600):
+            # Só o fundo oculto recebe a reconstrução. Preserve as cores da guia.
+            palette = floor.convert("RGB").quantize(colors=64, dither=Image.Dither.NONE)
+            patch = Image.fromarray(fill).quantize(
+                palette=palette, dither=Image.Dither.NONE
+            )
+            floor.paste(patch.convert("RGBA"), mask=removed)
+        else:
+            floor = Image.fromarray(fill).convert("RGBA")
     floor.save(output / "terrain.png")
     scene = {
         "size": floor.size,

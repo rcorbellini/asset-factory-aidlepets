@@ -2,7 +2,7 @@
 
 Orquestração Python local, workflows ComfyUI em JSON e perfis YAML. Documentação e comentários em PT-BR. Identificadores de código em inglês. Mantenha o motor independente de cada jogo.
 
-Para cenários leia docs/arte-cenarios.md e use a skill cena-modular em .agents/skills/cena-modular. A direção de arte nasce da guia aprovada da família. A referência da família do Bosque é a Clareira do Ent, com pixel art naturalista. Não leve layout da página, vidro, botões ou capturas de interface para o prompt, a paleta ou o treinamento.
+Para cenários leia docs/arte-cenarios.md e use a skill cena-modular em .agents/skills/cena-modular. Para o AIdlePets, use art/dunas/estudo-2.png como referência comum de acabamento. Preserve os marcos e as cores do bioma. Valide com o dono a base de 376 × 600 sem interface e com Mino, Jougofix, Dante e Leiteiro antes dos recortes. A Praça orienta as interações. Não leve layout da página, vidro, botões ou capturas de interface para o prompt, a paleta ou o treinamento.
 
 Entregue terreno limpo, camadas, peças com transparência, partes móveis, estados e manifesto. Uma prévia achatada serve para conferir. Guarde a receita e o fluxo para regenerar por seed. Separe tarefas gráficas locais, difusão e montagem em tempo de execução. Nenhum serviço do jogo deve depender do ComfyUI.
 

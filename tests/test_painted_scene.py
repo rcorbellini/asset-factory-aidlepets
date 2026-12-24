@@ -148,3 +148,35 @@ def test_glacier_floes_and_shore(tmp_path):
             with Image.open(dest / (key + ".png")) as tile:
                 ground.paste(tile, (x - ax, y - ay), tile)
         assert ground.convert("RGB").tobytes() == source.convert("RGB").tobytes()
+
+
+def test_dunes_grid_and_reassembly(tmp_path):
+    root = RECIPE.parents[1]
+    study = runpy.run_path(str(root / "scripts/scene_study.py"))["study"]
+    with Image.open(root / "art/dunas/guia.png") as guide:
+        reference = study(guide)
+    with Image.open(root / "art/dunas/estudo-2.png") as approved:
+        assert reference.size == approved.size == (376, 600)
+        assert reference.tobytes() == approved.convert("RGB").tobytes()
+    palette = {color for _, color in reference.getcolors()}
+    assert len(palette) == 64
+    dest = build(RECIPE.with_name("dunas.yaml"), tmp_path)
+    doc = json.loads((dest / "bundle.json").read_text())
+    assert doc["size"] == [376, 600]
+    with Image.open(dest / "walkable.png") as floor:
+        for contact in doc["contacts"]:
+            assert floor.getpixel(tuple(contact["approach"]))[0] == 255
+            if contact["role"] == "pond":
+                assert floor.getpixel(tuple(contact["point"]))[0] == 0
+    with Image.open(dest / "terrain.png") as terrain:
+        scene = terrain.convert("RGBA")
+    assert {color for _, color in scene.convert("RGB").getcolors()} <= palette
+    assert scene.convert("RGB").tobytes() != reference.tobytes()
+    for key, x, y in doc["instances"]:
+        obj = doc["assets"][key]
+        ax, ay = obj["anchor"]
+        for part in obj["parts"]:
+            dx, dy = part["at"]
+            with Image.open(dest / (part["file"] + ".png")) as tile:
+                scene.alpha_composite(tile, (x - ax + dx, y - ay + dy))
+    assert scene.convert("RGB").tobytes() == reference.tobytes()

@@ -1,6 +1,31 @@
 # Cenários vivos · guia de direção e produção
 
-**A Praça é a referência de comportamento.** Observe como o pet some parcialmente atrás da fonte, mira uma fruta que balança e acompanha um inseto até outra flor. A identidade visual vem da [Clareira do Ent](../art/bosque/clareira.png) e da pintura aprovada do bioma. Use o jogo para medir enquadramento, acesso e escala. Mantenha controles, barras e capturas da interface fora das referências de geração.
+**A Praça é a referência de comportamento.** Observe como o pet some parcialmente atrás da fonte, mira uma fruta que balança e acompanha um inseto até outra flor. A [Clareira do Ent](../art/bosque/clareira.png) documenta a composição original do Bosque. Use o jogo para medir enquadramento, acesso e escala. Mantenha controles, barras e capturas da interface fora das referências de geração.
+
+## Referência vigente para o AIdlePets
+
+**Dunas · Estudo 2** define o acabamento de todo bioma novo ou revisto. A guia foi criada para o projeto com ImageGen e guardada [na resolução de origem](../art/dunas/guia.png). Use a base abaixo para comparar o desenho. A segunda imagem serve para avaliar a escala. Exclua elenco e interface das entradas de geração.
+
+| Base aprovada | Prova com Mino, Jougofix, Dante e Leiteiro |
+| --- | --- |
+| ![Dunas sem personagens](../art/dunas/estudo-2.png) | ![Quatro pets adultos na mesma base](../art/dunas/elenco.png) |
+
+- **Escala.** Grade final de 376 × 600, com dois pixels de arte por unidade lógica de 188 × 300. Os quatro adultos ocupam quadros de 48 × 48 nessa prova. Julgue primeiro a 1×. A grade de 188 × 300 como pintura final engrossou demais os degraus. As pinturas antigas de 1024 × 1536 continuam disponíveis para reproduzir os pacotes existentes.
+- **Leitura.** Desenhe massas grandes, planos médios e pequenos acentos pontuais. Uma face clara, outra média e a sombra devem explicar a pedra antes de qualquer fissura. Agrupe folhas em leques e a espuma em faixas quebradas. Na área de luta, encontre primeiro olhos, contorno e pés. Reduza o contraste do piso se as juntas, o cascalho ou brilhos competirem com eles.
+- **Luz.** Vista elevada em três quartos, luz de cima à esquerda, sombra de contato curta e sombra projetada coerente. Escolha a paleta do bioma. O gelo pode continuar azul, a floresta verde e o basalto escuro. Nas Dunas usamos 64 cores sem pontilhado. Reproduza a hierarquia dos tons e mantenha o marco do lugar.
+- **Movimento.** Concentre o detalhe nas bordas e nas peças que serão separadas. Reserve chão contínuo atrás delas. Guarde antes da troca as rotas, os pontos de uso, os ritmos e as passagens existentes. Confira o repouso contra a base aprovada, depois o deslocamento máximo. Evite sombras duplicadas e bordas claras nos recortes.
+
+### Pedido de exemplo para uma base
+
+> Praia vista de cima em três quartos, pixel art naturalista para um campo vertical. Faça a curva da enseada organizar a cena. Agrupe a areia em planos quentes de baixo contraste. Luz do alto à esquerda. Coqueiro com folhas em leques à margem, casco do barco com faces claras e escuras e espuma em faixas curtas. Deixe o centro livre para quatro personagens. Sem interface, personagens, grão fotográfico, pontilhado uniforme, contorno preto em cada seixo ou brilho espalhado pelo piso.
+
+Troque o bioma, o marco, os materiais e os alvos. Não copie um local para outro. Use a [revisão dos 17 cenários](https://github.com/rcorbellini/aidlepets/blob/main/docs/revisao-cenarios/README.md) para decidir o que preservar. O Bosque abaixo exemplifica a separação das peças da primeira geração.
+
+### Aprovação da base
+
+1. Crie ou redesenhe a composição. A redução automática de uma pintura cheia de detalhes conserva a competição com os atores. Guarde a guia e registre a origem, a versão do fluxo, o modelo, os parâmetros e a seed quando disponíveis.
+2. Gere a [prova na grade final](cenas.md#estudo-2). Compare anterior, proposta e referência no tamanho original. Monte a proposta sem interface e com o elenco nas quatro idades usando o ensaio do jogo. Reprove perda de silhueta, ruído e blocos grandes sem forma.
+3. Mostre ao dono a base vazia e com elenco. **Espere a aprovação antes de recortar, animar ou importar.** Depois da aprovação, versione o PNG sem atores e a receita. Verifique o conjunto no jogo e atualize a avaliação visual e a funcional separadamente.
 
 | Chão sem objetos | Peças recortadas | Montagem de conferência |
 | --- | --- | --- |
@@ -15,7 +40,7 @@ Escreva uma frase com o percurso. Por exemplo, o pet entra pela areia, passa sob
 - **Câmera.** Use vista elevada em três quartos, com chão visível entre volumes. Mantenha o ângulo das elipses, o tamanho dos objetos repetidos e a direção das sombras. Portas, bancos, degraus e frutos devem permitir que um personagem de referência os use.
 - **Composição.** Escolha um marco reconhecível mesmo em miniatura. Na Praça é a fonte. Faça um percurso visual entre esse marco, uma clareira de contraste baixo e uma borda próxima que o ator possa cruzar. Abra espaço para chegadas, barras, efeitos e grupos. Confira o centro durante a luta mais cheia.
 - **Cor e luz.** Comece em cinza. Agrupe a distância em valores próximos, reserve os escuros para contato e vegetação próxima e limite os pontos mais claros. Ilumine do alto à esquerda. No Bosque use verde-musgo, azul-petróleo e ocre. Na Praia preserve areia quente e sombras frias sob a folhagem. Mude a matéria com o bioma e mantenha a mesma leitura de volume.
-- **Grade.** Escolha uma grade de autoria para todo o lote. Fixe nela contornos, recortes e posições finais. Compare a escala das folhas, tábuas, rachaduras e seixos lado a lado. Reagrupe ruído em manchas de luz, meio-tom e sombra. Verifique a 1× e em ampliação inteira com vizinho mais próximo. Evite bordas claras no alfa e detalhes que piscam com o vento.
+- **Grade.** Use a grade escolhida pelo consumidor em todo o lote. Para o AIdlePets, 376 × 600. Fixe nela contornos, recortes e posições finais. Compare a escala das folhas, tábuas, rachaduras e seixos lado a lado. Reagrupe ruído em manchas de luz, meio-tom e sombra. Verifique a 1× e em ampliação inteira com vizinho mais próximo. Evite bordas claras no alfa e detalhes que piscam com o vento.
 - **Profundidade.** A sombra projetada recebe a cor do piso. O lado voltado para o chão recebe luz refletida. Revele material sob o objeto que se move. Quando um galho se afasta, vemos a parte escura da copa. Quando uma árvore inteira sai, vemos terreno contínuo.
 
 ## 2. Quanto separar

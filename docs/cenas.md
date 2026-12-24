@@ -2,7 +2,26 @@
 
 Antes de montar a receita, leia o [guia de cenários vivos](arte-cenarios.md) e planeje as passagens e os contatos.
 
-## Fluxo curto
+## Estudo 2
+
+Para o AIdlePets, siga a [referência aprovada](arte-cenarios.md) em cada nova base. Na raiz da fábrica, reproduza o estudo sem GPU. A guia original é a entrada preservada. A seed da criação da guia não está disponível. O processo abaixo reproduz a conversão e os recortes a partir dela.
+
+```bash
+PYTHONPATH=. uv run --frozen python scripts/scene_study.py art/dunas/guia.png /tmp/proposta.png
+uv run --frozen pytest -q tests/test_painted_scene.py -k dunes
+```
+
+Ajuste central sem esticar para 1128 × 1800 por vizinho mais próximo, amostragem em células de 3 × 3 e redução por corte mediano para 64 cores sem difusão de erro. Confira se o ajuste central preservou os marcos. Se a guia já foi desenhada na grade de destino, use o original nativo. A prova com o elenco e a aprovação da base vêm antes da separação.
+
+Para reconstruir as Dunas já aprovadas, rode o comando abaixo. A [receita](../scenes/dunas.yaml) declara a grade, a máscara de passeio, contatos, polígonos e pivôs em pixels da base. Para outra cena, use sua própria receita. O valor padrão sem `size` preserva o formato anterior de 1024 × 1536.
+
+```bash
+PYTHONPATH=. uv run --frozen python scripts/painted_scene.py scenes/dunas.yaml /tmp/oasis
+```
+
+A função de recorte retira obelisco, coluna e palmeira, recompõe o piso oculto dentro da paleta e separa cinco grupos de folhas. O teste compara o resultado remontado com a base pixel a pixel. A queda, as ondas e o escaravelho são desenhados no [AIdlePets](https://github.com/rcorbellini/aidlepets/blob/main/docs/cenas-modulares.md#dunas). As receitas seguintes registram os fluxos anteriores de cada lugar.
+
+## Fluxo curto do Bosque
 
 Rode os comandos na raiz. Para difusão, deixe `bash scripts/start.sh` em outro terminal. A exportação do exemplo aprovado funciona offline e dispensa a GPU.
 
