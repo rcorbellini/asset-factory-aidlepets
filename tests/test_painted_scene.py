@@ -123,3 +123,28 @@ def test_marsh_bank_and_boat(tmp_path):
         assert ground.getpixel((x, y))[:3] != source.getpixel((x, y))[:3]
         ground.paste(boat, (x - ax, y - ay), boat)
         assert ground.convert("RGB").tobytes() == source.convert("RGB").tobytes()
+
+
+def test_glacier_floes_and_shore(tmp_path):
+    dest = build(RECIPE.with_name("geleira.yaml"), tmp_path)
+    doc = json.loads((dest / "bundle.json").read_text())
+    with Image.open(dest / "walkable.png") as floor:
+        for contact in doc["contacts"]:
+            assert floor.getpixel(tuple(contact["approach"]))[0] == 255
+            if contact["role"] == "frozenpond":
+                assert floor.getpixel(tuple(contact["point"]))[0] == 0
+        for name, x, y in doc["instances"]:
+            assert abs(512 - x) > 180
+            assert bool(floor.getpixel((x, y))[0]) == (name in {"granite", "prism"})
+    with (
+        Image.open(dest / "terrain.png") as ground,
+        Image.open(RECIPE.parents[1] / "art/geleira/arco.png") as source,
+    ):
+        for key, x, y in doc["instances"]:
+            if doc["assets"][key]["role"] != "float":
+                continue
+            ax, ay = doc["assets"][key]["anchor"]
+            assert ground.getpixel((x, y))[:3] != source.getpixel((x, y))[:3]
+            with Image.open(dest / (key + ".png")) as tile:
+                ground.paste(tile, (x - ax, y - ay), tile)
+        assert ground.convert("RGB").tobytes() == source.convert("RGB").tobytes()

@@ -71,6 +71,8 @@ Testes sem GPU com `uv run -q pytest -q`. Veja [pesquisa e validação](PESQUISA
 
 ## Bosque modular
 
+[Geleira em movimento](examples/geleira.mp4) · [Como reproduzir as placas, a rocha e os cristais](docs/cenas.md#geleira)
+
 [Pântano em movimento](examples/pantano.mp4) · [Como reproduzir o barco, os juncos e o tronco](docs/cenas.md#pântano)
 
 [Pedreira em movimento](examples/pedreira.mp4) · [Como reproduzir a grua e a picareta](docs/cenas.md#pedreira)

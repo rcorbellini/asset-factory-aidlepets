@@ -196,3 +196,14 @@ O AIdlePets desenha o sapo, as bolhas, os vagalumes e a névoa. A [prévia](../e
 PYTHONPATH=. uv run --frozen python scripts/painted_scene.py scenes/pantano.yaml runs/pantano
 (cd ../aidlepets && uv run python scripts/import_scene.py ../asset-factory/runs/pantano/bundle --place pantano)
 ```
+
+## Geleira
+
+A [receita do arco](../scenes/geleira.yaml) mantém a pista livre entre a rocha e os cristais. As duas placas de gelo foram separadas com `lift`. Os pivôs ficam em (976, 424) e (973, 828). Confira se ambas recompõem a pintura em repouso e se a água continua fora da superfície caminhável.
+
+A [prévia](../examples/geleira.mp4) mostra uma sequência dirigida de bebida, exploração, escalada e esconderijo no AIdlePets. O jogo desenha o pinguim, os respingos, as cascatas e as rajadas. A onda do mergulho só afeta a placa sul. As posições de treino, escalada e esconderijo são relativas à base da rocha. A reexportação dispensa seed.
+
+```sh
+PYTHONPATH=. uv run --frozen python scripts/painted_scene.py scenes/geleira.yaml runs/geleira
+(cd ../aidlepets && uv run python scripts/import_scene.py ../asset-factory/runs/geleira/bundle --place geleira)
+```
