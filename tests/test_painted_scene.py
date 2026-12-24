@@ -76,3 +76,27 @@ def test_cave_passages_and_bank(tmp_path):
             assert abs(x - 512) > 180
             with Image.open(dest / (name + ".png")) as tile:
                 assert tile.getchannel("A").getextrema() == (0, 255)
+
+
+def test_quarry_lifts_and_approaches(tmp_path):
+    dest = build(RECIPE.with_name("pedreira.yaml"), tmp_path)
+    doc = json.loads((dest / "bundle.json").read_text())
+    with Image.open(dest / "walkable.png") as floor:
+        for c in doc["contacts"]:
+            assert floor.getpixel(tuple(c["approach"]))[0] == 255
+        for name, x, y in doc["instances"]:
+            if name in ("benchstone", "cargo"):
+                assert abs(512 - x) > 180
+                assert floor.getpixel((x, y + 36))[0] == 255
+    with (
+        Image.open(dest / "terrain.png") as ground,
+        Image.open(RECIPE.parents[1] / "art/pedreira/encosta.png") as source,
+    ):
+        for key, x, y in doc["instances"]:
+            if key not in ("sling", "iron"):
+                continue
+            ax, ay = doc["assets"][key]["anchor"]
+            with Image.open(dest / (key + ".png")) as tile:
+                assert tile.getchannel("A").getextrema() == (0, 255)
+                ground.paste(tile, (x - ax, y - ay), tile)
+        assert ground.convert("RGB").tobytes() == source.convert("RGB").tobytes()

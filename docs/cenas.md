@@ -174,3 +174,14 @@ O AIdlePets cuida dos reflexos, dos fios da cascata e do morcego. Na [prévia da
 PYTHONPATH=. uv run --frozen python scripts/painted_scene.py scenes/gruta.yaml runs/gruta
 (cd ../aidlepets && uv run python scripts/import_scene.py ../asset-factory/runs/gruta/bundle --place gruta)
 ```
+
+## Pedreira
+
+A [receita da encosta](../scenes/pedreira.yaml) usa a pintura aprovada em `art/pedreira/encosta.png`. A grua gira em (321, 85) e a picareta em (753, 350). O campo `lift` retira as duas da pintura e reconstrói o piso. Preserve a abertura entre os cabos. Em repouso, a recomposição deve coincidir pixel a pixel com a guia.
+
+O bloco com martelo e a carga amarrada têm máscaras próprias e deixam o centro livre. O jogo desenha as sombras, a poeira e a lagartixa. A [prévia](../examples/pedreira.mp4) mostra a escalada e a picareta. A visita ao vagonete e a busca no palete também foram verificadas no navegador. A reexportação é determinística, sem seed.
+
+```sh
+PYTHONPATH=. uv run --frozen python scripts/painted_scene.py scenes/pedreira.yaml runs/pedreira
+(cd ../aidlepets && uv run python scripts/import_scene.py ../asset-factory/runs/pedreira/bundle --place pedreira)
+```
