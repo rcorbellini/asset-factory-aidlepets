@@ -137,7 +137,23 @@ Cada build-scene e remake cria bundle/bundle.json no formato 1 e PNGs com nomes 
 
 Para o CardLine vizinho, a partir da raiz dele rode `uv run python scripts/import_scene.py ../asset-factory/examples/bosque/bundle --place bosque`. Para uma nova rodada substitua o caminho pelo bundle correspondente. O importador compacta os PNGs para entrega, conservando os recortes e pivôs individuais. Só o manifesto e o atlas do jogo entram no servidor.
 
-## Praia • Enseada do Kraken
+## Praia no Estudo 2
+
+O [quadro aprovado](../art/praia/estudo-2.png) foi convertido da [guia original](../art/praia/guia-estudo-2.png) do ImageGen com [este pedido](../art/praia/prompt-estudo-2.txt), a referência de acabamento das Dunas e o enquadramento da versão 813. A seed da guia não está disponível. Para reproduzir a conversão e o pacote a partir dos arquivos guardados, rode na raiz da fábrica.
+
+```bash
+PYTHONPATH=. uv run --frozen python scripts/scene_study.py art/praia/guia-estudo-2.png /tmp/praia-376.png
+PYTHONPATH=. uv run --frozen python scripts/painted_scene.py scenes/praia-estudo-2.yaml /tmp/enseada
+uv run --frozen pytest -q tests/test_painted_scene.py -k beach
+```
+
+A [receita de produção](../scenes/praia-estudo-2.yaml) mantém o mar fora da areia. A faixa de espuma segue a curva de cada coluna de água. A profundidade do raso controla o avanço de até três pixels e as pedras laterais ficam paradas. A maré usa 16 quadros a 8 Hz. Os contatos em (140, 120) e (242, 126) ficam fora do piso de passeio. O último passo do banho pertence ao jogo.
+
+O recorte pela cor da areia abre os vãos das cinco folhas e da corda. O polígono interno do barco preserva a madeira clara. A faixa de areia em x = 187 recompõe o terreno atrás das peças. A sombra do coqueiro ocupa 65 pixels no recorte, para liberar os pés do Mino. Essa é a única região alterada na montagem em repouso. O teste verifica a grade, os apoios, a união dos recortes e o alcance da maré.
+
+Na entrega, importe a pasta `/tmp/enseada/bundle` no AIdlePets. Confira a [travessia com o Mino](../examples/praia-estudo-2.mp4), os dois contatos e a troca da neve pelo [ensaio do jogo](https://github.com/rcorbellini/aidlepets/blob/main/docs/cenas-modulares.md#reproduzir-a-praia). O vídeo é uma prova local da rota de banho no compositor do jogo, com o movimento acelerado para a conferência. A gaivota e os gestos são desenhados pelo consumidor.
+
+## Praia original de seed 813
 
 A composição original em art/praia/enseada.png foi feita com ImageGen a partir da linguagem da Clareira do Ent. Para refazer a seleção nativa rode o comando abaixo e confira a prancha. A guia escolhida foi 813/native.png, guardada como art/praia/praia-813.png.
 

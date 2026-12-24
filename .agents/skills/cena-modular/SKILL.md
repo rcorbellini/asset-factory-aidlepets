@@ -13,4 +13,4 @@ Leia o [guia de cenários vivos](../../../docs/arte-cenarios.md). Esboce a trave
 4. Inspecione terreno sem peças, folha de recortes, PNGs isolados e animação. Confira o personagem atrás e à frente, colheita, bordas, transparência e o estado parado. Confira também o atlas no consumidor quando houver importação.
 5. Rode os testes e indique a pasta bundle, a receita, as seeds e os limites da prova. Não distribua runs, o ambiente, os dados de QA ou a captura de referência. Só envie os arquivos de entrega ao destino solicitado.
 
-Na Praia use scenes/praia.yaml. Confira a passagem sob os cinco gomos, os dois contatos na espuma e a silhueta entre as folhas com key. A faixa central precisa ficar aberta para chegadas de qualquer direção.
+Na Praia use scenes/praia-estudo-2.yaml e scripts/painted_scene.py. A receita praia.yaml reproduz a edição anterior de seed 813. Confira a passagem sob os cinco gomos, a corda do barco, os contatos na espuma em (140, 120) e (242, 126), a silhueta entre as folhas com key e a virada do Natal no jogo. A faixa central precisa ficar aberta para chegadas de qualquer direção.

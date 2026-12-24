@@ -180,3 +180,55 @@ def test_dunes_grid_and_reassembly(tmp_path):
             with Image.open(dest / (part["file"] + ".png")) as tile:
                 scene.alpha_composite(tile, (x - ax + dx, y - ay + dy))
     assert scene.convert("RGB").tobytes() == reference.tobytes()
+
+
+def test_beach_approved_grid_and_tides(tmp_path):
+    root = RECIPE.parents[1]
+    recipe = RECIPE.with_name("praia-estudo-2.yaml")
+    study = runpy.run_path(str(root / "scripts/scene_study.py"))["study"]
+    with Image.open(root / "art/praia/guia-estudo-2.png") as source:
+        approved = study(source)
+    with Image.open(root / "art/praia/estudo-2.png") as base:
+        assert base.tobytes() == approved.tobytes()
+    dest = build(recipe, tmp_path)
+    doc = json.loads((dest / "bundle.json").read_text())
+    assert set(doc["assets"]) == {"palm", "boat", "shell", "star", "rock"}
+    assert [p["role"] for p in doc["assets"]["palm"]["parts"]] == ["fixed"] + [
+        "leaf"
+    ] * 5
+    with Image.open(dest / "terrain.png") as terrain:
+        scene = terrain.convert("RGBA")
+    stream = doc["stream"]
+    assert stream["fps"] == 8 and len(stream["frames"]) == 16
+    frames = []
+    for name in stream["frames"]:
+        with Image.open(dest / (name + ".png")) as tile:
+            frames.append(tile.convert("RGBA"))
+    assert len({im.tobytes() for im in frames}) == 16
+    with Image.open(dest / "walkable.png") as floor:
+        for contact in doc["contacts"]:
+            x, y = contact["point"]
+            assert not floor.getpixel((x, y))[0]
+            assert frames[0].getpixel((x, y)) == (243, 223, 163, 255)
+            edges = [
+                im.getchannel("A").crop((x, 0, x + 1, im.height)).getbbox()[3]
+                for im in frames
+            ]
+            assert min(edges) < edges[0] < max(edges)
+            assert all(abs(v - edges[0]) <= 3 for v in edges)
+            assert floor.getpixel((x, max(edges) + 2))[0] == 255
+    scene.alpha_composite(frames[0], tuple(stream["at"]))
+    for name, x, y in doc["instances"]:
+        obj = doc["assets"][name]
+        ax, ay = obj["anchor"]
+        for part in obj["parts"]:
+            dx, dy = part["at"]
+            with Image.open(dest / (part["file"] + ".png")) as tile:
+                scene.alpha_composite(tile, (x - ax + dx, y - ay + dy))
+    # A sombra mais curta é a única diferença da montagem em repouso.
+    from PIL import ImageChops
+
+    diff = ImageChops.difference(scene.convert("RGB"), approved)
+    x, y, r, b = diff.getbbox()
+    assert x >= 31 and y >= 212 and r <= 116 and b <= 262
+    assert scene.crop((99, 220, 115, 242)).getchannel("R").getextrema()[0] >= 240

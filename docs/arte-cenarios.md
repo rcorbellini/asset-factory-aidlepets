@@ -31,7 +31,7 @@ Troque o bioma, o marco, os materiais e os alvos. Não copie um local para outro
 | --- | --- | --- |
 | ![Textura de chão do Bosque](../examples/bosque/terrain.png) | ![Peças do Bosque](../examples/bosque/pieces.png) | ![Prévia do Bosque](../examples/bosque/preview.png) |
 
-Compare o [Bosque em movimento](../examples/bosque-agua.mp4) e a [Praia em movimento](../examples/praia.mp4). A prévia ajuda a escolher a composição. Entregue também tudo que permite retirar uma árvore, caminhar atrás dela e tocar em um fruto.
+Compare o [Bosque em movimento](../examples/bosque-agua.mp4) e a [Praia em movimento](../examples/praia-estudo-2.mp4). A prévia ajuda a escolher a composição. Entregue também tudo que permite retirar uma árvore, caminhar atrás dela e tocar em um fruto.
 
 ## 1. Desenhe a experiência antes da pintura
 
@@ -90,13 +90,13 @@ Para cada verbo registre **identificador estável, peça ou trajetória, posiç�
 
 ## 5. Do pedido à entrega
 
-Na [receita do Bosque](../scenes/bosque.yaml), confira `terrain`, `rim`, `assets`, `instances`, `foot`, `radius`, `crown`, `animation`, `spawn` e `route`. Na [Praia](../scenes/praia.yaml), os contatos de margem são (175, 131) e (250, 146) na grade da receita. Confira a transformação para a grade do jogo. A Praça possui código próprio. O pacote genérico não cria automaticamente o voo, a intenção do pet ou a resposta de uma fonte.
+Na [receita do Bosque](../scenes/bosque.yaml), confira `terrain`, `rim`, `assets`, `instances`, `foot`, `radius`, `crown`, `animation`, `spawn` e `route`. Na [Praia](../scenes/praia-estudo-2.yaml), os contatos de margem são (140, 120) e (242, 126) na grade da receita. Confira a transformação para a grade do jogo. A Praça possui código próprio. O pacote genérico não cria automaticamente o voo, a intenção do pet ou a resposta de uma fonte.
 
 Siga a [receita técnica](cenas.md) para layout, máscaras, difusão por peça e exportação. Registre perfil, guia, seed, versões, resolução, origem das coordenadas e o que ainda depende do consumidor. Reexporte os exemplos offline a partir da raiz da fábrica.
 
 ```bash
 uv run --frozen asset-bundle examples/bosque --recipe scenes/bosque.yaml
-uv run --frozen asset-bundle examples/praia --recipe scenes/praia.yaml
+PYTHONPATH=. uv run --frozen python scripts/painted_scene.py scenes/praia-estudo-2.yaml /tmp/enseada
 ```
 
 **Aceite.** Anexe a prancha de peças, a imagem sem objetos, máscaras, estados, manifesto e um vídeo com dois ciclos e uma travessia completa. Inclua aproximação, contato, interrupção, defesa e volta ao repouso. Compare dia, noite, chuva, movimento reduzido e tela pequena. Reprove se uma folha cobrir um aviso, a água atravessar a margem, o pet alcançar o vazio ou algum objeto aparecer em dois lugares. Liste separadamente o que foi visto na prévia e o que foi verificado no jogo. Use o [ensaio da Praça](https://github.com/rcorbellini/aidlepets/blob/main/docs/cenarios-producao.md) para essa segunda prova.

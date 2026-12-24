@@ -130,4 +130,8 @@ A grade é livre até 512 por lado. Os índices começam em zero. Para cada pose
 
 ## Praia
 
+A [Enseada do Kraken](docs/cenas.md#praia-no-estudo-2) usa a base aprovada de 376 × 600 e as peças da [receita do Estudo 2](scenes/praia-estudo-2.yaml). Veja o [Mino indo do barco ao banho](examples/praia-estudo-2.mp4). Para gerar o pacote atual sem GPU, rode `PYTHONPATH=. uv run --frozen python scripts/painted_scene.py scenes/praia-estudo-2.yaml /tmp/enseada`.
+
+### Praia original de seed 813
+
 Abra a [prévia em movimento](examples/praia.mp4) ou rode `uv run --frozen asset-factory play examples/praia`. Para recriar com ComfyUI use `uv run --frozen asset-factory build-scene --profile praia --seed 813`. Para empacotar a versão guardada sem GPU use `uv run --frozen asset-bundle examples/praia --recipe scenes/praia.yaml`.
