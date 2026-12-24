@@ -39,3 +39,23 @@ def test_empty_outline_has_a_message(tmp_path):
     recipe.write_text(yaml.safe_dump(spec))
     with pytest.raises(ValueError, match="contorno de basalt"):
         build(recipe, tmp_path / "invalid", RECIPE.parent / spec["guide"])
+
+
+def test_peak_depth_and_contacts(tmp_path):
+    dest = build(RECIPE.with_name("pico.yaml"), tmp_path)
+    doc = json.loads((dest / "bundle.json").read_text())
+    tree = doc["assets"]["frostpine"]
+    assert [p["role"] for p in tree["parts"]] == ["fixed"] + ["leaf"] * 5
+    with Image.open(dest / "walkable.png") as floor:
+        assert all(
+            floor.getpixel(tuple(c["approach"]))[0] == 255 for c in doc["contacts"]
+        )
+    with Image.open(dest / "rail.png") as rail:
+        assert not rail.getpixel((55, 49))[3]
+        assert rail.getpixel((12, 39))[3] == 255
+    with (
+        Image.open(dest / "terrain.png") as ground,
+        Image.open(RECIPE.parents[1] / "art/pico/lago.png") as source,
+    ):
+        assert ground.getpixel((431, 1308))[:3] != source.getpixel((431, 1308))[:3]
+        assert ground.getpixel((510, 732))[:3] == source.getpixel((510, 732))[:3]

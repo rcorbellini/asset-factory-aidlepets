@@ -71,6 +71,8 @@ Testes sem GPU com `uv run -q pytest -q`. Veja [pesquisa e validação](PESQUISA
 
 ## Bosque modular
 
+[Pico em movimento](examples/pico.mp4) · [Como reproduzir a ponte, o pinheiro e o degelo](docs/cenas.md#pico)
+
 [Veja a visita ao poço e a coleta no jogo](examples/bosque-agua.mp4), confira o [percurso original da fábrica](examples/bosque.mp4) ou rode `./scripts/jogar-bosque.sh` no Ubuntu com sessão gráfica. O exemplo já está compilado e dispensa ComfyUI, GPU e geração de imagens. Depois de instalar as dependências, a prévia roda offline.
 
 - Use WASD ou as setas para andar. Passe atrás e depois na frente do pinheiro à esquerda. O pé decide a ordem de desenho e a copa fica translúcida quando esconde o explorador.

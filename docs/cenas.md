@@ -150,3 +150,16 @@ Veja [a chegada ao poço e a coleta](../examples/bosque-agua.mp4) e compare a [m
 Em [bosque.yaml](../scenes/bosque.yaml), o polígono `shore` abre uma faixa na margem. A máscara da água continua tendo prioridade. O contato `point` (280, 480) fica no poço e `approach` (258, 490) indica onde os pés param, em pixels da pintura. O pinheiro está em (219, 421). Preserve o acesso ao mover outras peças. A libélula e os anéis são desenhados pelo AIdlePets com as coordenadas do contato e da pedra.
 
 Ao alterar o piso, regenere a máscara a partir da borda e da água com `modular.walkable`. Confira o teste de contato em `tests/test_scene.py` e reexporte o pacote com o comando do início deste guia. Para uma receita nova, confira também a chegada por três caminhos no navegador. Uma elipse de obstáculo pode bloquear um ponto mesmo quando o chão está livre.
+
+## Pico
+
+A [receita do Pico](../scenes/pico.yaml) reutiliza a pintura aprovada em `art/pico/lago.png`. As coordenadas estão em pixels da pintura. O pinheiro tem cinco gomos. A rocha e o pinheiro têm neve acumulada em peças de chão. O parapeito da ponte sai da pintura e passa à frente de quem atravessa. Preserve os vãos entre os postes ao ajustar o recorte.
+
+Na margem direita, a abertura usa a textura do riacho. Em `frozenpond`, o contato com a água fica em (690, 935) e os pés param em (637, 962). Ao mover um contato, confira também a orientação do pet na cabana, no boneco e no lampião. O jogo anima a água, o vento, a fumaça e a ave. Veja a [visita ao degelo e ao boneco](../examples/pico.mp4).
+
+Para reproduzir o pacote e importar no jogo com os repositórios lado a lado, rode na raiz da fábrica.
+
+```sh
+PYTHONPATH=. uv run --frozen python scripts/painted_scene.py scenes/pico.yaml runs/pico
+(cd ../aidlepets && uv run python scripts/import_scene.py ../asset-factory/runs/pico/bundle --place pico)
+```

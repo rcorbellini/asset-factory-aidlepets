@@ -5,6 +5,7 @@ import json
 import re
 from pathlib import Path
 
+import cv2
 import numpy as np
 import yaml
 from PIL import Image
@@ -20,7 +21,7 @@ def build(recipe: Path, output: Path, guide=None):
         if source.size != (1024, 1536):
             raise ValueError("Use uma pintura de 1024 × 1536.")
         floor = source.convert("RGBA")
-    floor.save(output / "terrain.png")
+    removed = Image.new("L", floor.size)
     mask(floor.size, spec["walkable"]).save(output / "walkable.png")
     y, x = np.mgrid[-48:49, -48:49]
     light = np.zeros((97, 97, 4), dtype=np.uint8)
@@ -37,6 +38,8 @@ def build(recipe: Path, output: Path, guide=None):
         }:
             raise ValueError("Use um identificador de peça simples e livre.")
         alpha = mask(floor.size, obj["outline"])
+        for hole in obj.get("holes", []):
+            alpha.paste(0, mask=mask(floor.size, hole))
         box = alpha.getbbox()
         if box is None:
             raise ValueError(f"Confira o contorno de {key}.")
@@ -47,9 +50,31 @@ def build(recipe: Path, output: Path, guide=None):
         ):
             raise ValueError(f"Confira o apoio de {key}.")
         tile.putalpha(alpha.crop(box))
+        if obj.get("lift"):
+            # Reconstrói o fundo que aparece quando o parapeito perde opacidade.
+            if [a + b for a, b in zip(box[:2], obj["anchor"], strict=True)] != obj[
+                "at"
+            ]:
+                raise ValueError("A peça destacada precisa voltar à posição original.")
+            removed.paste(255, mask=alpha)
         tile.save(output / f"{key}.png")
         assets[key] = {"anchor": obj["anchor"], "radius": obj["radius"]}
+        if "crown" in obj:
+            cut = obj["crown"]
+            if not 0 < cut < tile.height:
+                raise ValueError(f"Confira a divisão da copa de {key}.")
+            tile.crop((0, 0, tile.width, cut)).save(output / f"{key}-crown.png")
+            tile.crop((0, cut, tile.width, tile.height)).save(
+                output / f"{key}-base.png"
+            )
+            assets[key]["crown"] = cut
         instances.append([key, *obj["at"]])
+    if removed.getbbox():
+        fill = cv2.inpaint(
+            np.array(floor.convert("RGB")), np.asarray(removed), 4, cv2.INPAINT_TELEA
+        )
+        floor = Image.fromarray(fill).convert("RGBA")
+    floor.save(output / "terrain.png")
     scene = {
         "size": floor.size,
         "layers": ["terrain"],
