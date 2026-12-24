@@ -59,3 +59,20 @@ def test_peak_depth_and_contacts(tmp_path):
     ):
         assert ground.getpixel((431, 1308))[:3] != source.getpixel((431, 1308))[:3]
         assert ground.getpixel((510, 732))[:3] == source.getpixel((510, 732))[:3]
+
+
+def test_cave_passages_and_bank(tmp_path):
+    dest = build(RECIPE.with_name("gruta.yaml"), tmp_path)
+    doc = json.loads((dest / "bundle.json").read_text())
+    with Image.open(dest / "walkable.png") as floor:
+        for c in doc["contacts"]:
+            assert floor.getpixel(tuple(c["approach"]))[0] == 255
+            if c["role"] == "cavepool":
+                assert floor.getpixel(tuple(c["point"]))[0] == 0
+        for name, x, y in doc["instances"]:
+            if name == "glow":
+                continue
+            assert floor.getpixel((x, y))[0] == 255
+            assert abs(x - 512) > 180
+            with Image.open(dest / (name + ".png")) as tile:
+                assert tile.getchannel("A").getextrema() == (0, 255)

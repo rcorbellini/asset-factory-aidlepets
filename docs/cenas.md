@@ -163,3 +163,14 @@ Para reproduzir o pacote e importar no jogo com os repositórios lado a lado, ro
 PYTHONPATH=. uv run --frozen python scripts/painted_scene.py scenes/pico.yaml runs/pico
 (cd ../aidlepets && uv run python scripts/import_scene.py ../asset-factory/runs/pico/bundle --place pico)
 ```
+
+## Gruta
+
+A [receita da cascata](../scenes/gruta.yaml) conserva a guia em `art/gruta/cascata.png`. Reutiliza dois grupos de cristais da parede em planos independentes. A água-marinha fica em (268, 920) e a ametista em (756, 792). Cada uma recebe sombra de contato, máscara e raio próprio. O centro fica livre. A exportação é determinística e dispensa seed.
+
+O AIdlePets cuida dos reflexos, dos fios da cascata e do morcego. Na [prévia da visita](../examples/gruta.mp4), o pet bebe e vai cheirar os cogumelos. O ensaio no navegador cobre também a lanterna, a exploração dos dois cristais e a interrupção das ações.
+
+```sh
+PYTHONPATH=. uv run --frozen python scripts/painted_scene.py scenes/gruta.yaml runs/gruta
+(cd ../aidlepets && uv run python scripts/import_scene.py ../asset-factory/runs/gruta/bundle --place gruta)
+```

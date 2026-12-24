@@ -71,6 +71,8 @@ Testes sem GPU com `uv run -q pytest -q`. Veja [pesquisa e validação](PESQUISA
 
 ## Bosque modular
 
+[Gruta em movimento](examples/gruta.mp4) · [Como reproduzir a trilha entre os cristais](docs/cenas.md#gruta)
+
 [Pico em movimento](examples/pico.mp4) · [Como reproduzir a ponte, o pinheiro e o degelo](docs/cenas.md#pico)
 
 [Veja a visita ao poço e a coleta no jogo](examples/bosque-agua.mp4), confira o [percurso original da fábrica](examples/bosque.mp4) ou rode `./scripts/jogar-bosque.sh` no Ubuntu com sessão gráfica. O exemplo já está compilado e dispensa ComfyUI, GPU e geração de imagens. Depois de instalar as dependências, a prévia roda offline.
