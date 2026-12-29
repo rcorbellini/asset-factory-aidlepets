@@ -47,9 +47,9 @@ def _chefao(texto, cor):
 def _item(texto, cor):
     return (
         f"Video game item icon {TRACO}: {BLOCOS}, rich warm colours with soft shadows, light from the upper left, a thin very dark warm outline. Large "
-        "simple shapes that read at a very small size, no tiny details. If it is something to wear, it was made for a small round forest creature with paws, "
-        f"so its proportions are short, chubby and toy-like. The object: {texto} One single object, alone and centred, filling most of the picture, with a "
-        f"little empty space around it. No person, no animal, no hand. {_fundo(cor)}"
+        "simple shapes that read at a very small size, no tiny details. Its proportions are short, chubby and toy-like. The object: "
+        f"{texto} One single object, alone and centred, filling most of the picture, with a little empty space around it. It is only the object: if it can "
+        f"be worn, it is hollow and empty, and nobody wears it. No person, no animal, no face, no eyes, no body, no legs, no hand. {_fundo(cor)}"
     )
 
 
@@ -74,10 +74,10 @@ def _magia(texto, cor):
 
 def _icone(texto, cor):
     return (
-        "One square ability icon of a video game, painted edge to edge in the same hand-pixeled art style, brush language and colours as image 1: chunky "
-        "clustered shapes in three tones, clear dark outline around the subject, light from the upper left, crisp hard pixel edges, no blur. The icon shows "
-        f"one single big subject that fills almost the whole square and reads at a glance even when very small: {texto} Behind it one plain deep colour, "
-        "darker in the corners and a little lighter around the subject. The background is empty and simple, with no pattern, no frame and no border. No text, "
+        "A close-up painting for a video game, square, painted edge to edge in the same hand-pixeled art style, brush language and colours as image 1: chunky "
+        "clustered shapes in three tones, clear dark outline around the subject, light from the upper left, crisp hard pixel edges, no blur. It shows "
+        f"one single big subject that fills almost the whole square and reads at a glance even when very small: {texto} Behind it there is only one plain deep colour that reaches all four edges of the picture, "
+        "darker in the corners and a little lighter around the subject. The background is empty and simple: no pattern, no tile, no button, no card, no square drawn inside the picture, no frame, no border. No text, "
         "no letters, no numbers, no person."
     )
 
