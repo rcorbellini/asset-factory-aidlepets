@@ -1,0 +1,82 @@
+{
+ "golem-casca": {
+  "cru": 1,
+  "w": 672,
+  "h": 576,
+  "n": 8,
+  "refs": [
+   "chf/ref/golem.png"
+  ],
+  "p": "A prop for a video game, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark navy outlines and colours as image 1, which shows a colossal stone golem of carved grey blocks with a glowing teal rune in its chest, moss and rusty iron bracers. In the new picture the golem has closed itself into a shell: one huge round boulder, almost a ball, built of its own big carved grey stone blocks fitted tightly together like a wall, with green moss on the top, two curved bands of rusty riveted iron wrapped around it, and thin teal light glowing in the joints between the blocks. No head, no face, no eyes, no arms, no hands, no legs, no feet, only the closed round ball of stone blocks. It stands alone and centred, as wide and as tall as the creature of image 1, lit from the upper left, darker at the lower right. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "kraken-nuvem": {
+  "cru": 1,
+  "w": 672,
+  "h": 576,
+  "n": 8,
+  "refs": [
+   "chf/ref/kraken.png"
+  ],
+  "p": "A special effect for a video game, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark navy outlines and colours as image 1, which shows a gigantic purple octopus. There is no octopus in the new picture, only the ink it hides in: one huge thick cloud of dark ink made of many round billowing puffs piled on each other, black-purple in the shadows, deep violet in the middle and lilac on the upper left edges, with a few small loose puffs and drops at the border. No octopus, no tentacles, no suckers, no eyes, no face, no water. The cloud is alone and centred, a little wider and a little taller than the creature of image 1, with a clear lumpy cartoon outline. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "escorpiao-monte": {
+  "cru": 1,
+  "w": 672,
+  "h": 576,
+  "n": 8,
+  "refs": [
+   "chf/ref/escorpiao.png"
+  ],
+  "p": "A prop for a video game, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark navy outlines and colours as image 1, which shows a gigantic dark brown scorpion. There is no scorpion in the new picture, only the sand it digs under: a long low mound of golden desert sand, pushed up from below, with a cracked top, clods of sand rolling down the sides, small stones, and a soft trail of furrowed sand behind it on the left. No scorpion, no tail, no claws, no crown, no creature. Low and wide, alone and centred in the lower half of the picture, about half as wide as the creature of image 1. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "escorpiao-broto": {
+  "cru": 1,
+  "w": 672,
+  "h": 576,
+  "n": 8,
+  "refs": [
+   "chf/ref/escorpiao.png"
+  ],
+  "p": "A prop for a video game, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark navy outlines and colours as image 1, which shows a gigantic dark brown scorpion with a huge tail with a glowing green venom bulb. There is no scorpion body in the new picture, only the end of its tail bursting straight up out of the ground: a thick curved brown segmented tail rises out of a splash of golden desert sand, and at its top is the round glowing green venom bulb with the long curved black stinger pointing up and to the right. Clods of sand fly to both sides at the base. No body, no legs, no claws, no head, no crown. Alone and centred, about half as wide and as tall as the creature of image 1. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "sombra-poca": {
+  "cru": 1,
+  "w": 672,
+  "h": 576,
+  "n": 8,
+  "refs": [
+   "chf/ref/sombra.png"
+  ],
+  "p": "A prop for a video game, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark navy outlines and colours as image 1, which shows a dark hooded shadow monster with round yellow eyes standing in a black pool. There is no monster standing in the new picture, it has sunk into the ground: only a wide flat oval pool of pure black shadow lying on the ground, seen from the same three-quarter view, with ragged wispy edges and a thin lilac light on the back edge, and inside the pool three round glowing yellow eyes of different sizes with small dark pupils looking up. No body, no hood, no arms, no hands, no teeth. Low and wide, alone and centred in the lower half of the picture, as wide as the pool of image 1. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "ent-raiz": {
+  "cru": 1,
+  "w": 672,
+  "h": 576,
+  "n": 8,
+  "refs": [
+   "chf/ref/ent.png"
+  ],
+  "p": "A prop for a video game, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark navy outlines and colours as image 1, which shows a giant walking tree with a face. There is no tree in the new picture, only its roots on the ground: about nine thick gnarled brown roots that spread flat over the ground in all directions from one point in the middle, like a wide flat star seen from the same three-quarter view from above, thick near the middle and thin and curled at the tips, with a few small green sprouts and bits of moss on them. The middle, where the trunk would stand, is only dark brown earth. No tree, no trunk, no stump, no face, no leaves canopy, no branches going up. Flat, very wide and low, alone and centred, wider than the creature of image 1. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "devoradorrei-cima": {
+  "cru": 1,
+  "w": 1024,
+  "h": 384,
+  "n": 8,
+  "refs": [
+   "chf/ref/devoradorrei.png"
+  ],
+  "p": "A frame decoration for a video game, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark navy outlines and colours as image 1, which shows a gigantic deep-sea anglerfish monster with a huge mouth full of long pale fangs. There is no monster in the new picture, only the upper jaw seen from inside its mouth, close up: along the whole top edge of the picture a thick band of dark wine-red gum goes from the left edge to the right edge, and from it hang about eleven huge curved pale bone fangs of different lengths pointing straight down, with dark navy outlines and shading. Everything below the fangs is one plain flat pale lilac colour, empty. No eyes, no tongue, no lower teeth, no monster, no frame, no text."
+ },
+ "devoradorrei-baixo": {
+  "cru": 1,
+  "w": 1024,
+  "h": 384,
+  "n": 8,
+  "refs": [
+   "chf/ref/devoradorrei.png"
+  ],
+  "p": "A frame decoration for a video game, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark navy outlines and colours as image 1, which shows a gigantic deep-sea anglerfish monster with a huge mouth full of long pale fangs. There is no monster in the new picture, only the lower jaw seen from inside its mouth, close up: along the whole bottom edge of the picture a thick band of dark wine-red gum goes from the left edge to the right edge, and from it rise about eleven huge curved pale bone fangs of different lengths pointing straight up, with dark navy outlines and shading. Everything above the fangs is one plain flat pale lilac colour, empty. No eyes, no tongue, no upper teeth, no monster, no frame, no text."
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "X1": {
+  "cru": 1,
+  "w": 800,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "planta/bancas/estilo.png"
+  ],
+  "p": "A sprite sheet of five small separate shop objects in one row, in exactly the same hand-pixeled art style, brush language and pixel density as the market stalls of image 1: thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, light from the upper left. From left to right: a golden cornucopia, a curved horn of plenty lying on its side, its wide mouth spilling small fruits in red, blue, green, yellow, purple and grey; a small leather forge bellows with two wooden boards, brown pleated leather and an iron nozzle; a small square wooden shop sign with a black anvil painted on it; a shop sign with a dark iron frame and a cream panel with a black anvil; a rich shop sign with an ornate golden frame, a cream panel with a black anvil and a small golden jewel on top. Each object is alone, small, centred in its own cell and never touches the others. The background is one plain flat pale lavender colour, empty, with no floor and no cast shadows. No characters, no people, no animals, no text, no letters, no numbers, no user interface."
+ },
+ "X2": {
+  "cru": 1,
+  "w": 800,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "planta/bancas/estilo.png"
+  ],
+  "p": "A sprite sheet of five small separate shop objects in one row, in exactly the same hand-pixeled art style, brush language and pixel density as the market stalls of image 1: thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, light from the upper left. From left to right: a row of three small round potion bottles in red, blue and green with corks; a row of three small potion bottles in yellow, purple and pink with corks; a small heap of colourful fruits with a red apple, a yellow pear, a green lime and a purple plum; a tidy row of rolled fabrics in blue, pink and yellow lying side by side; a small golden wall shelf with a golden helmet, an iron hammer and iron tongs on it. Each object is alone, small, centred in its own cell and never touches the others. The background is one plain flat pale lavender colour, empty, with no floor and no cast shadows. No characters, no people, no animals, no text, no letters, no numbers, no user interface."
+ }
+}

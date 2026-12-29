@@ -1,0 +1,12 @@
+import json
+BASE = "Image 1 is a pixel art sprite sheet of one magic spell, a pillar of fire, in four steps in one row. Paint exactly the same sprite sheet again, in the same hand-pixeled art style, with the same four steps, the same places, the same sizes and the same pillar shape, but now it is {q}. "
+FIM = "Crisp hard pixel edges, chunky clustered shapes in three tones, no blur. Only the effect itself, no character, no creature, no hands. The background stays one plain flat pale lavender colour, empty, with no frames. No text, no letters, no numbers."
+V = {
+ 'fogo+rocha': "a pillar of thick molten lava: glowing orange and yellow magma carrying big chunks of dark brown rock, with a cracked dark rock crust around the foot and rocks flying out at the top; in step three the lava falls apart in dark cooling rocks and dripping magma with a little smoke; in step four only a few dark rocks with glowing orange cracks lie on the ground",
+ 'fogo+mare': "boiling: the pillar of fire bursts out of bright blue water that swirls around its foot and climbs around the flames in blue ribbons, with thick puffs of white steam and blue drops flying off at the top; in step three the flames go out in big rolling clouds of white steam and falling blue drops; in step four only a small blue puddle with one low wisp of white steam",
+ 'fogo+folha': "a burning thicket: the pillar of fire is full of twisting green vines and green leaves that burn inside it, with glowing leaves flying off at the top; in step three the flames break into burning green leaves and charred twigs with a little smoke; in step four only a few green leaves with glowing orange edges lie on the ground",
+ 'fogo+raio': "charged with electricity: jagged bright yellow-white lightning bolts wrap around the pillar of fire and fork out of its sides and its top, the flames have sharp zigzag tips; in step three the pillar breaks into short jagged lightning zigzags and small flames; in step four only a few yellow sparks and tiny zigzags over the ground",
+ 'fogo+sombra': "a haunted ghost fire: the outside of the pillar is deep violet and purple flame and the middle stays burning orange, with dark purple wisps like small ghosts curling off at the top; in step three it breaks into separate violet flames and dark purple smoke; in step four only two small violet flames and one dark purple wisp",
+}
+P = {k: dict(cru=1, w=1536, h=512, n=6, refs=['r217/fogo4_1.png'], p=BASE.format(q=q)+FIM) for k,q in V.items()}
+json.dump(P, open('p218.json','w'), indent=1)

@@ -1,0 +1,42 @@
+{
+ "sandalias_vento-b": {
+  "cru": 1,
+  "w": 512,
+  "h": 512,
+  "n": 8,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game item icon painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: big chunky pixels, simple clean clusters of three or four tones, rich warm colours with soft purple-tinted shadows, light from the upper left, a thin very dark warm outline. Large simple shapes that read at a very small size, no tiny details. It was made for a small round forest creature with paws, so its proportions are short, chubby and toy-like. It is a legendary treasure, richer and more dramatic than a common item, with one strong clear idea. One short chubby open sandal seen from the side with the toe pointing to the right, with a thick woven pale straw sole and two wide green straps, and one big wing made of four long fresh green leaves attached to the back of the heel, spread open backwards and up like the winged sandal of a messenger of the wind. It floats: two thin curls of pale green wind pass below the sole. One single object, alone and centred, filling most of the picture, with a little empty space around it. Nobody wears it: no person, no animal, no face, no hand. The background is one plain flat pale peach colour, completely empty: no floor, no cast shadow, no frame, no lines and no text."
+ },
+ "sandalias_vento-c": {
+  "cru": 1,
+  "w": 512,
+  "h": 512,
+  "n": 8,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game item icon painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: big chunky pixels, simple clean clusters of three or four tones, rich warm colours with soft purple-tinted shadows, light from the upper left, a thin very dark warm outline. Large simple shapes that read at a very small size, no tiny details. It was made for a small round forest creature with paws, so its proportions are short, chubby and toy-like. It is a legendary treasure, richer and more dramatic than a common item, with one strong clear idea. One winged sandal of a messenger of the wind: a short chubby open sandal with a thick pale straw sole and two wide leaf-green straps, seen from the side, toe pointing to the right, with one big feathered wing at the heel whose feathers are long green leaves, the wing as tall as the sandal is long. One single object, alone and centred, filling most of the picture, with a little empty space around it. Nobody wears it: no person, no animal, no face, no hand. The background is one plain flat pale peach colour, completely empty: no floor, no cast shadow, no frame, no lines and no text."
+ },
+ "grevas_trovao-b": {
+  "cru": 1,
+  "w": 512,
+  "h": 512,
+  "n": 8,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game item icon painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: big chunky pixels, simple clean clusters of three or four tones, rich warm colours with soft purple-tinted shadows, light from the upper left, a thin very dark warm outline. Large simple shapes that read at a very small size, no tiny details. It was made for a small round forest creature with paws, so its proportions are short, chubby and toy-like. It is a legendary treasure, richer and more dramatic than a common item, with one strong clear idea. One piece of metal leg armour for a short chubby leg, seen from the side with the toe pointing to the right: a wide shiny golden-bronze shin plate with a round knee plate on top, a big round foot made of three overlapping bronze plates, and one tall jagged crest shaped like a bright yellow lightning bolt sticking out along the back of the leg, with small yellow electric sparks at the foot. All metal, no leather, no laces. One single object, alone and centred, filling most of the picture, with a little empty space around it. Nobody wears it: no person, no animal, no face, no hand. The background is one plain flat pale lavender colour, completely empty: no floor, no cast shadow, no frame, no lines and no text."
+ },
+ "grevas_trovao-c": {
+  "cru": 1,
+  "w": 512,
+  "h": 512,
+  "n": 8,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game item icon painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: big chunky pixels, simple clean clusters of three or four tones, rich warm colours with soft purple-tinted shadows, light from the upper left, a thin very dark warm outline. Large simple shapes that read at a very small size, no tiny details. It was made for a small round forest creature with paws, so its proportions are short, chubby and toy-like. It is a legendary treasure, richer and more dramatic than a common item, with one strong clear idea. One knight armour greave, all made of dark polished bronze metal plates with bright golden edges, seen from the side with the toe pointing to the right: a big round knee plate, a tall wide shin plate, a chubby round armoured foot, and along the back a row of three big sharp bright yellow lightning bolts standing out like a crest. One single object, alone and centred, filling most of the picture, with a little empty space around it. Nobody wears it: no person, no animal, no face, no hand. The background is one plain flat pale lavender colour, completely empty: no floor, no cast shadow, no frame, no lines and no text."
+ }
+}

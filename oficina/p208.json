@@ -1,0 +1,22 @@
+{
+ "escama-b": {
+  "cru": 1,
+  "w": 512,
+  "h": 512,
+  "n": 8,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game item icon painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: big chunky pixels, simple clean clusters of three or four tones, rich warm colours with soft purple-tinted shadows, light from the upper left, a thin very dark warm outline. Large simple shapes that read at a very small size, no tiny details. One single loose scale from the chest of a giant snake, like one huge fish scale lying upright: a rounded smooth fan shape, wide and round at the bottom and narrow at the top where it was torn off, curved like a shallow sea shell, thick and organic, with many fine curved growth ridges that follow its round border. Dark wine-red at the narrow top, turning into shiny mother-of-pearl in the wide lower half: pink, white, pale mint and pale blue reflections. It is a piece of an animal: no metal, no golden border, no frame, no shield. It is a precious relic, one single object, alone and centred, filling most of the picture, with a little empty space around it. No creature around it, no person, no hand. The background is one plain flat pale lavender colour, completely empty: no floor, no cast shadow, no frame, no lines and no text."
+ },
+ "escorpiao-b": {
+  "cru": 1,
+  "w": 512,
+  "h": 512,
+  "n": 8,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game item icon painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: big chunky pixels, simple clean clusters of three or four tones, rich warm colours with soft purple-tinted shadows, light from the upper left, a thin very dark warm outline. Large simple shapes that read at a very small size, no tiny details. The cut end of a giant scorpion tail, seen from the side: three thick shiny red-brown shell segments in a row that curve up and over like a hook and get smaller, and then the last piece, one fat pear-shaped glossy red-brown bulb that ends in one long sharp black needle pointing down. The bulb has cracks that glow bright yellow-green from the venom inside, and one drop of the same yellow-green venom hangs at the tip of the needle. No jewel, no ring, no metal. It is a precious relic, one single object, alone and centred, filling most of the picture, with a little empty space around it. No creature around it, no person, no hand. The background is one plain flat pale lavender colour, completely empty: no floor, no cast shadow, no frame, no lines and no text."
+ }
+}

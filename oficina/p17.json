@@ -1,0 +1,101 @@
+{
+ "Equitanda": {
+  "cru": 1,
+  "w": 1152,
+  "h": 576,
+  "n": 6,
+  "refs": [
+   "planta/bancas/estrutura-quitanda-4x.png",
+   "planta/bancas/estilo.png"
+  ],
+  "p": "Repaint image 1 in exactly the same hand-pixeled art style, brush language and pixel density as the market stalls of image 2: thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, light from the upper left. Image 1 is a sheet with seven separate empty market stalls on a plain flat pale lavender background: the same fruit stall, growing from the simplest one (top left) to the richest one (bottom right). Keep the same grid, each stall in the same position, with the same size, the same width and the same shape, seen from the front. All awnings have green and cream white vertical stripes. Top row: 1) thin wooden posts, a small flat striped awning and a plain wooden counter, open at the back; 2) a larger striped awning with a scalloped edge, open at the back; 3) the same with a dark wooden plank back wall and one small shelf with jam jars and carrots at each side; 4) the same with thick wooden posts and a small red paper lantern hanging at each corner of the awning. Bottom row: 5) green painted posts with golden rings, red lanterns, and two small shelves at each side of the dark back wall; 6) a real green tiled roof with a wooden ridge, red lanterns and three small shelves at each side; 7) the same tiled roof with a shining golden ridge and small golden lanterns. The middle of every back wall is plain and empty. The counters are empty with nothing on top. No signs, nobody inside. The background stays one plain flat pale lavender colour, empty, with no floor and no cast shadows. No characters, no people, no animals, no text, no letters, no numbers, no user interface."
+ },
+ "Eboticario": {
+  "cru": 1,
+  "w": 1152,
+  "h": 576,
+  "n": 6,
+  "refs": [
+   "planta/bancas/estrutura-boticario-4x.png",
+   "planta/bancas/estilo.png"
+  ],
+  "p": "Repaint image 1 in exactly the same hand-pixeled art style, brush language and pixel density as the market stalls of image 2: thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, light from the upper left. Image 1 is a sheet with seven separate empty market stalls on a plain flat pale lavender background: the same potion stall, growing from the simplest one (top left) to the richest one (bottom right). Keep the same grid, each stall in the same position, with the same size, the same width and the same shape, seen from the front. All awnings have purple and golden yellow vertical stripes. Top row: 1) thin wooden posts, a small flat striped awning and a plain wooden counter, open at the back; 2) a larger striped awning with a scalloped edge, open at the back; 3) the same with a dark wooden plank back wall and one small shelf with small coloured bottles at each side; 4) the same with thick wooden posts and a small red paper lantern hanging at each corner of the awning. Bottom row: 5) purple painted posts with golden rings, red lanterns, and two small shelves at each side of the dark back wall; 6) a real purple tiled roof with a wooden ridge, red lanterns and three small shelves at each side; 7) the same tiled roof with a shining golden ridge and small golden lanterns. The middle of every back wall is plain and empty. The counters are empty with nothing on top. No signs, nobody inside. The background stays one plain flat pale lavender colour, empty, with no floor and no cast shadows. No characters, no people, no animals, no text, no letters, no numbers, no user interface."
+ },
+ "Eatelie": {
+  "cru": 1,
+  "w": 1152,
+  "h": 576,
+  "n": 6,
+  "refs": [
+   "planta/bancas/estrutura-atelie-4x.png",
+   "planta/bancas/estilo.png"
+  ],
+  "p": "Repaint image 1 in exactly the same hand-pixeled art style, brush language and pixel density as the market stalls of image 2: thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, light from the upper left. Image 1 is a sheet with seven separate empty market stalls on a plain flat pale lavender background: the same tailor stall, growing from the simplest one (top left) to the richest one (bottom right). Keep the same grid, each stall in the same position, with the same size, the same width and the same shape, seen from the front. All awnings have pink and cream white vertical stripes. Top row: 1) thin wooden posts, a small flat striped awning and a plain wooden counter, open at the back; 2) a larger striped awning with a scalloped edge, open at the back; 3) the same with a dark wooden plank back wall and one small shelf with thread spools and paint jars at each side; 4) the same with thick wooden posts and a small red paper lantern hanging at each corner of the awning. Bottom row: 5) pink painted posts with golden rings, red lanterns, and two small shelves at each side of the dark back wall; 6) a real pink tiled roof with a wooden ridge, red lanterns and three small shelves at each side; 7) the same tiled roof with a shining golden ridge and small golden lanterns. The middle of every back wall is plain and empty. The counters are empty with nothing on top. No signs, nobody inside. The background stays one plain flat pale lavender colour, empty, with no floor and no cast shadows. No characters, no people, no animals, no text, no letters, no numbers, no user interface."
+ },
+ "Eferreiro": {
+  "cru": 1,
+  "w": 1152,
+  "h": 576,
+  "n": 6,
+  "refs": [
+   "planta/bancas/estrutura-ferreiro-4x.png",
+   "planta/bancas/estilo.png"
+  ],
+  "p": "Repaint image 1 in exactly the same hand-pixeled art style, brush language and pixel density as the market stalls of image 2: thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, light from the upper left. Image 1 is a sheet with seven separate empty market stalls on a plain flat pale lavender background: the same blacksmith stall, growing from the simplest one (top left) to the richest one (bottom right). Keep the same grid, each stall in the same position, with the same size, the same width and the same shape, seen from the front. All awnings have dark grey and red vertical stripes. Top row: 1) thin wooden posts, a small flat striped awning and a plain wooden counter, open at the back; 2) a larger striped awning with a scalloped edge, open at the back; 3) the same with a dark wooden plank back wall and one small shelf with small helmets and shields at each side; 4) the same with thick wooden posts and a small red paper lantern hanging at each corner of the awning. Bottom row: 5) dark slate grey painted posts with golden rings, red lanterns, and two small shelves at each side of the dark back wall; 6) a real dark slate tiled roof with a wooden ridge, red lanterns and three small shelves at each side; 7) the same tiled roof with a shining golden ridge and small golden lanterns. The middle of every back wall is plain and empty. The counters are empty with nothing on top. No signs, nobody inside. The background stays one plain flat pale lavender colour, empty, with no floor and no cast shadows. No characters, no people, no animals, no text, no letters, no numbers, no user interface."
+ },
+ "Cquitanda": {
+  "cru": 1,
+  "w": 800,
+  "h": 480,
+  "n": 6,
+  "refs": [
+   "planta/bancas/coisas-quitanda-4x.png",
+   "planta/bancas/estilo.png"
+  ],
+  "p": "Repaint image 1 in exactly the same hand-pixeled art style, brush language and pixel density as the market stalls of image 2: thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, light from the upper left. Image 1 is a sheet of separate small shop objects on a plain flat pale lavender background, in a grid of five columns. Keep the same grid, each object alone in the same position, only a little larger and more detailed, never touching each other. First row: small heaps of colourful fruits; a wooden crate full of red apples; a wooden crate full of oranges; a wooden crate full of green lettuce; a wooden crate full of red tomatoes. Second row: a small glass display case with six different colourful fruits; a pink party cake with cream and one blue lit candle on a white cake stand; a round orange pumpkin; a golden cornucopia horn overflowing with colourful fruits; a small clay flower pot with red and yellow flowers. Third row: a small wooden shop sign with a red apple; a bigger shop sign with a green frame and a red apple; the richest shop sign with a golden frame, a red apple and a golden jewel on top; a flat green rug with a white fringe. The background stays one plain flat pale lavender colour, empty, with no floor and no cast shadows. No characters, no people, no animals, no text, no letters, no numbers, no user interface."
+ },
+ "Cboticario": {
+  "cru": 1,
+  "w": 800,
+  "h": 480,
+  "n": 6,
+  "refs": [
+   "planta/bancas/coisas-boticario-4x.png",
+   "planta/bancas/estilo.png"
+  ],
+  "p": "Repaint image 1 in exactly the same hand-pixeled art style, brush language and pixel density as the market stalls of image 2: thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, light from the upper left. Image 1 is a sheet of separate small shop objects on a plain flat pale lavender background, in a grid of five columns. Keep the same grid, each object alone in the same position, only a little larger and more detailed, never touching each other. First row: small coloured potion bottles; a wicker basket full of green herbs; a big red medicine bottle with a white cross and a cork; a round glass flask with pink tonic; a white bowl with purple berries. Second row: a tall copper alembic still with a bent pipe and a small glass; a small green hammock woven of herbs hanging on golden ropes between two wooden posts, with a white pillow and a tiny sleeping seedling; a small clay pot with green herbs; a small wooden shop sign with a red cross and a blue potion bottle; a bigger shop sign with a purple frame, a red cross and a blue potion bottle. Third row: the richest shop sign with a golden frame, a red cross and a blue potion bottle and a golden jewel on top; a flat purple rug with a golden fringe. The background stays one plain flat pale lavender colour, empty, with no floor and no cast shadows. No characters, no people, no animals, no text, no letters, no numbers, no user interface."
+ },
+ "Catelie": {
+  "cru": 1,
+  "w": 800,
+  "h": 640,
+  "n": 6,
+  "refs": [
+   "planta/bancas/coisas-atelie-4x.png",
+   "planta/bancas/estilo.png"
+  ],
+  "p": "Repaint image 1 in exactly the same hand-pixeled art style, brush language and pixel density as the market stalls of image 2: thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, light from the upper left. Image 1 is a sheet of separate small shop objects on a plain flat pale lavender background, in a grid of five columns. Keep the same grid, each object alone in the same position, only a little larger and more detailed, never touching each other. First row: rolls of coloured fabric standing; a black top hat with a red ribbon; a wicker basket with pink, blue and yellow yarn balls; a stack of pink hat boxes with a blue ribbon; a black top hat under a glass dome. Second row: a small wooden chest with iron bands and a pink ribbon; a wooden chest with a round lid and a golden lock; a wine red chest with silver bands; a purple velvet chest with golden bands; a shining golden chest with purple panels. Third row: a sewing mannequin with a pink dress and a blue belt on a wooden stand; the same mannequin with a black top hat and a white lace hem; the same mannequin with a black top hat, golden buttons and a golden hem; an oval mirror with a golden frame; a small clay pot with pink roses. Fourth row: a small wooden shop sign with a pair of scissors; a bigger shop sign with a pink frame and a pair of scissors; the richest shop sign with a golden frame, a pair of scissors and a golden jewel on top; a flat pink rug with a white fringe. The background stays one plain flat pale lavender colour, empty, with no floor and no cast shadows. No characters, no people, no animals, no text, no letters, no numbers, no user interface."
+ },
+ "Cferreiro": {
+  "cru": 1,
+  "w": 800,
+  "h": 640,
+  "n": 6,
+  "refs": [
+   "planta/bancas/coisas-ferreiro-4x.png",
+   "planta/bancas/estilo.png"
+  ],
+  "p": "Repaint image 1 in exactly the same hand-pixeled art style, brush language and pixel density as the market stalls of image 2: thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, light from the upper left. Image 1 is a sheet of separate small shop objects on a plain flat pale lavender background, in a grid of five columns. Keep the same grid, each object alone in the same position, only a little larger and more detailed, never touching each other. First row: a small iron helmet; a steel sword standing upright on a small wooden base; a small anvil with a little fire above it; a red shield with a golden cross; a tall grey stone furnace with a chimney, a dark arched mouth with glowing fire, and an anvil on a wooden stump at its foot. Second row: a purple sword with a golden hilt lying horizontally; a small dark tray with six gems of different colours; a small leather bellows; a big blue diamond gem on a red cushion; a closed wooden treasure chest with a golden question mark on a green cloth. Third row: a closed treasure chest with a golden lid and a golden question mark on a green cloth; a golden wall shelf with a golden helmet and a hammer on it; a small wooden shop sign with a dark anvil; a bigger shop sign with a dark grey frame and a dark anvil; the richest shop sign with a golden frame, a dark anvil and a golden jewel on top. Fourth row: a flat dark grey rug with a red fringe. The background stays one plain flat pale lavender colour, empty, with no floor and no cast shadows. No characters, no people, no animals, no text, no letters, no numbers, no user interface."
+ },
+ "G": {
+  "cru": 1,
+  "w": 768,
+  "h": 864,
+  "n": 6,
+  "refs": [
+   "planta/bancas/gente-6x.png",
+   "planta/bancas/estilo.png"
+  ],
+  "p": "Repaint image 1 in exactly the same hand-pixeled art style, brush language and pixel density as the market stalls of image 2: thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, light from the upper left. Image 1 is a sprite sheet with four shopkeepers seen from the front, from the waist up, one person per row and four poses per row: 1) standing calm with open eyes; 2) the same with closed eyes; 3) one arm raised high; 4) laughing with both arms raised high. Keep the same grid, the same position and the same size. First row: a friendly woman with brown hair in a bun, a green dress and a white apron. Second row: an old man with a long white beard, a purple wizard hat and a purple robe. Third row: a young woman tailor with short dark hair, a pink beret and a blue blouse. Fourth row: a strong bald blacksmith with a thick dark moustache, a brown shirt and a dark leather apron. Cute big heads, simple faces with small dark eyes. The background stays one plain flat pale lavender colour. No text, no letters, no user interface."
+ }
+}

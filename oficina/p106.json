@@ -1,0 +1,32 @@
+{
+ "reigosma": {
+  "cru": 1,
+  "w": 576,
+  "h": 480,
+  "n": 8,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game boss sprite painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: big chunky pixels, thin dark navy outlines, purple-blue shadows, simple clean clusters of three or four tones, light from the upper left, muted hazy colours with one saturated glowing accent. Large simple shapes that read at a small size, no tiny details. A gigantic mother slime, a simple jelly monster: a heavy soft drop of pearly pale-lilac translucent jelly, very wide and sagging at the bottom like a melting pudding, round at the top, leaning forward to the right. Completely smooth: no crown, no horns, no arms, no legs, no feet, no nose, no eyebrows, no hair. On its back, on the left, grow two big round see-through jelly bubbles, one above the other, each one holding three tiny round baby slimes with dot eyes. A very simple face near the front: two big white oval eyes half covered by thick heavy jelly eyelids, small dark pupils, and one short crooked line as a mouth, looking bored and unimpressed. Pink and mint pearly reflections inside the jelly, a dark lilac core glowing softly in its middle. Seen from a slightly high three-quarter view, turned to the right: the head and the face are on the right side of the picture, the back on the left side. One single creature, the whole body visible, centred, with empty space around it. Massive, ancient and imposing, with a bold simple silhouette and a lot of personality in the face. The background is one plain flat medium sage green colour, empty, with no floor, no cast shadow, no frame and no lines. No text, no letters, no user interface."
+ },
+ "ent": {
+  "cru": 1,
+  "w": 576,
+  "h": 480,
+  "n": 8,
+  "refs": [
+   "mon/estilo-bosque.png"
+  ],
+  "p": "Video game boss sprite painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: big chunky pixels, thin dark navy outlines, purple-blue shadows, simple clean clusters of three or four tones, light from the upper left, muted hazy colours with one saturated glowing accent. Large simple shapes that read at a small size, no tiny details. A gigantic ancient walking tree, not a man: one single massive trunk, short, wide and hunched, bent forward to the right, standing on five thick spread roots like an octopus. The face is carved directly in the bark of the trunk, without a neck and without a separate head: two deep hollow eyes glowing amber under one heavy ridge of bark, a broken branch stump as a nose, a long crooked crack as a mouth. A big dark green leafy canopy grows on its back like a heavy hunch, with a few dry bare branches sticking out of the top. One long crooked branch grows from the trunk like an arm and leans on a crooked dry stick. Moss and small mushrooms on the bark. Seen from a slightly high three-quarter view, turned to the right: the head and the face are on the right side of the picture, the back on the left side. One single creature, the whole body visible, centred, with empty space around it. Massive, ancient and imposing, with a bold simple silhouette and a lot of personality in the face. The background is one plain flat pale lavender colour, empty, with no floor, no cast shadow, no frame and no lines. No text, no letters, no user interface."
+ },
+ "escorpiao": {
+  "cru": 1,
+  "w": 576,
+  "h": 480,
+  "n": 8,
+  "refs": [
+   "mon/estilo-dunas.png"
+  ],
+  "p": "Video game boss sprite painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: big chunky pixels, thin dark navy outlines, purple-blue shadows, simple clean clusters of three or four tones, light from the upper left, muted hazy colours with one saturated glowing accent. Large simple shapes that read at a small size, no tiny details. A gigantic scorpion like the real animal, seen from the side: a low flat armoured body made of wide overlapping segments, eight thin jointed legs, two arms in front that end in two huge open crab-like pincers held forward and raised, and a gigantic thick segmented tail, twice as long as the body, arching high over its back and forward over the head, ending in a big swollen glowing green venom bulb with a sharp curved black stinger pointing down. Its flat armoured head has no nose, no lips and no teeth, only two small glowing amber eyes; stuck on top of the head sits an ancient golden crown with three points and one blue stone. Shiny almost black chestnut-brown shell with warm amber reflections. Seen from a slightly high three-quarter view, turned to the right: the head and the face are on the right side of the picture, the back on the left side. One single creature, the whole body visible, centred, with empty space around it. Massive, ancient and imposing, with a bold simple silhouette and a lot of personality in the face. The background is one plain flat pale lavender colour, empty, with no floor, no cast shadow, no frame and no lines. No text, no letters, no user interface."
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "quadrupede-raio": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 8,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "One single creature standing alone in the middle of an empty picture. It stands on all four legs, with a horizontal back like a little table: a very big head at the right end, four legs clearly apart from each other with gaps between them, and the tail held up and away from the body at the left end. A chubby jaguar cub with golden yellow fur, a cream muzzle and belly, small round ears, thick paws, only a few big simple round dark brown spots, widely spaced on its back and sides, with plain golden fur between them and no spots at all on its legs, its belly and its face, one glowing electric yellow zigzag mark on its forehead, and a thick golden tail with three wide dark rings ending in a small zigzag spark. It wears a soft plain cream cotton scarf knotted around its neck, with two short loose ends hanging from the knot. It is the hero of a cozy adventure game, a beloved gentle companion that lives with a family: friendly and brave, never scary, with a very big head and two very large round shiny eyes far apart, each with a coloured iris and one white glint, and a small closed mouth. Three-quarter view, facing right, the whole body visible, filling most of the picture with a small empty margin all around. It is painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1. Its colours are clean, bright and luminous, with soft shading in a few clear tones and a thin warm rim of light along the upper left edge. The thin outline is a dark tone of the colour of the body itself, warm and never black. The background is one plain flat pale grey-lilac colour, completely empty: no floor, no cast shadow, no frame, no lines and no text."
+ }
+}

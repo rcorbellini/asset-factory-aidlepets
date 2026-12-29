@@ -1,0 +1,13 @@
+{
+ "O": {
+  "cru": 1,
+  "w": 768,
+  "h": 256,
+  "n": 6,
+  "refs": [
+   "planta/bancas/obra-4x.png",
+   "planta/bancas/estilo.png"
+  ],
+  "p": "Repaint image 1 in exactly the same hand-pixeled art style, brush language and pixel density as the market stalls of image 2: thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, light from the upper left. Image 1 is a sheet of separate objects of a small construction site on a plain flat pale lavender background, from left to right: a tall open wooden scaffold seen from the front, with two wooden masts, three plank floors tied with rope and thin crossed braces, with nothing behind it so the plain background shows through; a hammer with a wooden handle raised up; the same hammer tilted down hitting; a sawhorse with a small pile of wooden planks and a red toolbox under it. Keep the same positions and sizes. The background stays one plain flat pale lavender colour, empty, with no floor and no cast shadows. No characters, no people, no text, no letters, no user interface."
+ }
+}

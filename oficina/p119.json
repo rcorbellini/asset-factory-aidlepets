@@ -1,0 +1,52 @@
+{
+ "bau-reuniao": {
+  "cru": 1,
+  "w": 448,
+  "h": 384,
+  "n": 8,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game treasure chest sprite painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: big chunky pixels, thin dark navy outlines, purple-blue shadows, simple clean clusters of three or four tones, light from the upper left, muted hazy colours with one saturated glowing accent. Large simple shapes that read at a very small size, no tiny details. A royal gift chest from a serpent queen: dark wine-red wood and scales, a stepped lid in three levels, thick white mother-of-pearl corners and bands, a small white mother-of-pearl crown with one coral-red gem on top of the lid, and on the front of the box three big round wax seals side by side: a grey one, a green one and a red one. One single closed treasure chest, seen from the front and slightly from above, wide and squat, about twice as wide as deep, with a clearly rounded lid, a dark seam between the lid and the box and a big lock in the middle of the front. It is an object, not alive, with no creature around it. Small, alone and centred, occupying about two thirds of the picture, with empty space around it. The background is one plain flat pale lavender colour, with no floor, no cast shadow, no frame, no coins and no text."
+ },
+ "bau-hora": {
+  "cru": 1,
+  "w": 448,
+  "h": 384,
+  "n": 8,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game treasure chest sprite painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: big chunky pixels, thin dark navy outlines, purple-blue shadows, simple clean clusters of three or four tones, light from the upper left, muted hazy colours with one saturated glowing accent. Large simple shapes that read at a very small size, no tiny details. The treasure chest of the hour of the twelve bosses: dark navy blue iron and dark wood, thick golden corners, and in the middle of the front, instead of a lock, one very big round golden clock face with two black hands and twelve small dots, and a small golden bell on top of the lid. One single closed treasure chest, seen from the front and slightly from above, wide and squat, about twice as wide as deep, with a clearly rounded lid, a dark seam between the lid and the box and a big lock in the middle of the front. It is an object, not alive, with no creature around it. Small, alone and centred, occupying about two thirds of the picture, with empty space around it. The background is one plain flat pale lavender colour, with no floor, no cast shadow, no frame, no coins and no text."
+ },
+ "bau-ruptura": {
+  "cru": 1,
+  "w": 448,
+  "h": 384,
+  "n": 8,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game treasure chest sprite painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: big chunky pixels, thin dark navy outlines, purple-blue shadows, simple clean clusters of three or four tones, light from the upper left, muted hazy colours with one saturated glowing accent. Large simple shapes that read at a very small size, no tiny details. A treasure chest broken by a rift: heavy dark purple-black stone box and lid split by jagged glowing lilac cracks, small sharp lilac crystals growing out of the cracks and from the top corners, and the lock is a glowing lilac crystal. One single closed treasure chest, seen from the front and slightly from above, wide and squat, about twice as wide as deep, with a clearly rounded lid, a dark seam between the lid and the box and a big lock in the middle of the front. It is an object, not alive, with no creature around it. Small, alone and centred, occupying about two thirds of the picture, with empty space around it. The background is one plain flat pale lavender colour, with no floor, no cast shadow, no frame, no coins and no text."
+ },
+ "ouro-monte": {
+  "cru": 1,
+  "w": 448,
+  "h": 384,
+  "n": 8,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game treasure prop sprite painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: big chunky pixels, thin dark navy outlines, purple-blue shadows, simple clean clusters of three or four tones, light from the upper left, muted hazy colours with one saturated glowing accent. Large simple shapes that read at a very small size, no tiny details. A wide heap of golden coins, like a small hill, with a few big gems, one red, one blue and one green, and a golden goblet stuck in it. No chest and no box. Small, alone and centred, occupying about two thirds of the picture, with empty space around it. The background is one plain flat pale lavender colour, with no floor, no cast shadow, no frame and no text."
+ },
+ "ouro-pouco": {
+  "cru": 1,
+  "w": 448,
+  "h": 384,
+  "n": 8,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game treasure prop sprite painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: big chunky pixels, thin dark navy outlines, purple-blue shadows, simple clean clusters of three or four tones, light from the upper left, muted hazy colours with one saturated glowing accent. Large simple shapes that read at a very small size, no tiny details. A small low pile of golden coins with one red gem on it and three loose coins in front. No chest and no box. Small, alone and centred, occupying about two thirds of the picture, with empty space around it. The background is one plain flat pale lavender colour, with no floor, no cast shadow, no frame and no text."
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "caramelo": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 6,
+  "refs": [
+   "r152/caramelo_2.png"
+  ],
+  "p": "Image 1 turned into a flat colour part map for an animator. Exactly the same creature, in exactly the same pose, the same size and the same place on the canvas as image 1, with exactly the same silhouette, but every part is now filled with one single pure flat colour, with no shading, no texture, no outline, no gradient and no face drawing: the whole head with the muzzle is pure red, the ears are pure magenta, the two eyes are pure white, the scarf is pure cyan, the body is pure green, the tail is pure yellow, the front legs are pure blue, the hind legs are pure orange. The background is pure black. Hard clean edges between the parts. No text."
+ },
+ "guara": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 6,
+  "refs": [
+   "r152/guara_3.png"
+  ],
+  "p": "Image 1 turned into a flat colour part map for an animator. Exactly the same creature, in exactly the same pose, the same size and the same place on the canvas as image 1, with exactly the same silhouette, but every part is now filled with one single pure flat colour, with no shading, no texture, no outline, no gradient and no face drawing: the whole head with the muzzle is pure red, the ears are pure magenta, the two eyes are pure white, the scarf is pure cyan, the body is pure green, the tail is pure yellow, the front legs are pure blue, the hind legs are pure orange. The background is pure black. Hard clean edges between the parts. No text."
+ },
+ "mico": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 6,
+  "refs": [
+   "r152/mico_3.png"
+  ],
+  "p": "Image 1 turned into a flat colour part map for an animator. Exactly the same creature, in exactly the same pose, the same size and the same place on the canvas as image 1, with exactly the same silhouette, but every part is now filled with one single pure flat colour, with no shading, no texture, no outline, no gradient and no face drawing: the whole head with the hair is pure red, the ears are pure magenta, the two eyes are pure white, the scarf is pure cyan, the body is pure green, the tail is pure yellow, the two arms are pure blue, the two legs are pure orange. The background is pure black. Hard clean edges between the parts. No text."
+ },
+ "tucano": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 6,
+  "refs": [
+   "r152/tucano_2.png"
+  ],
+  "p": "Image 1 turned into a flat colour part map for an animator. Exactly the same creature, in exactly the same pose, the same size and the same place on the canvas as image 1, with exactly the same silhouette, but every part is now filled with one single pure flat colour, with no shading, no texture, no outline, no gradient and no face drawing: the whole head is pure red, the beak is pure magenta, the two eyes are pure white, the scarf is pure cyan, the body is pure green, the tail is pure yellow, the wings are pure blue, the two legs are pure orange. The background is pure black. Hard clean edges between the parts. No text."
+ },
+ "jiboia": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 6,
+  "refs": [
+   "r152/jiboia_2.png"
+  ],
+  "p": "Image 1 turned into a flat colour part map for an animator. Exactly the same creature, in exactly the same pose, the same size and the same place on the canvas as image 1, with exactly the same silhouette, but every part is now filled with one single pure flat colour, with no shading, no texture, no outline, no gradient and no face drawing: the whole head is pure red, the two leaves on the head are pure magenta, the two eyes are pure white, the scarf is pure cyan, the body is pure green, the tail is pure yellow, the two arms are pure blue. The background is pure black. Hard clean edges between the parts. No text."
+ }
+}

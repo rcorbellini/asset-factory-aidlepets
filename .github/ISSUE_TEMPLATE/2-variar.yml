@@ -1,0 +1,62 @@
+name: Variar uma pintura
+description: 'Parte de uma proposta já entregue: outra pose, outra cor, um detalhe a mais.'
+title: "[Variar] "
+body:
+- type: markdown
+  attributes:
+    value: |-
+      Diga **de onde ela parte**: o número do pedido e a semente que está escrita na folha, ou uma imagem nossa. Um dos dois.
+
+      O pedido e as pinturas ficam **públicos**. Use só imagem nossa: nada de outro jogo.
+- type: input
+  id: pedido
+  attributes:
+    label: Pedido de onde ela veio
+    description: O número da issue.
+    placeholder: "40"
+  validations:
+    required: false
+- type: input
+  id: escolhida
+  attributes:
+    label: Semente escolhida
+    description: O número que aparece em cima da proposta.
+    placeholder: "2"
+  validations:
+    required: false
+- type: textarea
+  id: imagem
+  attributes:
+    label: Ou uma imagem nossa
+    description: Só se ela não veio de um pedido. Arraste um PNG, JPG ou WebP de até 8 MB.
+  validations:
+    required: false
+- type: textarea
+  id: texto
+  attributes:
+    label: O que muda
+    description: Só a mudança. O resto fica como está.
+    placeholder: Agora ela pula assustada, com a tampa voando.
+  validations:
+    required: true
+- type: dropdown
+  id: quantas
+  attributes:
+    label: Quantas propostas
+    description: Uma imagem por proposta, com sementes seguidas.
+    options:
+    - "1"
+    - "2"
+    - "3"
+    - "4"
+    default: 3
+  validations:
+    required: true
+- type: input
+  id: semente
+  attributes:
+    label: Primeira semente
+    description: Opcional. O mesmo pedido com outra semente dá outras propostas. Em branco, começa na 1.
+    placeholder: "5"
+  validations:
+    required: false

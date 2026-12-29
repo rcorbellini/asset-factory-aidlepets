@@ -1,0 +1,52 @@
+{
+ "gruta_besouro": {
+  "cru": 1,
+  "w": 1280,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/estilo-gruta.png"
+  ],
+  "p": "Video game monster design sheet painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, light from the upper left, muted hazy colours with one saturated glowing accent. Four different design proposals of the same small monster: a cave beetle walking to the right on six dark legs, its dark head with two angry glowing violet eyes and small mandibles is clearly visible in front on the right side, and on its back it carries a big round grey geode stone shell broken open on top, full of big sparkling glowing purple amethyst crystals sticking out. The four designs stand in one single row, evenly spaced, each complete with empty space around it. Every one is seen from the side in a slightly high three-quarter view, moving to the right: the head and the face are on the right side of its body, the back and the tail on the left side. Simple bold silhouette that reads at a tiny size, big clear eyes, fierce but charming, full of personality. The background is one plain flat pale lavender colour, empty, with no floor, no cast shadows, no frames and no lines. No text, no letters, no numbers, no user interface."
+ },
+ "gruta_cogumelo": {
+  "cru": 1,
+  "w": 1280,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/estilo-gruta.png"
+  ],
+  "p": "Video game monster design sheet painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, light from the upper left, muted hazy colours with one saturated glowing accent. Four different design proposals of the same small monster: a grumpy glowing cave mushroom creature walking on two stubby feet, with a tall dark purple cap like a drooping bell with bright glowing violet spots and glowing drops dripping from the brim, and under the cap a pale lilac chubby body with a clearly visible angry face: two big white furious eyes and a small frown, short arms and a small tail. The four designs stand in one single row, evenly spaced, each complete with empty space around it. Every one is seen from the side in a slightly high three-quarter view, moving to the right: the head and the face are on the right side of its body, the back and the tail on the left side. Simple bold silhouette that reads at a tiny size, big clear eyes, fierce but charming, full of personality. The background is one plain flat pale lavender colour, empty, with no floor, no cast shadows, no frames and no lines. No text, no letters, no numbers, no user interface."
+ },
+ "gruta_cogumelinho": {
+  "cru": 1,
+  "w": 1280,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/estilo-gruta.png"
+  ],
+  "p": "Video game monster design sheet painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, light from the upper left, muted hazy colours with one saturated glowing accent. Four different design proposals of the same small monster: a tiny baby glowing cave mushroom creature, a small round dark purple cap with three bright glowing violet spots sitting on its head like a helmet, and under the cap a small round pale lilac body with a clearly visible face: two big shiny white eyes and a stubborn pout, two tiny feet. The four designs stand in one single row, evenly spaced, each complete with empty space around it. Every one is seen from the side in a slightly high three-quarter view, moving to the right: the head and the face are on the right side of its body, the back and the tail on the left side. Simple bold silhouette that reads at a tiny size, big clear eyes, fierce but charming, full of personality. The background is one plain flat pale lavender colour, empty, with no floor, no cast shadows, no frames and no lines. No text, no letters, no numbers, no user interface."
+ },
+ "sapo": {
+  "cru": 1,
+  "w": 1280,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/estilo-pantano.png"
+  ],
+  "p": "Video game monster design sheet painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, light from the upper left, muted hazy colours with one saturated glowing accent. Four different design proposals of the same small monster: a small leaping swamp frog soldier crouched on its long strong folded hind legs, bright green mottled skin with warts, wearing half a brown hairy coconut shell on its head as a helmet tied with a reed strap, huge angry yellow eyes under the helmet, a very wide mouth and a pale throat. The four designs stand in one single row, evenly spaced, each complete with empty space around it. Every one is seen from the side in a slightly high three-quarter view, moving to the right: the head and the face are on the right side of its body, the back and the tail on the left side. Simple bold silhouette that reads at a tiny size, big clear eyes, fierce but charming, full of personality. The background is one plain flat pale lavender colour, empty, with no floor, no cast shadows, no frames and no lines. No text, no letters, no numbers, no user interface."
+ },
+ "escaravelho": {
+  "cru": 1,
+  "w": 1280,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/estilo-dunas.png"
+  ],
+  "p": "Video game monster design sheet painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, light from the upper left, muted hazy colours with one saturated glowing accent. Four different design proposals of the same small monster: a desert scarab beetle walking to the right on six golden legs, its dark head with two angry eyes and a wide flat golden shovel-shaped horn plate in front is clearly visible on the right side, and its big polished red-orange shell is engraved with a golden sun pattern and has golden rims. The four designs stand in one single row, evenly spaced, each complete with empty space around it. Every one is seen from the side in a slightly high three-quarter view, moving to the right: the head and the face are on the right side of its body, the back and the tail on the left side. Simple bold silhouette that reads at a tiny size, big clear eyes, fierce but charming, full of personality. The background is one plain flat pale lavender colour, empty, with no floor, no cast shadows, no frames and no lines. No text, no letters, no numbers, no user interface."
+ }
+}

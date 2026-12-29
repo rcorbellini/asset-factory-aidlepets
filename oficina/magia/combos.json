@@ -1,0 +1,255 @@
+{
+ "brasa+mare": {
+  "q": [
+   "r226/combo-brasa+mare_1.png:0",
+   "r226/combo-brasa+mare_1.png:1",
+   "r226/combo-brasa+mare_1.png:2",
+   "r226/combo-brasa+mare_1.png:3"
+  ],
+  "jeito": "vapor"
+ },
+ "brasa+folha": {
+  "q": [
+   "r226/combo-brasa+folha_1.png:0",
+   "r226/combo-brasa+folha_1.png:1",
+   "r226/combo-brasa+folha_1.png:2",
+   "r226/combo-brasa+folha_1.png:3"
+  ],
+  "jeito": "chama"
+ },
+ "brasa+raio": {
+  "q": [
+   "r226/combo-brasa+raio_1.png:0",
+   "r226/combo-brasa+raio_1.png:1",
+   "r226/combo-brasa+raio_1.png:2",
+   "r226/combo-brasa+raio_1.png:3"
+  ],
+  "jeito": "estouro"
+ },
+ "brasa+rocha": {
+  "q": [
+   "r226/combo-brasa+rocha_2.png:0",
+   "r226/combo-brasa+rocha_1.png:1",
+   "r226/combo-brasa+rocha_1.png:2",
+   "r226/combo-brasa+rocha_1.png:3"
+  ],
+  "jeito": "laje"
+ },
+ "folha+raio": {
+  "q": [
+   "r226/combo-folha+raio_2.png:0",
+   "r226/combo-folha+raio_2.png:1",
+   "r226/combo-folha+raio_2.png:2",
+   "r226/combo-folha+raio_2.png:3"
+  ],
+  "jeito": "cipo"
+ },
+ "folha+sombra": {
+  "q": [
+   "r226/combo-folha+sombra_1.png:0",
+   "r226/combo-folha+sombra_1.png:1",
+   "r226/combo-folha+sombra_1.png:2",
+   "r226/combo-folha+sombra_1.png:3"
+  ],
+  "jeito": "cipo"
+ },
+ "folha+rocha": {
+  "q": [
+   "r226/combo-folha+rocha_1.png:0",
+   "r226/combo-folha+rocha_1.png:1",
+   "r226/combo-folha+rocha_1.png:2",
+   "r226/combo-folha+rocha_1.png:3"
+  ],
+  "jeito": "laje"
+ },
+ "mare+sombra": {
+  "q": [
+   "r226/combo-mare+sombra_1.png:0",
+   "r226/combo-mare+sombra_1.png:1",
+   "r226/combo-mare+sombra_1.png:2",
+   "r226/combo-mare+sombra_1.png:3"
+  ],
+  "jeito": "poco"
+ },
+ "rocha+mare": {
+  "q": [
+   "r226/combo-rocha+mare_2.png:0",
+   "r226/combo-rocha+mare_2.png:1",
+   "r226/combo-rocha+mare_2.png:2",
+   "r226/combo-rocha+mare_2.png:3"
+  ],
+  "jeito": "laje"
+ },
+ "raio+sombra": {
+  "q": [
+   "r226/combo-raio+sombra_1.png:0:dy=216",
+   "r226/combo-raio+sombra_1.png:1",
+   "r226/combo-raio+sombra_1.png:2",
+   "r226/combo-raio+sombra_1.png:3"
+  ],
+  "jeito": "paira"
+ },
+ "rocha+raio": {
+  "q": [
+   "r226/combo-rocha+raio_2.png:0",
+   "r226/combo-rocha+raio_2.png:1",
+   "r226/combo-rocha+raio_2.png:2",
+   "r226/combo-rocha+raio_2.png:3"
+  ],
+  "jeito": "tomba"
+ },
+ "rocha+sombra": {
+  "q": [
+   "r226/combo-rocha+sombra_1.png:0",
+   "r226/combo-rocha+sombra_1.png:1",
+   "r226/combo-rocha+sombra_1.png:2",
+   "r226/combo-rocha+sombra_1.png:3"
+  ],
+  "jeito": "laje"
+ },
+ "brasa+brasa": {
+  "q": [
+   "r226/combo-brasa+brasa_1.png:0",
+   "r226/combo-brasa+brasa_1.png:1",
+   "r226/combo-brasa+brasa_1.png:2",
+   "r226/combo-brasa+brasa_1.png:3"
+  ],
+  "jeito": "chama"
+ },
+ "mare+mare": {
+  "q": [
+   "r226/combo-mare+mare_1.png:0",
+   "r226/combo-mare+mare_1.png:1",
+   "r226/combo-mare+mare_1.png:2",
+   "r226/combo-mare+mare_1.png:3"
+  ],
+  "jeito": "vaga"
+ },
+ "folha+folha": {
+  "q": [
+   "r226/combo-folha+folha_1.png:0",
+   "r226/combo-folha+folha_1.png:1",
+   "r226/combo-folha+folha_1.png:2",
+   "r226/combo-folha+folha_2.png:3"
+  ],
+  "jeito": "cipo"
+ },
+ "sombra+sombra": {
+  "q": [
+   "r226/combo-sombra+sombra_1.png:0",
+   "r226/combo-sombra+sombra_1.png:2",
+   "r226/combo-sombra+sombra_1.png:3",
+   "r226/combo-sombra+sombra_2.png:3"
+  ],
+  "jeito": "nuvem"
+ },
+ "rocha+rocha": {
+  "q": [
+   "r226/combo-rocha+rocha_2.png:0",
+   "r226/combo-rocha+rocha_2.png:1",
+   "r226/combo-rocha+rocha_2.png:2",
+   "r226/combo-rocha+rocha_2.png:3"
+  ],
+  "jeito": "laje"
+ },
+ "brasa+sombra": {
+  "q": [
+   "r231/combo-brasa+sombra_2.png:0",
+   "r231/combo-brasa+sombra_1.png:1",
+   "r231/combo-brasa+sombra_1.png:2",
+   "r231/combo-brasa+sombra_1.png:3"
+  ],
+  "jeito": "poco"
+ },
+ "folha+mare": {
+  "q": [
+   "r231/combo-folha+mare_1.png:0",
+   "r231/combo-folha+mare_1.png:1",
+   "r231/combo-folha+mare_1.png:2",
+   "r231/combo-folha+mare_1.png:3"
+  ],
+  "jeito": "nuvem"
+ },
+ "raio+mare": {
+  "q": [
+   "r231/combo-raio+mare_2.png:0",
+   "r231/combo-raio+mare_2.png:1",
+   "r231/combo-raio+mare_2.png:2",
+   "r231/combo-raio+mare_2.png:3"
+  ],
+  "jeito": "estala"
+ },
+ "raio+raio": {
+  "q": [
+   {
+    "soma": [
+     [
+      "r228/raio_2.png",
+      0,
+      "corte=90",
+      -70,
+      false
+     ],
+     [
+      "r228/raio_2.png",
+      0,
+      "corte=90",
+      70,
+      true
+     ]
+    ]
+   },
+   {
+    "soma": [
+     [
+      "r228/raio_2.png",
+      1,
+      "corte=90",
+      -26,
+      false
+     ],
+     [
+      "r228/raio_2.png",
+      1,
+      "corte=90",
+      26,
+      true
+     ]
+    ]
+   },
+   {
+    "soma": [
+     [
+      "r228/raio_2.png",
+      1,
+      "corte=90",
+      -70,
+      false
+     ],
+     [
+      "r228/raio_2.png",
+      1,
+      "corte=90",
+      70,
+      true
+     ]
+    ]
+   },
+   "r230/combo-raio+raio_1.png:3"
+  ],
+  "jeito": "pisca",
+  "cel": [
+   160,
+   190
+  ]
+ },
+ "neutro": {
+  "q": [
+   "r230/combo-neutro_2.png:0:corte=60,dx=120,dy=-155",
+   "r230/combo-neutro_2.png:1:corte=70,prato=1",
+   "r230/combo-neutro_3.png:2:corte=70",
+   "r230/combo-neutro_1.png:1:corte=70,prato=1"
+  ],
+  "jeito": "cadente"
+ }
+}

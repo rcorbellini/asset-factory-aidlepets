@@ -1,0 +1,92 @@
+{
+ "raro-asas_chama": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 8,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "One single open bird wing made of living fire, seen from the side, floating alone in the middle of the empty picture. The root of the wing is at the lower right, and long rounded feathers of flame fan out up and to the left. It goes from bright yellow near the root to orange and deep red at the tips of the feathers. No bird, no body, only the wing. It fills most of the picture with a small empty margin all around. It is painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1. Its colours are clean, bright and luminous, with soft shading in a few clear tones and a thin warm rim of light along the upper left edge. The thin outline is a dark tone of the colour of the body itself, warm and never black. The background is one plain flat pale grey-lilac colour, completely empty: no floor, no cast shadow, no frame, no lines and no text."
+ },
+ "raro-asas_petala": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 8,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "One single open fairy wing made of big soft flower petals, seen from the side, floating alone in the middle of the empty picture. The root of the wing is at the lower right, one big pink petal opens up and to the left and a smaller white and pink petal opens below it, with thin green veins and one drop of dew. No fairy, no body, no flower stem, only the wing. It fills most of the picture with a small empty margin all around. It is painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1. Its colours are clean, bright and luminous, with soft shading in a few clear tones and a thin warm rim of light along the upper left edge. The thin outline is a dark tone of the colour of the body itself, warm and never black. The background is one plain flat pale grey-lilac colour, completely empty: no floor, no cast shadow, no frame, no lines and no text."
+ },
+ "raro-asas_raio": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 8,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "One single open bird wing made of solid golden lightning bolts, seen from the side, floating alone in the middle of the empty picture. The root of the wing is at the lower right, and stiff jagged bolt-shaped feathers fan out up and to the left, pale yellow near the root and golden orange at the tips. No bird, no body, only the wing. It fills most of the picture with a small empty margin all around. It is painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1. Its colours are clean, bright and luminous, with soft shading in a few clear tones and a thin warm rim of light along the upper left edge. The thin outline is a dark tone of the colour of the body itself, warm and never black. The background is one plain flat pale grey-lilac colour, completely empty: no floor, no cast shadow, no frame, no lines and no text."
+ },
+ "raro-manto": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 8,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "One single long flowing cloak of dark violet shadow, seen from the side, floating alone in the middle of the empty picture. The narrow collar is at the upper right, and the cloth falls down and spreads to the left, with a hem torn into long wavy wisps, and tiny pale stars on the cloth. Nobody is wearing it, there is no hood and no body, only the cloak. It fills most of the picture with a small empty margin all around. It is painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1. Its colours are clean, bright and luminous, with soft shading in a few clear tones and a thin warm rim of light along the upper left edge. The thin outline is a dark tone of the colour of the body itself, warm and never black. The background is one plain flat pale grey-lilac colour, completely empty: no floor, no cast shadow, no frame, no lines and no text."
+ },
+ "raro-cauda_peixe": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 8,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "One single big mermaid tail fin, seen from the side, floating alone in the middle of the empty picture. The narrow scaly root is at the lower right, and the wide fan of the fin opens up and to the left in two soft lobes, in turquoise and aqua with pearly scales and thin ribs. No mermaid, no fish, no body, only the tail fin. It fills most of the picture with a small empty margin all around. It is painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1. Its colours are clean, bright and luminous, with soft shading in a few clear tones and a thin warm rim of light along the upper left edge. The thin outline is a dark tone of the colour of the body itself, warm and never black. The background is one plain flat pale grey-lilac colour, completely empty: no floor, no cast shadow, no frame, no lines and no text."
+ },
+ "raro-barbatanas": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 8,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "One single tall fan-shaped dorsal fin of a sea dragon, seen from the side, floating alone in the middle of the empty picture. Its long flat base is at the bottom, and five long curved spines fan upwards and to the left, joined by a turquoise membrane that gets darker blue at the edge. No fish, no body, only the fin. It fills most of the picture with a small empty margin all around. It is painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1. Its colours are clean, bright and luminous, with soft shading in a few clear tones and a thin warm rim of light along the upper left edge. The thin outline is a dark tone of the colour of the body itself, warm and never black. The background is one plain flat pale grey-lilac colour, completely empty: no floor, no cast shadow, no frame, no lines and no text."
+ },
+ "raro-casca": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 8,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "One single domed piece of thick old tree bark with patches of bright green moss, seen from the side, floating alone in the middle of the empty picture. It is shaped like the shell of a tortoise with a flat base at the bottom, and a small crown of five fresh green leaves grows on top of it. No animal, no body, only the bark shell. It fills most of the picture with a small empty margin all around. It is painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1. Its colours are clean, bright and luminous, with soft shading in a few clear tones and a thin warm rim of light along the upper left edge. The thin outline is a dark tone of the colour of the body itself, warm and never black. The background is one plain flat pale grey-lilac colour, completely empty: no floor, no cast shadow, no frame, no lines and no text."
+ },
+ "raro-placas": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 8,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "One single row of four big pointed stone plates growing from one low curved stone base, like the back plates of a stegosaurus, seen from the side, floating alone in the middle of the empty picture. The plates are light grey granite with thin glowing turquoise cracks, the tallest one in the middle. No animal, no body, only the stone plates. It fills most of the picture with a small empty margin all around. It is painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1. Its colours are clean, bright and luminous, with soft shading in a few clear tones and a thin warm rim of light along the upper left edge. The thin outline is a dark tone of the colour of the body itself, warm and never black. The background is one plain flat pale grey-lilac colour, completely empty: no floor, no cast shadow, no frame, no lines and no text."
+ },
+ "raro-punhos": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 8,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "One single giant closed fist made of clear turquoise crystal with big flat facets, seen from the side, floating alone in the middle of the empty picture. It is round and chunky like a boxing glove, the wrist opening is at the upper left and the knuckles are at the lower right, with a thin band of grey stone around the wrist. No arm, no body, only the fist. It fills most of the picture with a small empty margin all around. It is painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1. Its colours are clean, bright and luminous, with soft shading in a few clear tones and a thin warm rim of light along the upper left edge. The thin outline is a dark tone of the colour of the body itself, warm and never black. The background is one plain flat pale grey-lilac colour, completely empty: no floor, no cast shadow, no frame, no lines and no text."
+ }
+}

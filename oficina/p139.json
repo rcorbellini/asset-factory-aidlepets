@@ -1,0 +1,24 @@
+{
+ "cauda-pousa": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 8,
+  "refs": [
+   "r138/sem-lisa_2.png",
+   "r138/sem-garra_2.png"
+  ],
+  "p": "The same picture as image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark navy outlines and colours: exactly the same armless cobra queen in exactly the same place and size, with the same face, crown, scales, nacre belly and the same big round coil. The only addition: the thin end of her scaled tail comes out from under the coil at the lower right corner of the coil, lies on the ground and curls gently upward to the right, and its tip ends in one big curved shiny black claw held by a golden ring, like the tail tip of image 2. The background stays one plain flat pale lavender colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "cauda-bate": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 8,
+  "refs": [
+   "r138/sem-lisa_2.png",
+   "r138/sem-garra_2.png"
+  ],
+  "p": "The same picture as image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark navy outlines and colours: exactly the same armless cobra queen in exactly the same place and size, with the same face, crown, scales, nacre belly and the same big round coil. The only addition: the long scaled end of her tail comes out from behind the coil on the right side, arches up like a whip and comes down hard to the lower right, and its tip, one big curved shiny black claw held by a golden ring like the tail tip of image 2, stabs the ground to the right of the coil. The background stays one plain flat pale lavender colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ }
+}

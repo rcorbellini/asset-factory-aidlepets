@@ -1,0 +1,22 @@
+{
+ "golem-sombra": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 8,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "One single creature standing alone in the middle of an empty picture. It is a chunky living statue: one broad block of a body with the face on its upper part and no neck, two very thick heavy arms with big round fists hanging almost to the ground and held away from the body, and two short thick legs apart from each other. Its whole body is one single huge round boulder of shiny dark violet stone, smooth like a river pebble, and the face sits right on the front of this boulder, with no separate head, no neck, no chest and no muscles; each arm is only two round violet stones, a small one and a very big one that is the fist, with a soft magenta glow in the gap between them; two short curved dark horns grow on top of the boulder, and three small round violet stones rest on each shoulder. It wears a plain cream cotton ribbon tied around one of its horns, with two loose ends. It is the hero of a cozy adventure game, a beloved gentle companion that lives with a family: friendly and brave, never scary, with a very big head and two very large round shiny eyes far apart, each with a coloured iris and one white glint, and a small closed mouth. Three-quarter view, facing right, the whole body visible, filling most of the picture with a small empty margin all around. It is painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1. Its colours are clean, bright and luminous, with soft shading in a few clear tones and a thin warm rim of light along the upper left edge. The thin outline is a dark tone of the colour of the body itself, warm and never black. The background is one plain flat pale grey-lilac colour, completely empty: no floor, no cast shadow, no frame, no lines and no text."
+ },
+ "golem-neutro": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 8,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "One single creature standing alone in the middle of an empty picture. It is a chunky living statue: one broad block of a body with the face on its upper part and no neck, two very thick heavy arms with big round fists hanging almost to the ground and held away from the body, and two short thick legs apart from each other. Its whole body is one single big round terracotta clay water jug with a narrow neck and a wide round rim on top, and the face sits right on the round belly of the jug, with no separate head and no ears at all; a small clay cup sits upside down on the rim like a little hat; the jug is painted with simple white lines, dots and little flowers, and its arms and legs are thick smooth terracotta clay. It wears a plain cream cotton ribbon tied around the neck of the jug, with two loose ends. It is the hero of a cozy adventure game, a beloved gentle companion that lives with a family: friendly and brave, never scary, with a very big head and two very large round shiny eyes far apart, each with a coloured iris and one white glint, and a small closed mouth. Three-quarter view, facing right, the whole body visible, filling most of the picture with a small empty margin all around. It is painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1. Its colours are clean, bright and luminous, with soft shading in a few clear tones and a thin warm rim of light along the upper left edge. The thin outline is a dark tone of the colour of the body itself, warm and never black. The background is one plain flat pale grey-lilac colour, completely empty: no floor, no cast shadow, no frame, no lines and no text."
+ }
+}

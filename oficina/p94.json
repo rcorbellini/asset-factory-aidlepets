@@ -1,0 +1,52 @@
+{
+ "sombraviva-b": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/sombraviva.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: gliding to the right, the puddle of ink stretched out behind it to the left, the pointed tip of the head bent back, one arm forward. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "sombraviva-c": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/sombraviva.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: risen up taller and thinner out of the ink puddle, leaning back to the left, both clawed arms raised high above its head, the big violet eyes wide and very bright. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "sombraviva-d": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/sombraviva.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: lunging far forward to the right and slashing with both clawed arms stretched out in front of it, the body long and low. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "sombraviva-e": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/sombraviva.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: hurt, half melted down into the ink puddle, the eyes squeezed shut into two short glowing violet lines. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "devorador-e": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/devorador.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: hurt, knocked backwards to the left, the gigantic jaw hanging open, the eyes squeezed shut, still facing right, the violet lantern still hanging above its forehead. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ }
+}

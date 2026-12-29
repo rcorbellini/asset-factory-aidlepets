@@ -1,0 +1,42 @@
+{
+ "grifo-e": {
+  "cru": 1,
+  "w": 672,
+  "h": 576,
+  "n": 8,
+  "refs": [
+   "chf/ref/grifo.png"
+  ],
+  "p": "The same storm griffin with a cream eagle head, golden lion body and great indigo wings of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark navy outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: flying, at the bottom of a wing beat: both great indigo wings are swept down at the same time, one in front of the body and one behind it, with the wing tips pointing to the ground, lower than the paws, and no wing above the back. The body is stretched and the four golden legs hang loose in the air. It has only two wings. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "escorpiao-c": {
+  "cru": 1,
+  "w": 672,
+  "h": 576,
+  "n": 8,
+  "refs": [
+   "chf/ref/escorpiao.png"
+  ],
+  "p": "The same gigantic dark brown scorpion with a golden crown and a huge tail with a glowing green venom bulb of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark navy outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: striking with its tail: the whole long segmented tail is whipped forward over its head and stretched out to the right, almost straight and nearly horizontal, and the green bulb with the black sting is at the far right, low, in front of the pincers, stabbing the ground. The space above its back is empty. Both pincers are wide open. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "escorpiao-c2": {
+  "cru": 1,
+  "w": 672,
+  "h": 576,
+  "n": 8,
+  "refs": [
+   "chf/ref/escorpiao.png"
+  ],
+  "p": "The same gigantic dark brown scorpion with a golden crown and a huge tail with a glowing green venom bulb of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark navy outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: attacking fiercely: it lunges forward, the front of the body low, both big pincers wide open and stretched forward to the right, and its huge tail arches high over the body with the green bulb and the black sting coming down in front of its face, pointing at the ground on the right side. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "escorpiao-b": {
+  "cru": 1,
+  "w": 672,
+  "h": 576,
+  "n": 8,
+  "refs": [
+   "chf/ref/escorpiao.png"
+  ],
+  "p": "The same gigantic dark brown scorpion with a golden crown and a huge tail with a glowing green venom bulb of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark navy outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: threatening, ready to strike: both big pincers raised high and wide open like two arms, the front of the body lifted from the ground, the huge tail pulled back and up as high as possible with the green bulb and the black sting above the crown. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "tiro-quente": {
+  "cru": 1,
+  "w": 1536,
+  "h": 512,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game visual effects sprite sheet painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: chunky clustered shapes in three tones, muted hazy colours with one saturated glowing accent, crisp hard pixel edges, no blur and no gradients. The sheet shows 4 separate round magic projectiles in one single row from left to right, evenly spaced with wide empty gaps between them, all the same size, each one a compact ball that looks the same from every side, with no tail and no trail: 1) a ball of fire, white-yellow in the middle with short orange and red flames licking around it, 2) the same ball of fire with the flames turned to the other side, 3) a ball of golden starlight, almost white in the middle with four soft points, 4) the same ball of starlight turned with smaller points. Clear three-tone cel shading. Only the effect itself, no character, no creature, no person, no hands. The background is one plain flat pale lavender colour, empty, with no floor, no shadows, no frames, no lines between the steps. No text, no letters, no numbers."
+ },
+ "tiro-agua": {
+  "cru": 1,
+  "w": 1536,
+  "h": 512,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game visual effects sprite sheet painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: chunky clustered shapes in three tones, muted hazy colours with one saturated glowing accent, crisp hard pixel edges, no blur and no gradients. The sheet shows 4 separate round magic projectiles in one single row from left to right, evenly spaced with wide empty gaps between them, all the same size, each one a compact ball that looks the same from every side, with no tail and no trail: 1) a ball of swirling clear blue water with a white highlight on the upper left and two small drops around it, 2) the same ball of water with the swirl turned, 3) a dark violet ball of ghost smoke with two glowing pale violet eyes, 4) the same ball of ghost smoke with the smoke turned and the eyes narrowed. Clear three-tone cel shading. Only the effect itself, no character, no creature, no person, no hands. The background is one plain flat pale peach colour, empty, with no floor, no shadows, no frames, no lines between the steps. No text, no letters, no numbers."
+ },
+ "tiro-terra": {
+  "cru": 1,
+  "w": 1536,
+  "h": 512,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game visual effects sprite sheet painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: chunky clustered shapes in three tones, muted hazy colours with one saturated glowing accent, crisp hard pixel edges, no blur and no gradients. The sheet shows 4 separate round magic projectiles in one single row from left to right, evenly spaced with wide empty gaps between them, all the same size, each one a compact ball that looks the same from every side, with no tail and no trail: 1) a tight whirl of green leaves spinning into a ball, light green and dark green, 2) the same whirl of leaves turned, 3) a chunky ball of grey-brown rock, pale on the upper left and dark on the lower right, with one deep crack, 4) the same rock turned, showing another face. Clear three-tone cel shading. Only the effect itself, no character, no creature, no person, no hands. The background is one plain flat pale lavender colour, empty, with no floor, no shadows, no frames, no lines between the steps. No text, no letters, no numbers."
+ },
+ "acerto-brasa": {
+  "cru": 1,
+  "w": 1536,
+  "h": 448,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game visual effects sprite sheet painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: chunky clustered shapes in three tones, muted hazy colours with one saturated glowing accent, crisp hard pixel edges, no blur and no gradients. The sheet shows one single small magic impact, a burst of fire, as an animation in four steps standing in one row from left to right, evenly spaced, every step centred on the same height in the middle of the picture: 1) a small white-yellow flash with short orange points; 2) a round burst of orange and yellow flame with curling red tongues all around; 3) the burst opened into a ragged ring of separate orange and red flames with a dark middle; 4) a few loose embers and one small wisp of dark smoke. Clear three-tone cel shading. Only the effect itself, no character, no creature, no person, no hands. The background is one plain flat pale lavender colour, empty, with no floor, no shadows, no frames, no lines between the steps. No text, no letters, no numbers."
+ },
+ "acerto-mare": {
+  "cru": 1,
+  "w": 1536,
+  "h": 448,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game visual effects sprite sheet painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: chunky clustered shapes in three tones, muted hazy colours with one saturated glowing accent, crisp hard pixel edges, no blur and no gradients. The sheet shows one single small magic impact, a splash of water, as an animation in four steps standing in one row from left to right, evenly spaced, every step centred on the same height in the middle of the picture: 1) a small white and pale blue flash of foam; 2) a round splash of blue water with a crown of long drops thrown out all around; 3) the splash opened into a ragged ring of separate blue drops; 4) a few small falling drops. Clear three-tone cel shading. Only the effect itself, no character, no creature, no person, no hands. The background is one plain flat pale peach colour, empty, with no floor, no shadows, no frames, no lines between the steps. No text, no letters, no numbers."
+ },
+ "acerto-folha": {
+  "cru": 1,
+  "w": 1536,
+  "h": 448,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game visual effects sprite sheet painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: chunky clustered shapes in three tones, muted hazy colours with one saturated glowing accent, crisp hard pixel edges, no blur and no gradients. The sheet shows one single small magic impact, a burst of leaves, as an animation in four steps standing in one row from left to right, evenly spaced, every step centred on the same height in the middle of the picture: 1) a small pale green flash with short points; 2) a round burst of green leaves and short thorny vines thrown out all around; 3) a ragged ring of separate green leaves flying away; 4) three small leaves falling. Clear three-tone cel shading. Only the effect itself, no character, no creature, no person, no hands. The background is one plain flat pale lavender colour, empty, with no floor, no shadows, no frames, no lines between the steps. No text, no letters, no numbers."
+ },
+ "acerto-raio": {
+  "cru": 1,
+  "w": 1536,
+  "h": 448,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game visual effects sprite sheet painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: chunky clustered shapes in three tones, muted hazy colours with one saturated glowing accent, crisp hard pixel edges, no blur and no gradients. The sheet shows one single small magic impact, an electric discharge, as an animation in four steps standing in one row from left to right, evenly spaced, every step centred on the same height in the middle of the picture: 1) a small white flash with uneven sharp points; 2) a round burst of crooked yellow and white lightning arcs thrown out all around; 3) a ragged ring of separate short crooked yellow arcs; 4) a few tiny yellow sparks. Clear three-tone cel shading. Only the effect itself, no character, no creature, no person, no hands. The background is one plain flat medium slate blue colour, empty, with no floor, no shadows, no frames, no lines between the steps. No text, no letters, no numbers."
+ },
+ "acerto-sombra": {
+  "cru": 1,
+  "w": 1536,
+  "h": 448,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game visual effects sprite sheet painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: chunky clustered shapes in three tones, muted hazy colours with one saturated glowing accent, crisp hard pixel edges, no blur and no gradients. The sheet shows one single small magic impact, a burst of ghost smoke, as an animation in four steps standing in one row from left to right, evenly spaced, every step centred on the same height in the middle of the picture: 1) a small pale violet flash with curling points; 2) a round burst of dark violet smoke with curling claws all around and a pale violet middle; 3) a ragged ring of separate curling violet wisps; 4) two small fading violet wisps. Clear three-tone cel shading. Only the effect itself, no character, no creature, no person, no hands. The background is one plain flat pale peach colour, empty, with no floor, no shadows, no frames, no lines between the steps. No text, no letters, no numbers."
+ },
+ "acerto-rocha": {
+  "cru": 1,
+  "w": 1536,
+  "h": 448,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game visual effects sprite sheet painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: chunky clustered shapes in three tones, muted hazy colours with one saturated glowing accent, crisp hard pixel edges, no blur and no gradients. The sheet shows one single small magic impact, a blow of stone, as an animation in four steps standing in one row from left to right, evenly spaced, every step centred on the same height in the middle of the picture: 1) a small pale sand coloured flash with blunt points; 2) a round burst of grey-brown stone splinters and sand coloured dust thrown out all around; 3) a ragged ring of separate stone splinters and small puffs of dust; 4) a few small pebbles and one low puff of dust. Clear three-tone cel shading. Only the effect itself, no character, no creature, no person, no hands. The background is one plain flat pale lavender colour, empty, with no floor, no shadows, no frames, no lines between the steps. No text, no letters, no numbers."
+ },
+ "acerto-neutro": {
+  "cru": 1,
+  "w": 1536,
+  "h": 448,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game visual effects sprite sheet painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: chunky clustered shapes in three tones, muted hazy colours with one saturated glowing accent, crisp hard pixel edges, no blur and no gradients. The sheet shows one single small magic impact, a burst of golden starlight, as an animation in four steps standing in one row from left to right, evenly spaced, every step centred on the same height in the middle of the picture: 1) a small white flash with four soft points; 2) a round burst of golden light with small four pointed stars thrown out all around; 3) a ragged ring of separate small golden stars; 4) a few tiny golden sparkles. Clear three-tone cel shading. Only the effect itself, no character, no creature, no person, no hands. The background is one plain flat medium slate blue colour, empty, with no floor, no shadows, no frames, no lines between the steps. No text, no letters, no numbers."
+ },
+ "acerto-ferro": {
+  "cru": 1,
+  "w": 1536,
+  "h": 448,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game visual effects sprite sheet painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: chunky clustered shapes in three tones, muted hazy colours with one saturated glowing accent, crisp hard pixel edges, no blur and no gradients. The sheet shows one single small magic impact, the clash of a steel blade, as an animation in four steps standing in one row from left to right, evenly spaced, every step centred on the same height in the middle of the picture: 1) a small white flash with sharp uneven points; 2) a wide white crescent slash with pale blue edges and short yellow sparks; 3) the thin rest of the crescent with separate yellow sparks; 4) a few tiny pale sparks. Clear three-tone cel shading. Only the effect itself, no character, no creature, no person, no hands. The background is one plain flat medium slate blue colour, empty, with no floor, no shadows, no frames, no lines between the steps. No text, no letters, no numbers."
+ }
+}

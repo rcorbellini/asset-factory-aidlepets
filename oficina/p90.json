@@ -1,0 +1,1662 @@
+{
+ "bosque_curandeira-b": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/bosque_curandeira.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: walking, the other foot forward, the long leaf hair swaying, still holding the branch staff in front. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "bosque_curandeira-c": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/bosque_curandeira.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: raising the branch staff high above her head with both hands, the green bud on its tip glowing very bright, leaning back to the left. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "bosque_curandeira-d": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/bosque_curandeira.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: thrusting the branch staff forward to the right with both hands, the green bud on its tip open like a flower and shining very bright. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "bosque_curandeira-e": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/bosque_curandeira.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: hurt, bent backwards to the left, the eyes squeezed shut, still holding the branch staff tight. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "praia_tatu-b": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/praia_tatu.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: walking, the thick flippers in the opposite step, the head stretched forward. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "praia_tatu-c": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/praia_tatu.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: crouched low, pulling its head and flippers into the shell, only the angry eyes still visible, about to spin. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "praia_tatu-d": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/praia_tatu.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: completely hidden inside its shell: only the round teal shell with the small coral reef on top is visible, lying flat, no head, no flippers. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "praia_tatu-e": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/praia_tatu.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: hurt, knocked backwards to the left, the eyes squeezed shut and the mouth twisted in pain. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "bosque_cogumelo-b": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/bosque_cogumelo.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: walking, the other foot forward, the body leaning a little forward. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "bosque_cogumelo-c": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/bosque_cogumelo.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: crouched low and leaning back to the left, both hands pulling the wide cap down hard over its eyes, about to headbutt. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "bosque_cogumelo-d": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/bosque_cogumelo.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: flying head first to the right through the air like a diver: the round top of the big cap points to the right, the feet trail behind in the air on the left. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "bosque_cogumelo-e": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/bosque_cogumelo.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: hurt, knocked backwards to the left, the eyes squeezed shut and the mouth twisted in pain. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "bosque_cogumelinho-b": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/bosque_cogumelinho.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: hopping in the air, the feet off the ground, the crooked cap bouncing up. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "bosque_cogumelinho-c": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/bosque_cogumelinho.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: crouched low and leaning back to the left, the big cap pulled down hard over its eyes, about to headbutt. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "bosque_cogumelinho-d": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/bosque_cogumelinho.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: flying head first to the right through the air like a diver: the round top of the big cap points to the right, the feet trail behind in the air on the left. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "bosque_cogumelinho-e": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/bosque_cogumelinho.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: hurt, knocked backwards to the left, the eyes squeezed shut and the mouth twisted in pain. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "pico_gosma-b": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/pico_gosma.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: hopping in the air, the round furry body stretched tall, the tiny feet off the ground. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "pico_gosma-c": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/pico_gosma.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: squashed low, all the fur spikes flattened back to the left, glaring, about to jump. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "pico_gosma-d": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/pico_gosma.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: lunging to the right through the air, all the fur spikes pointing forward to the right like needles, the mouth wide open. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "pico_gosma-e": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/pico_gosma.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: hurt, knocked backwards to the left, the eyes squeezed shut and the mouth twisted in pain. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "pico_besouro-b": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/pico_besouro.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: walking, the legs in the opposite step. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "pico_besouro-c": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/pico_besouro.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: leaning back to the left on its hind legs, the head lowered, the lightning bolt inside the ice shell glowing very bright, about to charge. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "pico_besouro-d": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/pico_besouro.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: charging to the right with the head down and the horn pointing forward, the body low and stretched, the ice shell flashing. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "pico_besouro-e": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/pico_besouro.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: hurt, knocked backwards to the left, the eyes squeezed shut and the mouth twisted in pain. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "gruta_morcego-b": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/gruta_morcego.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: flying, at the lowest point of a wing beat: both wings now point straight down below the body, the wing tips lower than the feet. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "gruta_morcego-c": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/gruta_morcego.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: pulling back in the air, the wings raised high, taking a deep breath with a swollen chest, the mouth closed, the eyes still closed. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "gruta_morcego-d": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/gruta_morcego.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: screaming to the right with a gigantic wide open mouth, the head stretched forward, the huge ears pointing forward, the eyes still closed. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "gruta_morcego-e": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/gruta_morcego.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: hurt, knocked backwards to the left, the eyes squeezed shut and the mouth twisted in pain. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "gruta_besouro-b": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/gruta_besouro.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: walking, the legs in the opposite step. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "gruta_besouro-c": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/gruta_besouro.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: leaning back to the left on its hind legs, the head lowered, glaring, about to charge. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "gruta_besouro-d": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/gruta_besouro.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: charging to the right with the head down, the body low and stretched forward, the legs running. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "gruta_besouro-e": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/gruta_besouro.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: hurt, knocked backwards to the left, the eyes squeezed shut and the mouth twisted in pain. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "gruta_fantasma-b": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/gruta_fantasma.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: floating, the stone mask tilted a little to the right, the purple echo copies behind it swaying lower. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "gruta_fantasma-c": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/gruta_fantasma.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: leaning back to the left, the mouth closed tight, the violet eyes glowing very bright, the purple copies pulled close behind it. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "gruta_fantasma-d": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/gruta_fantasma.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: lunging to the right, the stone mask screaming with a gigantic wide open mouth, the purple echo copies stretched in a long row behind it. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "gruta_fantasma-e": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/gruta_fantasma.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: hurt, the stone mask cracked, the violet eyes squeezed shut, small stone chips falling. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "gruta_cogumelo-b": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/gruta_cogumelo.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: walking, the other foot forward, the body leaning a little forward. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "gruta_cogumelo-c": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/gruta_cogumelo.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: crouched low and leaning back to the left, the big cap pulled down hard over its eyes, about to headbutt. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "gruta_cogumelo-d": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/gruta_cogumelo.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: flying head first to the right through the air like a diver: the round top of the big cap points to the right, the feet trail behind in the air on the left. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "gruta_cogumelo-e": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/gruta_cogumelo.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: hurt, knocked backwards to the left, the eyes squeezed shut and the mouth twisted in pain. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "gruta_cogumelinho-b": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/gruta_cogumelinho.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: hopping in the air, the feet off the ground, the cap bouncing up. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "gruta_cogumelinho-c": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/gruta_cogumelinho.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: crouched low and leaning back to the left, the big cap pulled down hard over its eyes, about to headbutt. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "gruta_cogumelinho-d": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/gruta_cogumelinho.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: flying head first to the right through the air like a diver: the round top of the big cap points to the right, the feet trail behind in the air on the left. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "gruta_cogumelinho-e": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/gruta_cogumelinho.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: hurt, knocked backwards to the left, the eyes squeezed shut and the mouth twisted in pain. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "gruta_lesma-b": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/gruta_lesma.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: crawling forward: everything exactly as in image 1, only the neck stretched a little longer and lower to the right. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "gruta_lesma-c": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/gruta_lesma.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: the neck pulled back to the left against its crystal shell, the shell glowing very bright, the cheeks swollen, about to spit. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "gruta_lesma-d": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/gruta_lesma.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: leaning far forward to the right with the mouth wide open in a round shape, nothing coming out of the mouth. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "gruta_lesma-e": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/gruta_lesma.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: hurt, hidden halfway in the crystal shell, the eyes squeezed shut. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "gruta_curandeira-b": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/gruta_curandeira.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: flying with the big moth wings pushed down, still hugging the glowing orb. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "gruta_curandeira-c": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/gruta_curandeira.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: leaning back to the left, lifting the glowing orb high above her head with both arms, the orb shining very bright. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "gruta_curandeira-d": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/gruta_curandeira.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: throwing her arms forward to the right, the glowing orb held out in front and flashing very bright. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "gruta_curandeira-e": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/gruta_curandeira.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: hurt, bent backwards to the left, the eyes squeezed shut, hugging the glowing orb tight. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "gruta_tatu-b": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/gruta_tatu.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: walking, the legs in the opposite step. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "gruta_tatu-c": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/gruta_tatu.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: crouched low and curling up, the head tucked down between its front legs, about to roll. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "gruta_tatu-d": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/gruta_tatu.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: rolled up into a perfect round spiky ball: only the purple quartz crystal plates are visible all around, no head, no legs, no tail. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "gruta_tatu-e": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/gruta_tatu.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: hurt, knocked backwards to the left, the eyes squeezed shut and the mouth twisted in pain. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "pedreira_gosma-b": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/pedreira_gosma.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: hopping in the air, the round clay body stretched tall, mud dripping from its bottom. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "pedreira_gosma-c": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/pedreira_gosma.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: squashed low and wide, leaning back to the left, the cheeks swollen, glaring, about to jump. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "pedreira_gosma-d": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/pedreira_gosma.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: lunging to the right with an enormous wide open muddy mouth, the clay body stretched forward. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "pedreira_gosma-e": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/pedreira_gosma.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: hurt, knocked backwards to the left, the eyes squeezed shut and the mouth twisted in pain. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "pedreira_morcego-b": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/pedreira_morcego.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: flying, both wings now pointing straight down below the body, still wearing the yellow helmet and holding the small pickaxe. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "pedreira_morcego-c": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/pedreira_morcego.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: pulling back in the air, the wings raised high, the small pickaxe lifted high above its helmet with both hands, glaring. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "pedreira_morcego-d": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/pedreira_morcego.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: diving down to the right, swinging the small pickaxe forward with both hands, the mouth open. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "pedreira_morcego-e": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/pedreira_morcego.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: hurt, tumbling backwards in the air, the helmet tilted, the eyes squeezed shut, still holding the pickaxe. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "pedreira_besouro-b": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/pedreira_besouro.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: walking, the legs in the opposite step. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "pedreira_besouro-c": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/pedreira_besouro.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: leaning back to the left on its hind legs, the metal drill horn spinning with small sparks, glaring, about to charge. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "pedreira_besouro-d": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/pedreira_besouro.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: charging to the right with the head down and the spiral metal drill horn pointing straight forward, the body low and stretched. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "pedreira_besouro-e": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/pedreira_besouro.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: hurt, knocked backwards to the left, the eyes squeezed shut and the mouth twisted in pain. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "pedreira_fantasma-b": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/pedreira_fantasma.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: spinning, the dust whirl leaning to the left, the red neckerchief blowing to the other side. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "pedreira_fantasma-c": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/pedreira_fantasma.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: swollen big and round, leaning back to the left, the cheeks full of dust, about to blow. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "pedreira_fantasma-d": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/pedreira_fantasma.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: lunging to the right, blowing a strong gust with a round wide open mouth, the whole whirl stretched forward. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "pedreira_fantasma-e": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/pedreira_fantasma.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: hurt, the dust whirl falling apart in puffs, the eyes squeezed shut. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "pedreira_cogumelo-b": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/pedreira_cogumelo.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: walking, the other foot forward, the body leaning a little forward. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "pedreira_cogumelo-c": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/pedreira_cogumelo.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: crouched low and leaning back to the left, the heavy stone slab cap pulled down over its eyes, only the orange glow visible. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "pedreira_cogumelo-d": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/pedreira_cogumelo.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: flying head first to the right through the air like a diver: the flat stone slab cap points to the right, the feet trail behind in the air on the left. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "pedreira_cogumelo-e": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/pedreira_cogumelo.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: hurt, knocked backwards to the left, the eyes squeezed shut and the mouth twisted in pain. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "pedreira_cogumelinho-b": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/pedreira_cogumelinho.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: hopping in the air, the feet off the ground, the flat stone on its head bouncing up. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "pedreira_cogumelinho-c": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/pedreira_cogumelinho.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: crouched very low, the eyes squinting under the flat stone, about to jump. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "pedreira_cogumelinho-d": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/pedreira_cogumelinho.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: flying head first to the right through the air, the flat stone on its head pointing to the right, the feet trailing behind. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "pedreira_cogumelinho-e": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/pedreira_cogumelinho.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: hurt, knocked backwards to the left, the eyes squeezed shut and the mouth twisted in pain. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "pedreira_lesma-b": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/pedreira_lesma.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: crawling forward: everything exactly as in image 1, only the neck stretched a little longer and lower to the right. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "pedreira_lesma-c": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/pedreira_lesma.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: the neck pulled back to the left against its shell, the cheeks swollen full of sand, about to spit. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "pedreira_lesma-d": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/pedreira_lesma.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: leaning far forward to the right with the mouth wide open in a round shape, nothing coming out of the mouth. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "pedreira_lesma-e": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/pedreira_lesma.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: hurt, hidden halfway in the shell, the eyes squeezed shut. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "pedreira_curandeira-b": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/pedreira_curandeira.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: walking, the other foot forward, still holding the round flask. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "pedreira_curandeira-c": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/pedreira_curandeira.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: leaning back to the left with one arm raised high behind its head, holding the bubbling round flask, about to throw it. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "pedreira_curandeira-d": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/pedreira_curandeira.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: leaning far forward to the right with one arm stretched forward, just after throwing the flask, the hand open and empty. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "pedreira_curandeira-e": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/pedreira_curandeira.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: hurt, bent backwards to the left, the spectacles crooked, the eyes squeezed shut, holding the flask tight. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "pedreira_tatu-b": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/pedreira_tatu.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: walking, the legs in the opposite step. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "pedreira_tatu-c": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/pedreira_tatu.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: crouched low and curling up, the head tucked down between its front legs, about to roll. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "pedreira_tatu-d": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/pedreira_tatu.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: rolled up into a perfect round ball: only the riveted grey iron plates are visible all around, no head, no legs, no tail. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "pedreira_tatu-e": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/pedreira_tatu.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: hurt, knocked backwards to the left, the eyes squeezed shut and the mouth twisted in pain. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "sapo-b": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/sapo.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: leaping high through the air, the long hind legs fully stretched behind it, the front legs forward. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "sapo-c": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/sapo.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: crouched very low, leaning back, the throat swollen big and round, glaring, about to strike. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "sapo-d": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/sapo.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: stretched forward to the right with the enormous mouth wide open, the tongue not visible. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "sapo-e": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/sapo.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: hurt, knocked on its back, the legs in the air, the eyes squeezed shut. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "vagalume-b": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/vagalume.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: flying, both transparent wings now pointing down, the glowing green belly swinging. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "vagalume-c": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/vagalume.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: hovering, leaning back to the left, the green belly swollen twice as big and shining very bright. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "vagalume-d": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/vagalume.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: lunging to the right belly first, the glowing green belly pushed forward and flashing white. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "vagalume-e": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/vagalume.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: hurt, tumbling backwards in the air, the belly almost dark, the eyes squeezed shut. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "pinguim-b": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/pinguim.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: waddling, the other foot forward, the body leaning to one side, the flippers out. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "pinguim-c": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/pinguim.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: leaning back to the left, the flippers raised high, the chest swollen, about to throw itself on its belly. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "pinguim-d": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/pinguim.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: sliding on its belly to the right like a torpedo, the body flat and horizontal, the ice helmet pointing forward, the flippers swept back. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "pinguim-e": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/pinguim.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: hurt, falling backwards on its bottom, the flippers up, the eyes squeezed shut. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "yeti-b": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/yeti.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: walking on its fists, the other arm forward. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "yeti-c": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/yeti.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: standing up on its hind legs, both huge fists raised high above its head, roaring, about to smash. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "yeti-d": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/yeti.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: smashing both huge fists down on the ground in front of it on the right, the body leaning far forward, the mouth roaring. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "yeti-e": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/yeti.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: hurt, knocked backwards sitting down, one arm covering its face, the eyes squeezed shut. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "escaravelho-b": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/escaravelho.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: walking, the legs in the opposite step. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "escaravelho-c": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/escaravelho.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: leaning back to the left on its hind legs, the golden horn plate lowered, glaring, about to charge. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "escaravelho-d": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/escaravelho.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: charging to the right with the golden horn plate pushed forward low to the ground, the body low and stretched. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "escaravelho-e": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/escaravelho.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: hurt, knocked backwards to the left, the eyes squeezed shut and the mouth twisted in pain. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "mumia-b": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/mumia.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: walking, the legs in the opposite step. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "mumia-c": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/mumia.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: crouched low, leaning back to the left, the loose bandage ends lifted up around it like snakes, the eye glowing bright. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "mumia-d": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/mumia.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: leaping to the right through the air, the mouth wide open showing teeth, the loose bandages streaming behind. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "mumia-e": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/mumia.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: hurt, knocked backwards, the bandages coming loose, the eyes squeezed shut. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "mumiazinha-b": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/mumiazinha.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: hopping in the air, the feet off the ground, the loose bandage end stretched up. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "mumiazinha-c": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/mumiazinha.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: crouched very low and flat, the big eye squinting, about to jump. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "mumiazinha-d": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/mumiazinha.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: flying to the right through the air like a thrown ball, the loose bandage end trailing behind on the left, the big eye wide open. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "mumiazinha-e": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/mumiazinha.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: hurt, rolling backwards, the big eye squeezed shut, the bandages loose. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "harpia-b": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/harpia.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: flying, at the lowest point of a wing beat: both wings now point straight down below the body, the wing tips lower than the feet. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "harpia-c": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/harpia.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: pulling back in the air, the wings raised high and wide behind it, the body tilted up to the left, glaring, about to dive. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "harpia-d": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/harpia.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: diving down to the right with its big sharp talons stretched forward, the beak open, the wings swept straight back. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "harpia-e": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/harpia.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: hurt, tumbling backwards in the air, the wings crumpled, a few golden feathers flying off, the eyes squeezed shut. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "nuvenzinha-b": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/nuvenzinha.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: floating, the puffy cloud body a little flatter and wider, the raindrops falling in other places. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "nuvenzinha-c": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/nuvenzinha.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: swollen big and round, turned dark grey, the cheeks full, the golden lightning bolt on its back glowing very bright. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "nuvenzinha-d": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/nuvenzinha.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: leaning forward to the right with the mouth wide open, the golden lightning bolt on its back flashing white. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "nuvenzinha-e": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/nuvenzinha.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: hurt, squashed flat, small puffs of cloud flying off, the eyes squeezed shut. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "sombraviva-b": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/sombraviva.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: gliding, the dark lower body wavering to the other side. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "sombraviva-c": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/sombraviva.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: risen up taller and thinner, leaning back to the left, both long clawed hands raised high, the white eyes very bright. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "sombraviva-d": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/sombraviva.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: swinging both long clawed hands down to the right, the body stretched far forward, the jagged smile wide open. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "sombraviva-e": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/sombraviva.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: hurt, bent backwards and half melted into the dark puddle, the eyes squeezed shut. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "devorador-b": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/devorador.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: walking, the other leg forward, the violet lantern swinging. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "devorador-c": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/devorador.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: leaning back to the left with the gigantic jaw opened as wide as possible, the violet lantern glowing very bright. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "devorador-d": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/devorador.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: lunging forward to the right and snapping the gigantic jaw shut, the teeth clenched, the body stretched. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "devorador-e": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/devorador.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: hurt, knocked backwards, the gigantic jaw hanging, the eyes squeezed shut. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "gosma-b": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/gosma.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: jumping: the same round jelly dome in the air, a little taller and narrower than in image 1, its bottom edge off the ground and dripping, the same smirking face. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "gosma-d": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/gosma.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: the same round jelly dome leaning to the right with an enormous wide open mouth that takes up half of the body, two small teeth, no arms and no legs. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "morcego-b": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/morcego.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: flying, at the lowest point of a wing beat: both wings now point straight down below the body, the wing tips lower than the feet. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "besouro-c": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/besouro.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: crouched low, leaning back to the left on its six legs, the two big mandibles wide open and raised in front, glaring, about to charge. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "cogumelinho-d": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/cogumelinho.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: flying head first to the right through the air like a diver: the round top of the big cap points to the right, the feet trail behind in the air on the left. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "lesma-d": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/lesma.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: leaning far forward to the right with the mouth wide open in a round shape, nothing in the mouth and nothing in front of it. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "curandeira-b": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/curandeira.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: walking, the cloak swaying to the other side, one foot forward, still holding the crooked staff with the hanging lantern in front. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "curandeira-e": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/curandeira.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: hurt, bent backwards to the left, the eyes squeezed shut, still holding the crooked staff with the hanging lantern tight. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "vulcao_gosma-c": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/vulcao_gosma.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: squashed flat and wide, leaning back to the left, the mouth closed tight, the lava cracks of its body glowing very bright yellow, glaring, about to jump. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "vulcao_morcego-b": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/vulcao_morcego.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: flying with the burnt wings pushed all the way down below its body. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "vulcao_fantasma-b": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/vulcao_fantasma.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: floating exactly as in image 1, only the smoke tail curled to the left and the arms a little lower. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "vulcao_lesma-b": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/vulcao_lesma.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: crawling forward: everything exactly as in image 1, only the neck stretched a little longer and lower to the right. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "vulcao_lesma-c": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/vulcao_lesma.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: the body pulled back halfway into the shell, the neck bent back to the left, the cheeks swollen and glowing, about to spit. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "vulcao_curandeira-b": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/vulcao_curandeira.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: walking, the other foot forward, still holding the hanging iron burner on its chain in front. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "vulcao_curandeira-e": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/vulcao_curandeira.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: hurt, bent backwards to the left, the eyes squeezed shut, still holding the hanging iron burner on its chain. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "praia_morcego-b": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/praia_morcego.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: flying, at the lowest point of a wing beat: both wings now point straight down below the body, the wing tips lower than the feet. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "praia_cogumelinho-b": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/praia_cogumelinho.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: hopping in the air: exactly the same round shell bowl off the ground, the four thick tentacles stretched straight up, no arms and no legs. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "praia_cogumelinho-d": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/praia_cogumelinho.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: the same round shell bowl tilted forward and flying to the right through the air, all the thick tentacles pointing to the right, no arms and no legs. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "praia_cogumelinho-e": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/praia_cogumelinho.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: hurt, the same round shell bowl tipped backwards, the tentacles limp, the eyes squeezed shut, no arms and no legs. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "praia_lesma-b": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/praia_lesma.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: crawling forward: everything exactly as in image 1, only the neck stretched a little longer and lower to the right. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "bosque_morcego-b": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/bosque_morcego.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: flying, at the lowest point of a wing beat: both wings now point straight down below the body, the wing tips lower than the feet. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "bosque_fantasma-b": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/bosque_fantasma.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: flying with the transparent wings pushed down, the glowing tail swinging back. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "pico_morcego-b": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/pico_morcego.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: flying, at the lowest point of a wing beat: both wings now point straight down below the body, the wing tips lower than the feet. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "pico_cogumelinho-c": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/pico_cogumelinho.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: crouched low and leaning back to the left, the big cap pulled down hard over its eyes, about to headbutt. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "pico_cogumelinho-d": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/pico_cogumelinho.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: flying head first to the right through the air like a diver: the round top of the big cap points to the right, the feet trail behind in the air on the left. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "pico_lesma-b": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/pico_lesma.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: crawling forward: everything exactly as in image 1, only the neck stretched a little longer and lower to the right. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "pico_lesma-c": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/pico_lesma.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: the neck pulled back to the left against its shell, the yellow lines of the shell glowing very bright, the cheeks swollen, about to spit. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "pico_curandeira-b": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/pico_curandeira.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: flying, both transparent wings now pointing down, still holding the staff with the yellow star in front. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "pico_curandeira-e": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/pico_curandeira.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: hurt, bent backwards to the left, the eyes squeezed shut, still holding the staff with the yellow star tight. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "pico_tatu-b": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/pico_tatu.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: walking, the other foot forward, still holding the round ice shield in front of its body. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ }
+}

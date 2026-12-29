@@ -1,0 +1,22 @@
+{
+ "escama-c": {
+  "cru": 1,
+  "w": 512,
+  "h": 512,
+  "n": 8,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game item icon painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: big chunky pixels, simple clean clusters of three or four tones, rich warm colours with soft purple-tinted shadows, light from the upper left, a thin very dark warm outline. Large simple shapes that read at a very small size, no tiny details. One single loose dragon scale standing upright, shaped like a big smooth flower petal or a guitar pick: a wide rounded top and one soft point at the bottom, slightly bent, thick, with one raised smooth ridge running down its middle. Glossy like polished horn. Its colour melts from very dark wine-red at the rounded top into iridescent mother-of-pearl at the pointed bottom: pink, white, pale mint and pale blue. Smooth surface, no ribs, not a sea shell, no metal, no border, no frame, not a shield. It is a precious relic, one single object, alone and centred, filling most of the picture, with a little empty space around it. No creature around it, no person, no hand. The background is one plain flat pale lavender colour, completely empty: no floor, no cast shadow, no frame, no lines and no text."
+ },
+ "escama-d": {
+  "cru": 1,
+  "w": 512,
+  "h": 512,
+  "n": 8,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game item icon painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: big chunky pixels, simple clean clusters of three or four tones, rich warm colours with soft purple-tinted shadows, light from the upper left, a thin very dark warm outline. Large simple shapes that read at a very small size, no tiny details. A small cluster of three overlapping dragon scales broken off together, like roof tiles: one very big pointed scale in front and two smaller ones behind it, one on each side. Each scale is a smooth thick petal shape with a rounded top and a pointed tip at the bottom and one raised ridge down its middle, dark wine-red at the top that melts into iridescent mother-of-pearl at the tip: pink, white, pale mint and pale blue. Smooth and glossy, no ribs, not a sea shell, no metal, no frame. It is a precious relic, one single object, alone and centred, filling most of the picture, with a little empty space around it. No creature around it, no person, no hand. The background is one plain flat pale lavender colour, completely empty: no floor, no cast shadow, no frame, no lines and no text."
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "casca": {
+  "cru": 1,
+  "w": 1536,
+  "h": 512,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game visual effects sprite sheet painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: chunky clustered shapes in three tones, muted hazy colours with one saturated glowing accent, crisp hard pixel edges, no blur and no gradients. The sheet shows one magic shell of translucent amber, a tall egg shaped dome made of overlapping scale plates like the shell of a beetle, open and empty inside so that somebody could stand in it, in 4 steps standing in one row from left to right, evenly spaced with wide empty gaps, all centred on the same height: 1) the shell whole and shining, 2) the same shell with one long white crack, 3) the same shell with many white cracks and one plate missing, 4) the shell bursting into separate flying amber plates. Clean readable outline and clear three-tone cel shading lit from the upper left. No character, no creature, no animal, no person, no hands. The background is one plain flat medium slate blue colour, empty, with no floor, no cast shadows, no frames, no lines between the steps. No text, no letters, no numbers."
+ },
+ "cratera": {
+  "cru": 1,
+  "w": 1536,
+  "h": 512,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game visual effects sprite sheet painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: chunky clustered shapes in three tones, muted hazy colours with one saturated glowing accent, crisp hard pixel edges, no blur and no gradients. The sheet shows the ground breaking under a heavy blow, seen slightly from above, wide and flat, in 3 steps standing in one row from left to right, evenly spaced with wide empty gaps, all centred on the same height: 1) a round dent with broken grey-brown stone slabs lifted all around its rim and long cracks, 2) the same crater wider with the slabs tilted outward and stones flying, 3) the flat crater with only cracks and a few pebbles. Clean readable outline and clear three-tone cel shading lit from the upper left. No character, no creature, no animal, no person, no hands. The background is one plain flat pale lavender colour, empty, with no floor, no cast shadows, no frames, no lines between the steps. No text, no letters, no numbers."
+ },
+ "arco": {
+  "cru": 1,
+  "w": 1536,
+  "h": 512,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game visual effects sprite sheet painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: chunky clustered shapes in three tones, muted hazy colours with one saturated glowing accent, crisp hard pixel edges, no blur and no gradients. The sheet shows one sweep of white wind, in 4 steps standing in one row from left to right, evenly spaced with wide empty gaps, all centred on the same height: 1) a short thin crescent of white and pale blue wind, 2) a long wide crescent of white and pale blue wind like half a ring, thick in the middle and thin at the ends, with small curls, 3) the same crescent torn into three curved pieces, 4) two last thin curls of wind. Clean readable outline and clear three-tone cel shading lit from the upper left. No character, no creature, no animal, no person, no hands. The background is one plain flat medium slate blue colour, empty, with no floor, no cast shadows, no frames, no lines between the steps. No text, no letters, no numbers."
+ },
+ "grito": {
+  "cru": 1,
+  "w": 1536,
+  "h": 512,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game visual effects sprite sheet painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: chunky clustered shapes in three tones, muted hazy colours with one saturated glowing accent, crisp hard pixel edges, no blur and no gradients. The sheet shows the sound waves of a mighty roar going to the right, in 3 steps standing in one row from left to right, evenly spaced with wide empty gaps, all centred on the same height: 1) one small curved wave of warm yellow light like a crescent, 2) two curved waves of warm yellow and orange light, the second bigger, 3) three curved torn waves of warm yellow and orange light, each bigger than the one before. Clean readable outline and clear three-tone cel shading lit from the upper left. No character, no creature, no animal, no person, no hands. The background is one plain flat medium slate blue colour, empty, with no floor, no cast shadows, no frames, no lines between the steps. No text, no letters, no numbers."
+ },
+ "mira": {
+  "cru": 1,
+  "w": 1536,
+  "h": 512,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game visual effects sprite sheet painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: chunky clustered shapes in three tones, muted hazy colours with one saturated glowing accent, crisp hard pixel edges, no blur and no gradients. The sheet shows one round hunter target mark made of golden light, painted by hand with uneven brush strokes, in 3 steps standing in one row from left to right, evenly spaced with wide empty gaps, all centred on the same height: 1) a big ring broken into four curved strokes with a small red dot in the middle, 2) the same mark smaller with thicker strokes, 3) the same mark small and very bright with a glowing red middle. Clean readable outline and clear three-tone cel shading lit from the upper left. No character, no creature, no animal, no person, no hands. The background is one plain flat medium slate blue colour, empty, with no floor, no cast shadows, no frames, no lines between the steps. No text, no letters, no numbers."
+ },
+ "meteoro-a": {
+  "cru": 1,
+  "w": 1536,
+  "h": 512,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game visual effects sprite sheet painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: chunky clustered shapes in three tones, muted hazy colours with one saturated glowing accent, crisp hard pixel edges, no blur and no gradients. The sheet shows four different falling meteors, each one a big rough round rock that falls from the upper left to the lower right with its tail pointing to the upper left, in 4 steps standing in one row from left to right, evenly spaced with wide empty gaps, all centred on the same height: 1) a dark rock wrapped in orange and yellow fire with a tail of flames, 2) a dark wet rock wrapped in rushing blue water with a tail of water and drops, 3) a mossy rock wrapped in green vines with a tail of green leaves, 4) a dark rock wrapped in bright yellow crooked lightning with a tail of yellow arcs. Clean readable outline and clear three-tone cel shading lit from the upper left. No character, no creature, no animal, no person, no hands. The background is one plain flat pale peach colour, empty, with no floor, no cast shadows, no frames, no lines between the steps. No text, no letters, no numbers."
+ },
+ "meteoro-b": {
+  "cru": 1,
+  "w": 1536,
+  "h": 512,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game visual effects sprite sheet painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: chunky clustered shapes in three tones, muted hazy colours with one saturated glowing accent, crisp hard pixel edges, no blur and no gradients. The sheet shows three different falling meteors, each one a big rough round body that falls from the upper left to the lower right with its tail pointing to the upper left, in 3 steps standing in one row from left to right, evenly spaced with wide empty gaps, all centred on the same height: 1) a black rock wrapped in violet ghost smoke with a tail of violet wisps, 2) a huge grey-brown boulder with pale cracks and a tail of dust and small stones, 3) a big golden star of light with a tail of golden sparkles. Clean readable outline and clear three-tone cel shading lit from the upper left. No character, no creature, no animal, no person, no hands. The background is one plain flat pale lavender colour, empty, with no floor, no cast shadows, no frames, no lines between the steps. No text, no letters, no numbers."
+ },
+ "sinais": {
+  "cru": 1,
+  "w": 1536,
+  "h": 384,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game sprite sheet of small effect pieces painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: chunky clustered shapes in three tones, muted hazy colours with one saturated glowing accent, crisp hard pixel edges, no blur and no gradients. The sheet shows 8 separate small pieces in one single row from left to right, evenly spaced with wide empty gaps between them, all about the same size, none touching another: a red comic anger mark made of four curved strokes, a fat orange exclamation mark, a plump pink heart, a single green music note, a double green music note, a bright golden four pointed star, a mint green plus shaped cross, a small round golden shield. Clean readable outline and clear three-tone cel shading lit from the upper left. No character, no creature, no animal, no person, no hands. The background is one plain flat medium slate blue colour, empty, with no floor, no cast shadows, no frames, no lines between the steps. No text, no letters, no numbers."
+ },
+ "marcas": {
+  "cru": 1,
+  "w": 1536,
+  "h": 384,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game sprite sheet of small effect pieces painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: chunky clustered shapes in three tones, muted hazy colours with one saturated glowing accent, crisp hard pixel edges, no blur and no gradients. The sheet shows 8 separate small pieces in one single row from left to right, evenly spaced with wide empty gaps between them, all about the same size, none touching another: a small orange flame, a big light blue water drop, a small ring of green thorny vine, three small golden stars in a circle, a violet skull shaped wisp with glowing eyes, a grey shield split by a white crack, a red drop, a grey broken spiral. Clean readable outline and clear three-tone cel shading lit from the upper left. No character, no creature, no animal, no person, no hands. The background is one plain flat pale peach colour, empty, with no floor, no cast shadows, no frames, no lines between the steps. No text, no letters, no numbers."
+ },
+ "arma-a": {
+  "cru": 1,
+  "w": 1536,
+  "h": 384,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game sprite sheet of small effect pieces painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: chunky clustered shapes in three tones, muted hazy colours with one saturated glowing accent, crisp hard pixel edges, no blur and no gradients. The sheet shows 6 separate small pieces in one single row from left to right, evenly spaced with wide empty gaps between them, all about the same size, none touching another: a wide open round mouth full of sharp teeth in violet shadow, a long pink frog tongue stretched to the right with a round tip, a green slime blob, a purple poison bubble, a black ink splash, a curved scorpion sting. Clean readable outline and clear three-tone cel shading lit from the upper left. No character, no creature, no animal, no person, no hands. The background is one plain flat pale lavender colour, empty, with no floor, no cast shadows, no frames, no lines between the steps. No text, no letters, no numbers."
+ }
+}

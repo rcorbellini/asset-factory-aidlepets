@@ -1,0 +1,46 @@
+{
+ "quitanda": {
+  "p": "Repaint image 1 in exactly the same hand-pixeled art style, brush language and pixel density as the market stalls of image 2: thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, rich warm wood, light from the upper left. Image 1 is a sheet with ten separate market stalls on a plain flat pale lavender background, in two rows of five: it is the same fruit and vegetable stall with green and cream white stripes growing from the simplest one (top left) to the richest one (bottom right). Keep the same grid, and each stall in the same position, with the same size, the same shape and the same objects of image 1, seen from the front in three quarter view. The inside of every stall, behind the counter, is empty, with nobody. Top row: 1) a bare simple wooden stall with thin posts, a small flat striped awning, a small hanging wooden sign with a red apple and a few fruits on the counter; 2) the same with a small crate of red apples on the left; 3) a larger striped awning with a scalloped edge and also a crate of oranges on the right; 4) a wooden plank back wall with one shelf of jam jars and carrots, and the crates pile up with green leaves; 5) a bigger framed green sign and a small glass case with six colourful rare fruits on the counter. Bottom row: 6) thick posts, small red paper lanterns hanging at both corners of the awning and tomatoes piled on the right; 7) green painted posts with golden rings and a second shelf; 8) flower pots on the counter, a pink party cake with one candle and a green fringed rug in front; 9) a real green tiled roof with a wooden ridge, a third shelf and an orange pumpkin on top of the right pile; 10) the richest: green tiled roof with a golden ridge, a golden framed sign with a jewel, golden lanterns and a golden cornucopia horn overflowing with fruits on the left pile. The background stays one plain flat pale lavender colour, empty, with no floor and no cast shadows. No characters, no people, no animals, no text, no letters, no numbers, no user interface.",
+  "refs": [
+   "planta/bancas/quitanda-4x.png",
+   "planta/bancas/estilo.png"
+  ],
+  "cru": 1,
+  "w": 1440,
+  "h": 576,
+  "n": 6
+ },
+ "boticario": {
+  "p": "Repaint image 1 in exactly the same hand-pixeled art style, brush language and pixel density as the market stalls of image 2: thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, rich warm wood, light from the upper left. Image 1 is a sheet with ten separate market stalls on a plain flat pale lavender background, in two rows of five: it is the same apothecary potion stall with purple and gold stripes growing from the simplest one (top left) to the richest one (bottom right). Keep the same grid, and each stall in the same position, with the same size, the same shape and the same objects of image 1, seen from the front in three quarter view. The inside of every stall, behind the counter, is empty, with nobody. Top row: 1) a bare simple wooden stall with thin posts, a small flat striped awning, a small hanging wooden sign with a blue potion and a red cross, and a few small coloured bottles on the counter; 2) the same with a small basket of green herbs on the left; 3) a larger striped awning with a scalloped edge and a big red medicine bottle with a white cross on the counter; 4) a wooden plank back wall with one shelf of coloured bottles; 5) a bigger framed purple sign and a round pink tonic flask on the counter. Bottom row: 6) thick posts, small red paper lanterns hanging at both corners of the awning and a purple berry bowl on the counter; 7) purple painted posts with golden rings, a second shelf of bottles and a copper alembic still on the right side; 8) pots of green herbs on the counter and a purple fringed rug in front; 9) a real purple tiled roof with a wooden ridge and a third shelf; 10) the richest: purple tiled roof with a golden ridge, a golden framed sign with a jewel, golden lanterns and a small green herb hammock hanging on golden ropes between two posts on the left. The background stays one plain flat pale lavender colour, empty, with no floor and no cast shadows. No characters, no people, no animals, no text, no letters, no numbers, no user interface.",
+  "refs": [
+   "planta/bancas/boticario-4x.png",
+   "planta/bancas/estilo.png"
+  ],
+  "cru": 1,
+  "w": 1440,
+  "h": 576,
+  "n": 6
+ },
+ "atelie": {
+  "p": "Repaint image 1 in exactly the same hand-pixeled art style, brush language and pixel density as the market stalls of image 2: thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, rich warm wood, light from the upper left. Image 1 is a sheet with ten separate market stalls on a plain flat pale lavender background, in two rows of five: it is the same tailor and hat maker stall with pink and cream white stripes growing from the simplest one (top left) to the richest one (bottom right). Keep the same grid, and each stall in the same position, with the same size, the same shape and the same objects of image 1, seen from the front in three quarter view. The inside of every stall, behind the counter, is empty, with nobody. Top row: 1) a bare simple wooden stall with thin posts, a small flat striped awning, a small hanging wooden sign with scissors, a few fabric rolls and a black top hat on the counter; 2) the same with a small basket of coloured yarn balls on the left; 3) a larger striped awning with a scalloped edge and a small wooden chest on the right; 4) a wooden plank back wall with one shelf of thread spools and paint jars, and pink hat boxes stacked on the left; 5) a bigger framed pink sign, the top hat under a glass dome and a bigger chest with a golden lock on the right. Bottom row: 6) thick posts, small red paper lanterns hanging at both corners of the awning and a sewing mannequin with a pink dress on the left; 7) pink painted posts with golden rings, a second shelf, a gold framed mirror hanging on the right post and a wine and silver chest; 8) the mannequin wears a top hat and lace, rose pots on the counter and a pink fringed rug in front; 9) a real pink tiled roof with a wooden ridge, a third shelf and a purple velvet chest; 10) the richest: pink tiled roof with a golden ridge, a golden framed sign with a jewel, golden lanterns and two golden chests side by side on the right. The background stays one plain flat pale lavender colour, empty, with no floor and no cast shadows. No characters, no people, no animals, no text, no letters, no numbers, no user interface.",
+  "refs": [
+   "planta/bancas/atelie-4x.png",
+   "planta/bancas/estilo.png"
+  ],
+  "cru": 1,
+  "w": 1440,
+  "h": 576,
+  "n": 6
+ },
+ "ferreiro": {
+  "p": "Repaint image 1 in exactly the same hand-pixeled art style, brush language and pixel density as the market stalls of image 2: thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, rich warm wood, light from the upper left. Image 1 is a sheet with ten separate market stalls on a plain flat pale lavender background, in two rows of five: it is the same blacksmith stall with dark grey and red stripes growing from the simplest one (top left) to the richest one (bottom right). Keep the same grid, and each stall in the same position, with the same size, the same shape and the same objects of image 1, seen from the front in three quarter view. The inside of every stall, behind the counter, is empty, with nobody. Top row: 1) a bare simple wooden stall with thin posts, a small flat striped awning, a small hanging wooden sign with an anvil, an iron helmet on the counter and a tiny anvil with a small fire on the right; 2) the same with a red shield leaning on the left; 3) a larger striped awning with a scalloped edge and a grey stone furnace with a chimney and a glowing fire mouth on the right, with an anvil on a wooden stump; 4) a wooden plank back wall with one shelf of helmets and a sword hanging on the wall; 5) a bigger framed dark grey sign and a tray with six small coloured gems on the counter. Bottom row: 6) thick posts, small red paper lanterns hanging at both corners of the awning and two purple swords on the wall; 7) dark grey painted posts with golden rings, a second shelf and a big blue diamond gem on a red cushion on the counter; 8) a green cloth with a closed wooden treasure chest on the counter and a dark red fringed rug in front; 9) a real dark slate tiled roof with a wooden ridge, a third shelf and a chest with a golden lid; 10) the richest: slate tiled roof with a golden ridge, a golden framed sign with a jewel, golden lanterns and a golden wall shelf with a golden helmet and a hammer on the left. The background stays one plain flat pale lavender colour, empty, with no floor and no cast shadows. No characters, no people, no animals, no text, no letters, no numbers, no user interface.",
+  "refs": [
+   "planta/bancas/ferreiro-4x.png",
+   "planta/bancas/estilo.png"
+  ],
+  "cru": 1,
+  "w": 1440,
+  "h": 576,
+  "n": 6
+ }
+}

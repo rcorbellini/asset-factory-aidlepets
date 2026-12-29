@@ -1,0 +1,62 @@
+{
+ "mare": {
+  "cru": 1,
+  "w": 1536,
+  "h": 512,
+  "n": 6,
+  "refs": [
+   "r217/fogo4_1.png"
+  ],
+  "p": "Image 1 is a pixel art sprite sheet of one magic spell, a pillar of fire, in four steps in one row. Paint a new sprite sheet of another magic spell of the same video game, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark outlines, size and layout as image 1: four steps in one row from left to right, evenly spaced, all standing on the same invisible ground line. The new spell is a big wave of sea water that rises out of the ground: 1) a low swirl of bright blue water with white foam rising half high; 2) a tall curling wave of blue water, dark blue at the foot and light turquoise near the top, its crest curling over to the left with thick white foam and drops flying off; 3) the wave crashing down into a wide splash of blue water and white foam, with many drops flying; 4) a flat blue puddle with one white foam ring and a few falling drops. No fire and no flames. Crisp hard pixel edges, chunky clustered shapes in three tones, no blur and no gradients. Only the effect itself, no character, no creature, no person, no hands. The background is one plain flat pale peach colour, empty, with no frames and no lines between the steps. No text, no letters, no numbers."
+ },
+ "folha": {
+  "cru": 1,
+  "w": 1536,
+  "h": 512,
+  "n": 6,
+  "refs": [
+   "r217/fogo4_1.png"
+  ],
+  "p": "Image 1 is a pixel art sprite sheet of one magic spell, a pillar of fire, in four steps in one row. Paint a new sprite sheet of another magic spell of the same video game, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark outlines, size and layout as image 1: four steps in one row from left to right, evenly spaced, all standing on the same invisible ground line. The new spell is thorny vines that burst out of the ground and grab: 1) a few thick green sprouts breaking out of brown broken earth; 2) tall thick twisted green vines with big leaves and thorns, rising from the broken earth on both sides and curling inward at the top like a closing claw; 3) the vines bending down and falling apart, with loose green leaves falling around; 4) a small patch of broken brown earth with a few fallen green leaves and one small curled sprout. No fire and no flames. Crisp hard pixel edges, chunky clustered shapes in three tones, no blur and no gradients. Only the effect itself, no character, no creature, no person, no hands. The background is one plain flat pale lavender colour, empty, with no frames and no lines between the steps. No text, no letters, no numbers."
+ },
+ "raio": {
+  "cru": 1,
+  "w": 1536,
+  "h": 512,
+  "n": 6,
+  "refs": [
+   "r217/fogo4_1.png"
+  ],
+  "p": "Image 1 is a pixel art sprite sheet of one magic spell, a pillar of fire, in four steps in one row. Paint a new sprite sheet of another magic spell of the same video game, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark outlines, size and layout as image 1: four steps in one row from left to right, evenly spaced, all standing on the same invisible ground line. The new spell is a bolt of lightning that strikes the ground: 1) one thin jagged line of yellow light coming down from high above to the ground, with a small spark at its foot; 2) one very thick jagged bright yellow lightning bolt with a white middle coming down from high above to the ground, with two smaller forks, and a big star-shaped flash of light where it hits the ground; 3) the bolt broken into short separate zigzags, with crackling yellow arcs running along the ground; 4) a small dark scorch mark with a few tiny yellow sparks. No fire and no flames. Crisp hard pixel edges, chunky clustered shapes in three tones, no blur and no gradients. Only the effect itself, no character, no creature, no person, no hands. The background is one plain flat medium slate blue colour, empty, with no frames and no lines between the steps. No text, no letters, no numbers."
+ },
+ "sombra": {
+  "cru": 1,
+  "w": 1536,
+  "h": 512,
+  "n": 6,
+  "refs": [
+   "r217/fogo4_1.png"
+  ],
+  "p": "Image 1 is a pixel art sprite sheet of one magic spell, a pillar of fire, in four steps in one row. Paint a new sprite sheet of another magic spell of the same video game, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark outlines, size and layout as image 1: four steps in one row from left to right, evenly spaced, all standing on the same invisible ground line. The new spell is a dark curse: 1) a small round pool of darkness opening on the ground with two short dark purple wisps; 2) a pool of darkness with tall curling tendrils of dark purple smoke rising around one big glowing violet eye that floats over the pool, wide open, with a narrow pupil; 3) the eye half closed, while the purple smoke breaks into separate curling wisps; 4) a small dark puddle with two thin purple wisps. No fire and no flames. Crisp hard pixel edges, chunky clustered shapes in three tones, no blur and no gradients. Only the effect itself, no character, no creature, no person, no hands. The background is one plain flat pale peach colour, empty, with no frames and no lines between the steps. No text, no letters, no numbers."
+ },
+ "rocha": {
+  "cru": 1,
+  "w": 1536,
+  "h": 512,
+  "n": 6,
+  "refs": [
+   "r217/fogo4_1.png"
+  ],
+  "p": "Image 1 is a pixel art sprite sheet of one magic spell, a pillar of fire, in four steps in one row. Paint a new sprite sheet of another magic spell of the same video game, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark outlines, size and layout as image 1: four steps in one row from left to right, evenly spaced, all standing on the same invisible ground line. The new spell is sharp stones that burst out of the ground: 1) cracked ground with small stones jumping up; 2) a crown of tall sharp pointed slabs of warm grey-brown rock standing out of the ground like a fan, the tallest in the middle, lit from the upper left, with a little dust at the foot; 3) the stone slabs crumbling into broken blocks with rolling clouds of beige dust; 4) a low pile of broken stones with a little dust. No fire and no flames. Crisp hard pixel edges, chunky clustered shapes in three tones, no blur and no gradients. Only the effect itself, no character, no creature, no person, no hands. The background is one plain flat pale lavender colour, empty, with no frames and no lines between the steps. No text, no letters, no numbers."
+ },
+ "neutro": {
+  "cru": 1,
+  "w": 1536,
+  "h": 512,
+  "n": 6,
+  "refs": [
+   "r217/fogo4_1.png"
+  ],
+  "p": "Image 1 is a pixel art sprite sheet of one magic spell, a pillar of fire, in four steps in one row. Paint a new sprite sheet of another magic spell of the same video game, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark outlines, size and layout as image 1: four steps in one row from left to right, evenly spaced, all standing on the same invisible ground line. The new spell is a burst of star light: 1) a small bright four-pointed star standing a little above the ground; 2) a big shining four-pointed star of pale golden light with a white middle, inside a broken ring of golden light, with small sparkles around; 3) the star breaking into small four-pointed stars and loose pieces of the golden ring; 4) a few tiny golden sparkles near the ground. No fire and no flames. Crisp hard pixel edges, chunky clustered shapes in three tones, no blur and no gradients. Only the effect itself, no character, no creature, no person, no hands. The background is one plain flat medium slate blue colour, empty, with no frames and no lines between the steps. No text, no letters, no numbers."
+ }
+}

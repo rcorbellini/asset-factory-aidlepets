@@ -1,0 +1,22 @@
+{
+ "devoradorrei-queixo-cima": {
+  "cru": 1,
+  "w": 672,
+  "h": 576,
+  "n": 8,
+  "refs": [
+   "chf/limpo/devoradorrei-a.png"
+  ],
+  "p": "A prop for a video game, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark navy outlines and colours as image 1, which shows a gigantic armoured deep sea fish. The fish is not in the new picture, only one loose piece of its mouth: the upper jaw alone, seen from the side, like half of a bear trap: a long curved snout made of overlapping slate blue armour plates with lit upper edges, arched on top, wide and horizontal, and under it a wine red gum with a row of seven long curved ivory fangs pointing straight down, the longest ones at both ends. There is nothing below the fangs: no lower jaw, no tongue, no throat. No eye, no lantern, no body, no fins. The piece is alone, centred, wider than tall. The background stays one plain flat pale lavender colour, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "devoradorrei-queixo-baixo": {
+  "cru": 1,
+  "w": 672,
+  "h": 576,
+  "n": 8,
+  "refs": [
+   "chf/limpo/devoradorrei-a.png"
+  ],
+  "p": "A prop for a video game, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark navy outlines and colours as image 1, which shows a gigantic armoured deep sea fish. The fish is not in the new picture, only one loose piece of its mouth: the lower jaw alone, seen from the side, like the bottom half of a bear trap: a long pale cream bony mandible, curved like a shallow boat, wide and horizontal, darker underneath, with a wine red gum on its top edge and a row of seven long curved ivory fangs pointing straight up out of the gum, the longest ones at both ends. There is nothing above the fangs: no upper jaw, no tongue, no roof of the mouth. No eye, no lantern, no body, no fins. The piece is alone, centred, wider than tall. The background stays one plain flat pale lavender colour, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ }
+}

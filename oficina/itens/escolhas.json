@@ -1,0 +1,579 @@
+{
+ "equipamento": {
+  "elmo-0-4": "r196/elmo-0-4_3.png",
+  "elmo-1-4": "r196/elmo-1-4_1.png",
+  "elmo-2-4": "r196/elmo-2-4_1.png",
+  "oculos-0-4": "r196/oculos-0-4_3.png",
+  "oculos-1-4": "r196/oculos-1-4_2.png",
+  "oculos-2-4": "r196/oculos-2-4_2.png",
+  "lenco-0-4": "r196/lenco-0-4_2.png",
+  "lenco-1-4": "r196/lenco-1-4_2.png",
+  "lenco-2-4": "r196/lenco-2-4_1.png",
+  "amuleto-0-4": "r196/amuleto-0-4_1.png",
+  "amuleto-1-4": "r196/amuleto-1-4_1.png",
+  "amuleto-2-4": "r196/amuleto-2-4_1.png",
+  "luvas-0-4": "r196/luvas-0-4_1.png",
+  "luvas-1-4": "r196/luvas-1-4_2.png",
+  "luvas-2-4": "r196/luvas-2-4_1.png",
+  "botas-0-4": "r196/botas-0-4_2.png",
+  "botas-1-4": "r196/botas-1-4_3.png",
+  "botas-2-4": "r196/botas-2-4_2.png",
+  "elmo-0-3": "r196/elmo-0-3_3.png",
+  "elmo-1-3": "r196/elmo-1-3_3.png",
+  "elmo-2-3": "r196/elmo-2-3_3.png",
+  "oculos-0-3": "r196/oculos-0-3_3.png",
+  "oculos-1-3": "r196/oculos-1-3_2.png",
+  "oculos-2-3": "r196/oculos-2-3_1.png",
+  "lenco-0-3": "r196/lenco-0-3_3.png",
+  "lenco-1-3": "r196/lenco-1-3_2.png",
+  "lenco-2-3": "r196/lenco-2-3_1.png",
+  "amuleto-0-3": "r196/amuleto-0-3_3.png",
+  "amuleto-1-3": "r196/amuleto-1-3_1.png",
+  "amuleto-2-3": "r196/amuleto-2-3_1.png",
+  "luvas-0-3": "r196/luvas-0-3_1.png",
+  "luvas-1-3": "r196/luvas-1-3_1.png",
+  "luvas-2-3": "r196/luvas-2-3_1.png",
+  "botas-0-3": "r196/botas-0-3_2.png",
+  "botas-1-3": "r196/botas-1-3_1.png",
+  "botas-2-3": "r196/botas-2-3_3.png",
+  "elmo-0-2": "r196/elmo-0-2_3.png",
+  "elmo-1-2": "r196/elmo-1-2_2.png",
+  "elmo-2-2": "r196/elmo-2-2_3.png",
+  "oculos-0-2": "r196/oculos-0-2_2.png",
+  "oculos-1-2": "r196/oculos-1-2_2.png",
+  "oculos-2-2": "r196/oculos-2-2_2.png",
+  "lenco-0-2": "r196/lenco-0-2_3.png",
+  "lenco-1-2": "r196/lenco-1-2_1.png",
+  "lenco-2-2": "r196/lenco-2-2_1.png",
+  "amuleto-0-2": "r196/amuleto-0-2_3.png",
+  "amuleto-1-2": "r196/amuleto-1-2_1.png",
+  "amuleto-2-2": "r196/amuleto-2-2_1.png",
+  "luvas-0-2": "r196/luvas-0-2_3.png",
+  "luvas-1-2": "r196/luvas-1-2_3.png",
+  "luvas-2-2": "r196/luvas-2-2_1.png",
+  "botas-0-2": "r196/botas-0-2_3.png",
+  "botas-1-2": "r196/botas-1-2_3.png",
+  "botas-2-2": "r196/botas-2-2_3.png",
+  "elmo-0-5": "r196/elmo-0-5_3.png",
+  "elmo-1-5": "r196/elmo-1-5_3.png",
+  "elmo-2-5": "r196/elmo-2-5_3.png",
+  "oculos-0-5": "r196/oculos-0-5_3.png",
+  "oculos-1-5": "r196/oculos-1-5_2.png",
+  "oculos-2-5": "r196/oculos-2-5_3.png",
+  "lenco-0-5": "r196/lenco-0-5_3.png",
+  "lenco-1-5": "r196/lenco-1-5_3.png",
+  "lenco-2-5": "r196/lenco-2-5_2.png",
+  "amuleto-0-5": "r196/amuleto-0-5_3.png",
+  "amuleto-1-5": "r196/amuleto-1-5_1.png",
+  "amuleto-2-5": "r196/amuleto-2-5_1.png",
+  "luvas-0-5": "r196/luvas-0-5_3.png",
+  "luvas-1-5": "r196/luvas-1-5_3.png",
+  "luvas-2-5": "r196/luvas-2-5_1.png",
+  "botas-0-5": "r196/botas-0-5_2.png",
+  "botas-1-5": "r196/botas-1-5_3.png",
+  "botas-2-5": "r196/botas-2-5_3.png",
+  "elmo-0-1": "r196/elmo-0-1_3.png",
+  "elmo-1-1": "r196/elmo-1-1_3.png",
+  "elmo-2-1": "r196/elmo-2-1_3.png",
+  "oculos-0-1": "r196/oculos-0-1_2.png",
+  "oculos-1-1": "r196/oculos-1-1_2.png",
+  "oculos-2-1": "r196/oculos-2-1_1.png",
+  "lenco-0-1": "r196/lenco-0-1_2.png",
+  "lenco-1-1": "r196/lenco-1-1_2.png",
+  "lenco-2-1": "r196/lenco-2-1_3.png",
+  "amuleto-0-1": "r196/amuleto-0-1_3.png",
+  "amuleto-1-1": "r196/amuleto-1-1_1.png",
+  "amuleto-2-1": "r196/amuleto-2-1_3.png",
+  "luvas-0-1": "r196/luvas-0-1_3.png",
+  "luvas-1-1": "r196/luvas-1-1_3.png",
+  "luvas-2-1": "r196/luvas-2-1_3.png",
+  "botas-0-1": "r196/botas-0-1_3.png",
+  "botas-1-1": "r196/botas-1-1_3.png",
+  "botas-2-1": "r196/botas-2-1_3.png"
+ },
+ "unicos": {
+  "punhos_magma": "r195/punhos_magma_1.png",
+  "coroa_cinzas": "r195/coroa_cinzas_1.png",
+  "monoculo_fundo": "r195/monoculo_fundo_1.png",
+  "capa_kraken": "r195/capa_kraken_3.png",
+  "raiz_antiga": "r195/raiz_antiga_3.png",
+  "sandalias_vento": [
+   "r201/sandalias_vento-b_3.png",
+   {
+    "simples": 20
+   }
+  ],
+  "grevas_trovao": "r214/grevas_trovao-d_2.png",
+  "olho_tempestade": "r195/olho_tempestade_1.png",
+  "veu_lua": "r195/veu_lua_3.png",
+  "medalha_eclipse": "r195/medalha_eclipse_2.png",
+  "elmo_montanha": "r195/elmo_montanha_1.png",
+  "bracadeiras_golem": "r195/bracadeiras_golem_1.png",
+  "oculos_grifo": "r195/oculos_grifo_1.png",
+  "viseira_abismo": "r195/viseira_abismo_2.png",
+  "botas_carapaca": "r195/botas_carapaca_2.png",
+  "sandalias_mare": "r195/sandalias_mare_3.png",
+  "luvas_tremor": "r195/luvas_tremor_3.png",
+  "gorro_geleira": "r195/gorro_geleira_2.png",
+  "cachecol_musgo": "r195/cachecol_musgo_3.png",
+  "colar_lascas": "r195/colar_lascas_1.png"
+ },
+ "reliquias": {
+  "reigosma": "r197/reigosma_3.png",
+  "dragao": "r197/dragao_3.png",
+  "kraken": "r197/kraken_3.png",
+  "ent": "r197/ent_1.png",
+  "avetrovao": [
+   "r197/avetrovao_1.png",
+   {
+    "tira_p": [
+     [
+      312,
+      255,
+      404,
+      365
+     ]
+    ]
+   }
+  ],
+  "sombra": "r197/sombra_3.png",
+  "saporei": "r197/saporei_1.png",
+  "mamute": "r197/mamute_2.png",
+  "escorpiao": "r208/escorpiao-b_3.png",
+  "grifo": "r197/grifo_1.png",
+  "devoradorrei": "r197/devoradorrei_2.png",
+  "golem": "r197/golem_1.png",
+  "escama": "r211/escama-c_3.png",
+  "garra": "r197/garra_3.png",
+  "olho": "r197/olho_3.png"
+ },
+ "armas": {
+  "trovao": "r198/trovao_2.png",
+  "vulto": "r198/vulto_2.png",
+  "onda": "r198/onda_1.png",
+  "sopro": "r198/sopro_1.png",
+  "raizes": [
+   "r198/raizes_3.png",
+   {
+    "simples": 30,
+    "brilho": [
+     90,
+     175,
+     0.5,
+     0.6
+    ]
+   }
+  ],
+  "gelo": "r198/gelo_1.png",
+  "lingua": [
+   "r198/lingua_1.png",
+   {
+    "simples": 30
+   }
+  ],
+  "vento": [
+   "r198/vento_2.png",
+   {
+    "simples": 30
+   }
+  ],
+  "veneno": "r198/veneno_3.png",
+  "mordida": "r198/mordida_2.png",
+  "gosmas": "r210/gosmas-b_3.png",
+  "pisao": "r198/pisao_1.png",
+  "vazia": "r198/vazia_1.png"
+ },
+ "comidas": {
+  "racao": [
+   "r199/racao_1.png",
+   {
+    "matiz": [
+     190,
+     285,
+     -22,
+     2.0,
+     1.06
+    ]
+   }
+  ],
+  "biscoito": "r199/biscoito_1.png",
+  "pimenta": "r199/pimenta_3.png",
+  "alga": [
+   "r199/alga_1.png",
+   {
+    "matiz": [
+     60,
+     170,
+     62,
+     1.1,
+     1.08
+    ]
+   }
+  ],
+  "fruta": "r199/fruta_3.png",
+  "mel": "r199/mel_1.png",
+  "amora": "r199/amora_3.png",
+  "castanha": "r199/castanha_3.png",
+  "pimenta_dragao": "r199/pimenta_dragao_3.png",
+  "alga_lunar": [
+   "r199/alga_lunar_1.png",
+   {
+    "matiz": [
+     190,
+     330,
+     -40,
+     1.5,
+     1.05
+    ]
+   }
+  ],
+  "fruta_estrela": "r199/fruta_estrela_1.png",
+  "mel_trovao": "r199/mel_trovao_1.png",
+  "amora_noite": "r199/amora_noite_3.png",
+  "castanha_ferro": "r212/castanha_ferro-b_1.png",
+  "iguaria": "r199/iguaria_2.png",
+  "bolo": "r199/bolo_2.png",
+  "nectar": "r199/nectar_1.png",
+  "guarana": [
+   "r199/guarana_3.png",
+   {
+    "cheia": true
+   }
+  ],
+  "acai": "r199/acai_1.png",
+  "remedio": "r199/remedio_3.png",
+  "remedio_forte": "r199/remedio_forte_1.png",
+  "tonico": [
+   "r199/tonico_3.png",
+   {
+    "cheia": true
+   }
+  ],
+  "elixir": [
+   "r212/elixir-b_2.png",
+   {
+    "cheia": true
+   }
+  ],
+  "molde": [
+   "r199/molde_3.png",
+   {
+    "cheia": true
+   }
+  ],
+  "esquecimento": [
+   "r199/esquecimento_3.png",
+   {
+    "cheia": true
+   }
+  ]
+ },
+ "conta": {
+  "berrante": [
+   "r213/berrante-b_3.png",
+   {
+    "simples": 20
+   }
+  ],
+  "berrante_reforco": "r213/berrante_reforco-b_2.png",
+  "berrante_comando": "r213/berrante_comando-b_2.png",
+  "berrante_rancho": "r213/berrante_rancho-b_3.png",
+  "trombeta": "r200/trombeta_2.png",
+  "trombeta_filhos": "r200/trombeta_filhos_2.png",
+  "trombeta_chefes": "r200/trombeta_chefes_2.png",
+  "bau-60": [
+   "r200/bau-60_2.png",
+   {
+    "simples": 22
+   }
+  ],
+  "bau-80": "r200/bau-80_2.png",
+  "bau-100": "r200/bau-100_2.png",
+  "bau-120": "r200/bau-120_2.png",
+  "bau-140": "r200/bau-140_2.png"
+ },
+ "achados": {
+  "capsula": [
+   "r204/capsula_1.png",
+   {
+    "pedra": true,
+    "cheia": true
+   }
+  ],
+  "explorador": "r203/explorador_3.png",
+  "pegadas": "r203/pegadas_2.png",
+  "cristal": "r203/cristal_3.png",
+  "po": "r203/po_3.png",
+  "ovo": "r203/ovo_3.png",
+  "moeda": "r203/moeda_3.png",
+  "pedra": "r203/pedra_2.png",
+  "frag": "r203/frag_1.png"
+ },
+ "premios": {
+  "caixote-0": [
+   "r203/caixote-0_3.png",
+   {
+    "tam": 42
+   }
+  ],
+  "caixote-1": [
+   "r203/caixote-1_3.png",
+   {
+    "tam": 42,
+    "ouro": [
+     170,
+     160,
+     330,
+     250
+    ]
+   }
+  ],
+  "caixote-2": [
+   "r203/caixote-2_3.png",
+   {
+    "ouro": [
+     150,
+     160,
+     380,
+     275
+    ]
+   }
+  ],
+  "trouxa": [
+   "r203/trouxa_3.png",
+   {
+    "tam": 38
+   }
+  ],
+  "taca": [
+   "r203/taca_1.png",
+   {
+    "tam": 45
+   }
+  ],
+  "medalha": [
+   "r203/medalha_3.png",
+   {
+    "tam": 45
+   }
+  ]
+ },
+ "rancho": {
+  "bau": [
+   "r202/bau_3.png",
+   {
+    "tam": 48
+   }
+  ],
+  "cama": [
+   "r202/cama_3.png",
+   {
+    "tam": 56,
+    "sombra": true
+   }
+  ],
+  "comedouro": [
+   "r202/comedouro_1.png",
+   {
+    "tam": 52,
+    "sombra": true
+   }
+  ],
+  "bola": [
+   "r202/bola_1.png",
+   {
+    "tam": 28
+   }
+  ],
+  "forno": [
+   "r202/forno_3.png",
+   {
+    "tam": 54
+   }
+  ],
+  "rede": [
+   "r202/rede_2.png",
+   {
+    "tam": 61
+   }
+  ],
+  "brinquedos": [
+   "r202/brinquedos_2.png",
+   {
+    "tam": 46
+   }
+  ],
+  "ervas": [
+   "r202/ervas_3.png",
+   {
+    "tam": 46
+   }
+  ],
+  "pedras": [
+   "r205/pedras-c_2.png",
+   {
+    "tam": 58
+   }
+  ],
+  "braseiro": [
+   "r202/braseiro_3.png",
+   {
+    "tam": 46
+   }
+  ],
+  "aquario": [
+   "r202/aquario_3.png",
+   {
+    "tam": 50
+   }
+  ],
+  "bonsai": [
+   "r202/bonsai_3.png",
+   {
+    "tam": 46
+   }
+  ],
+  "pararaios": [
+   "r202/pararaios_3.png",
+   {
+    "tam": 60
+   }
+  ],
+  "lanterna": [
+   "r202/lanterna_1.png",
+   {
+    "tam": 58
+   }
+  ],
+  "fonte": [
+   "r202/fonte_1.png",
+   {
+    "tam": 56
+   }
+  ],
+  "horta": [
+   "r202/horta_3.png",
+   {
+    "tam": 60
+   }
+  ],
+  "balanco": [
+   "r202/balanco_3.png",
+   {
+    "tam": 61,
+    "sombra": true
+   }
+  ],
+  "boneco": [
+   "r202/boneco_1.png",
+   {
+    "tam": 58
+   }
+  ],
+  "nuvem": [
+   "r206/nuvem-b_2.png",
+   {
+    "tam": 60
+   }
+  ],
+  "musica": [
+   "r202/musica_2.png",
+   {
+    "tam": 46
+   }
+  ],
+  "pomar": [
+   "r202/pomar_2.png",
+   {
+    "tam": 61
+   }
+  ],
+  "juventude": [
+   "r202/juventude_2.png",
+   {
+    "tam": 61,
+    "tira": [
+     [
+      443,
+      380,
+      512,
+      456
+     ]
+    ]
+   }
+  ],
+  "observatorio": [
+   "r202/observatorio_3.png",
+   {
+    "tam": 61
+   }
+  ],
+  "maquina": [
+   "r204/maquina_1.png",
+   {
+    "tam": 61
+   }
+  ]
+ },
+ "bilhete": {
+  "papel": [
+   "r200/papel_3.png",
+   {
+    "sombra": true,
+    "cheia": true
+   }
+  ]
+ },
+ "ovo": {
+  "ovo": "r204/ovo_1.png"
+ },
+ "pecas": {
+  "ovo-cena": [
+   "r204/ovo_1.png",
+   {
+    "alto": 38,
+    "pedra": true
+   }
+  ],
+  "ovinho": [
+   "r204/ovo_1.png",
+   {
+    "alto": 15,
+    "pedra": true
+   }
+  ],
+  "maquina": [
+   "r204/maquina_1.png",
+   {
+    "alto": 92
+   }
+  ],
+  "moedinha": [
+   "r203/moeda_3.png",
+   {
+    "alto": 9,
+    "cores": 8
+   }
+  ],
+  "relicario": [
+   "r209/relicario-b_3.png",
+   {
+    "alto": 64
+   }
+  ]
+ },
+ "ladrao": {
+  "bau-ladrao": [
+   "r215/bau-ladrao_2.png",
+   {
+    "sombra": true
+   }
+  ],
+  "bau-ladrao-aberto": [
+   "r216/bau-ladrao-aberto_3.png",
+   {
+    "sombra": true
+   }
+  ]
+ }
+}

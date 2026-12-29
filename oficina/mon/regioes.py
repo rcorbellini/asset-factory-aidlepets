@@ -1,0 +1,23 @@
+"""a região da cor de cada espécie: 'cor' troca inteira pela rampa do elemento; 'tinge' puxa o resto do corpo um pouco para ele. Faixas: (h0, h1, smin, vmin, smax)"""
+R = {
+ 'gosma': dict(cor=[(125, 205, .12, .2)]), 'morcego': dict(cor=[(235, 352, .22, .12)]), 'besouro': dict(cor=[(195, 250, .35, .25)]), 'fantasma': dict(cor=[(225, 340, .06, .3)]),
+ 'cogumelo': dict(cor=[(325, 52, .48, .2)]), 'cogumelinho': dict(cor=[(325, 52, .45, .2)]), 'lesma': dict(cor=[(180, 228, .4, .3)], tinge=.25), 'curandeira': dict(cor=[(135, 215, .2, .15)]), 'tatu': dict(cor=[(200, 262, .3, .2)]),
+ 'vulcao.gosma': dict(cor=[(340, 58, .5, .3)]), 'vulcao.morcego': dict(cor=[(340, 58, .35, .35)], tinge=.45), 'vulcao.besouro': dict(cor=[(335, 58, .5, .3)], tinge=.45), 'vulcao.fantasma': dict(cor=[(340, 58, .5, .4)], tinge=.45),
+ 'vulcao.cogumelo': dict(cor=[(340, 58, .5, .35), (34, 64, .28, .8)], tinge=.35), 'vulcao.cogumelinho': dict(cor=[(340, 60, .5, .4)], tinge=.4), 'vulcao.lesma': dict(cor=[(340, 58, .45, .3)], tinge=.2), 'vulcao.curandeira': dict(cor=[(340, 58, .5, .3)], tinge=.25), 'vulcao.tatu': dict(cor=[(340, 58, .55, .35)], tinge=.35),
+ 'praia.gosma': dict(cor=[(155, 262, .3, .2)]), 'praia.morcego': dict(cor=[(200, 275, .12, .25)]), 'praia.besouro': dict(cor=[(160, 275, .25, .2)]), 'praia.fantasma': dict(cor=[(190, 262, .35, .2)]), 'praia.cogumelo': dict(cor=[(155, 200, .35, .3)], tinge=.55),
+ 'praia.cogumelinho': dict(cor=[(155, 200, .35, .3)], tinge=.3), 'praia.lesma': dict(cor=[(160, 250, .3, .25)]), 'praia.curandeira': dict(cor=[(155, 250, .3, .2)]), 'praia.tatu': dict(cor=[(150, 250, .25, .2)]),
+ 'bosque.gosma': dict(cor=[(45, 215, .2, .15)]), 'bosque.morcego': dict(cor=[(125, 185, .25, .3)], tinge=.2), 'bosque.besouro': dict(cor=[(55, 140, .3, .15)]), 'bosque.fantasma': dict(cor=[(50, 95, .4, .4)], tinge=.45), 'bosque.lesma': dict(cor=[(80, 212, .1, .28)], sobe=.05), 'bosque.tatu': dict(cor=[(85, 226, .25, .32)], sobe=.05),
+ 'pico.morcego': dict(cor=[(38, 62, .45, .4)], tinge=.35), 'pico.fantasma': dict(cor=[(180, 260, .06, .45)]), 'pico.cogumelo': dict(cor=[(15, 58, .45, .3)], tinge=.3), 'pico.cogumelinho': dict(cor=[(38, 62, .4, .5)], tinge=.55), 'pico.lesma': dict(cor=[(190, 232, .4, .25), (40, 64, .45, .5)], tinge=.15),
+ 'pico.curandeira': dict(cor=[(40, 64, .4, .5), (225, 262, .5, .15)]), 'pico.tatu': dict(cor=[(185, 232, .25, .5), (45, 66, .35, .6)], tinge=.3), 'gruta.gosma': dict(cor=[(238, 335, .25, .22)]),
+ 'bosque.cogumelo': dict(cor=[(38, 72, .6, .5)], tinge=.1, sobe=-.2), 'bosque.cogumelinho': dict(cor=[(28, 72, .55, .4)], tinge=.1, sobe=-.18), 'bosque.curandeira': dict(cor=[(60, 210, .24, .33)]), 'pico.gosma': dict(cor=[(225, 300, .05, .4), (40, 66, .3, .6)]), 'pico.besouro': dict(cor=[(165, 225, .2, .35), (40, 66, .3, .6)], tinge=.3),
+ 'praia.tatu': dict(cor=[(140, 215, .2, .15)], tinge=.2), 'gruta.morcego': dict(cor=[(255, 350, .15, .15)]), 'gruta.besouro': dict(cor=[(265, 330, .3, .2)], tinge=.4),
+ 'gruta.fantasma': dict(cor=[(258, 310, .4, .3)], tinge=.3), 'gruta.cogumelo': dict(cor=[(261, 292, .5, .3)], tinge=.4), 'gruta.cogumelinho': dict(cor=[(255, 300, .45, .3)], tinge=.35), 'gruta.lesma': dict(cor=[(262, 312, .35, .3)], tinge=.2),
+ 'gruta.curandeira': dict(cor=[(258, 306, .28, .4)], tinge=.35), 'gruta.tatu': dict(cor=[(256, 292, .3, .45)], tinge=.25),
+ 'pedreira.gosma': dict(cor=[(268, 42, .08, .32, .45)], sobe=.03), 'pedreira.morcego': dict(cor=[(0, 360, 0, .38, .3)], tinge=.2), 'pedreira.besouro': dict(cor=[(180, 330, .03, .33, .32)], tinge=.35, sobe=.03), 'pedreira.fantasma': dict(cor=[(250, 342, .05, .5, .4)], tinge=.2),
+ 'pedreira.cogumelo': dict(cor=[(250, 42, .03, .36, .45)], sobe=.02), 'pedreira.cogumelinho': dict(cor=[(244, 62, .01, .38, .6)], sobe=.02), 'pedreira.lesma': dict(cor=[(250, 360, .03, .34, .45), (0, 28, .02, .4, .13)], tinge=.3), 'pedreira.curandeira': dict(cor=[(236, 320, .12, .3, .6)], tinge=.12, sobe=.04),
+ 'pedreira.tatu': dict(cor=[(228, 292, .04, .33, .46), (0, 360, 0, .45, .06)], tinge=.1, sobe=.02),
+ 'sapo': dict(cor=[(45, 150, .15, .35), (200, 228, .2, .3, .5)]), 'vagalume': dict(cor=[(80, 125, .5, .5)], tinge=.4), 'pinguim': dict(cor=[(186, 232, .25, .5)], tinge=.18), 'yeti': dict(cor=[(186, 242, .3, .55)], tinge=.4),
+ 'escaravelho': dict(cor=[(340, 33, .5, .4)], tinge=.15), 'mumia': dict(cor=[(0, 45, .22, .56, .6), (340, 360, .2, .48, .5)], sobe=-.05), 'mumiazinha': dict(cor=[(0, 46, .22, .56, .62), (340, 360, .15, .48, .5)], sobe=-.06), 'harpia': dict(cor=[(8, 48, .5, .55), (326, 360, .4, .4)]),
+ 'nuvenzinha': dict(cor=[(0, 72, 0, .68, .3), (250, 360, .05, .45, .32)], sobe=-.08),
+ 'sombraviva': dict(cor=[(249, 300, .1, .5)], tinge=.5), 'devorador': dict(cor=[(262, 330, .38, .28)], tinge=.3),
+}

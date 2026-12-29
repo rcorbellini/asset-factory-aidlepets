@@ -1,0 +1,82 @@
+{
+ "furia": {
+  "cru": 1,
+  "w": 512,
+  "h": 512,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "One square ability icon of a video game, painted edge to edge in the same hand-pixeled art style, brush language and colours as image 1: chunky clustered shapes in three tones, clear dark outline around the subject, light from the upper left, crisp hard pixel edges, no blur. The icon shows one single big subject that fills almost the whole square and reads at a glance even when very small: the face of one furious red furry beast seen from the front, heavy frowning brows over burning yellow eyes, bared white fangs, and orange flames rising from the top of its head. Behind it a plain deep rust red background, darker in the corners and a little lighter around the subject. The background is empty and simple, with no pattern, no frame and no border. No text, no letters, no numbers, no person."
+ },
+ "duplo": {
+  "cru": 1,
+  "w": 512,
+  "h": 512,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "One square ability icon of a video game, painted edge to edge in the same hand-pixeled art style, brush language and colours as image 1: chunky clustered shapes in three tones, clear dark outline around the subject, light from the upper left, crisp hard pixel edges, no blur. The icon shows one single big subject that fills almost the whole square and reads at a glance even when very small: two identical brown furry fists punching to the right one right behind the other, the first one solid and the second one glowing bright orange, with short white speed lines. Behind it a plain deep rust red background, darker in the corners and a little lighter around the subject. The background is empty and simple, with no pattern, no frame and no border. No text, no letters, no numbers, no person."
+ },
+ "selo_arcano": {
+  "cru": 1,
+  "w": 512,
+  "h": 512,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "One square ability icon of a video game, painted edge to edge in the same hand-pixeled art style, brush language and colours as image 1: chunky clustered shapes in three tones, clear dark outline around the subject, light from the upper left, crisp hard pixel edges, no blur. The icon shows one single big subject that fills almost the whole square and reads at a glance even when very small: one round thick golden medallion with a big five pointed star carved in its middle, the star glowing bright pink. Behind it a plain deep violet background, darker in the corners and a little lighter around the subject. The background is empty and simple, with no pattern, no frame and no border. No text, no letters, no numbers, no person."
+ },
+ "leque": {
+  "cru": 1,
+  "w": 512,
+  "h": 512,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "One square ability icon of a video game, painted edge to edge in the same hand-pixeled art style, brush language and colours as image 1: chunky clustered shapes in three tones, clear dark outline around the subject, light from the upper left, crisp hard pixel edges, no blur. The icon shows one single big subject that fills almost the whole square and reads at a glance even when very small: three glowing pink comets that start together at the bottom centre and fly apart like the fingers of an open hand, one to the upper left, one straight up and one to the upper right, each one with a bright round head and a tapering tail. Behind it a plain deep violet background, darker in the corners and a little lighter around the subject. The background is empty and simple, with no pattern, no frame and no border. No text, no letters, no numbers, no person."
+ },
+ "mare_socorro": {
+  "cru": 1,
+  "w": 512,
+  "h": 512,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "One square ability icon of a video game, painted edge to edge in the same hand-pixeled art style, brush language and colours as image 1: chunky clustered shapes in three tones, clear dark outline around the subject, light from the upper left, crisp hard pixel edges, no blur. The icon shows one single big subject that fills almost the whole square and reads at a glance even when very small: one tall curling sea wave of bright mint green water with thick white foam on its crest, and one big pink heart riding on the top of the wave. Behind it a plain deep teal blue background, darker in the corners and a little lighter around the subject. The background is empty and simple, with no pattern, no frame and no border. No text, no letters, no numbers, no person."
+ },
+ "ombro": {
+  "cru": 1,
+  "w": 512,
+  "h": 512,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "One square ability icon of a video game, painted edge to edge in the same hand-pixeled art style, brush language and colours as image 1: chunky clustered shapes in three tones, clear dark outline around the subject, light from the upper left, crisp hard pixel edges, no blur. The icon shows one single big subject that fills almost the whole square and reads at a glance even when very small: one big brown furry paw reaching down from the upper left and holding the small white furry paw of a friend that reaches up from the lower right. Behind it a plain deep teal blue background, darker in the corners and a little lighter around the subject. The background is empty and simple, with no pattern, no frame and no border. No text, no letters, no numbers, no person."
+ },
+ "pedra": {
+  "cru": 1,
+  "w": 512,
+  "h": 512,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "One square ability icon of a video game, painted edge to edge in the same hand-pixeled art style, brush language and colours as image 1: chunky clustered shapes in three tones, clear dark outline around the subject, light from the upper left, crisp hard pixel edges, no blur. The icon shows one single big subject that fills almost the whole square and reads at a glance even when very small: one big round grey boulder shaped like a curled up sleeping armadillo, with deep cracks and a few green moss spots, very heavy and still. Behind it a plain deep moss green background, darker in the corners and a little lighter around the subject. The background is empty and simple, with no pattern, no frame and no border. No text, no letters, no numbers, no person."
+ },
+ "casca": {
+  "cru": 1,
+  "w": 512,
+  "h": 512,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "One square ability icon of a video game, painted edge to edge in the same hand-pixeled art style, brush language and colours as image 1: chunky clustered shapes in three tones, clear dark outline around the subject, light from the upper left, crisp hard pixel edges, no blur. The icon shows one single big subject that fills almost the whole square and reads at a glance even when very small: one single big brown walnut in its thick wrinkled hard shell. Behind it a plain deep moss green background, darker in the corners and a little lighter around the subject. The background is empty and simple, with no pattern, no frame and no border. No text, no letters, no numbers, no person."
+ }
+}

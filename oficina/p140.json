@@ -1,0 +1,32 @@
+{
+ "tia-kraken-calmo": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 8,
+  "refs": [
+   "chf/ref/tia-kraken-calmo.png"
+  ],
+  "p": "The same picture as image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark navy outlines and colours: exactly the same head in exactly the same place, size and expression, on exactly the same long S-curved serpent neck, with the same curve, the same width and the same white nacre belly plates along the front. The only change is the skin of the neck: it now changes gradually from the head to the body. There is no golden collar and no ring anywhere. Right behind the head the whole upper third of the neck is made of the same material as the head: smooth purple octopus skin with pale round barnacles and small pinkish suckers along the throat. In the middle third this material breaks up into smaller and smaller pieces mixed with the dark wine diamond scales: purple patches of octopus skin and a few barnacles. The lower third of the neck is only dark wine diamond scales, exactly as in image 1. The nacre belly plates near the head are tinted with the colour of the head and become pure white nacre lower down. The head grows naturally out of the neck, as one single creature. The background stays one plain flat pale lavender colour exactly as in image 1, empty, with no floor, no shadow, no frame and no lines. No text."
+ },
+ "tia-ent-calmo": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 8,
+  "refs": [
+   "chf/ref/tia-ent-calmo.png"
+  ],
+  "p": "The same picture as image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark navy outlines and colours: exactly the same head in exactly the same place, size and expression, on exactly the same long S-curved serpent neck, with the same curve, the same width and the same white nacre belly plates along the front. The only change is the skin of the neck: it now changes gradually from the head to the body. There is no golden collar and no ring anywhere. Right behind the head the whole upper third of the neck is made of the same material as the head: brown tree bark with green moss, small leaves and thin twisting roots. In the middle third this material breaks up into smaller and smaller pieces mixed with the dark wine diamond scales: thin brown roots, moss patches and single small leaves that creep down between the scales. The lower third of the neck is only dark wine diamond scales, exactly as in image 1. The nacre belly plates near the head are tinted with the colour of the head and become pure white nacre lower down. The head grows naturally out of the neck, as one single creature. The background stays one plain flat pale lavender colour exactly as in image 1, empty, with no floor, no shadow, no frame and no lines. No text."
+ },
+ "tia-avetrovao-calmo": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 8,
+  "refs": [
+   "chf/ref/tia-avetrovao-calmo.png"
+  ],
+  "p": "The same picture as image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark navy outlines and colours: exactly the same head in exactly the same place, size and expression, on exactly the same long S-curved serpent neck, with the same curve, the same width and the same white nacre belly plates along the front. The only change is the skin of the neck: it now changes gradually from the head to the body. There is no golden collar and no ring anywhere. Right behind the head the whole upper third of the neck is made of the same material as the head: layered storm-blue feathers with small yellow lightning-shaped tips. In the middle third this material breaks up into smaller and smaller pieces mixed with the dark wine diamond scales: single blue feathers with yellow tips between the scales. The lower third of the neck is only dark wine diamond scales, exactly as in image 1. The nacre belly plates near the head are tinted with the colour of the head and become pure white nacre lower down. The head grows naturally out of the neck, as one single creature. The background stays one plain flat pale lavender colour exactly as in image 1, empty, with no floor, no shadow, no frame and no lines. No text."
+ }
+}

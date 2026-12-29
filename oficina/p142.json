@@ -1,0 +1,24 @@
+{
+ "cauda-enrola": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 8,
+  "refs": [
+   "chf/ref/cauda-enrola.png",
+   "r138/sem-lisa_2.png"
+  ],
+  "p": "Finish the picture of image 1, which is only a flat rough sketch: the tapering end of a giant snake's tail that enters from the left, curves up and ends in one big curved claw like a scythe, held by a golden ring. Follow exactly the same curve, width and position. Paint it in the same hand-pixeled 16-bit art style, brush language, pixel density and thin dark navy outlines as the snake queen in image 2: the tail has the same dark wine diamond scales with the same crossed black lines and the same soft red light from the upper left, the ring is shiny gold, and the claw is glossy black obsidian with one long pale blue highlight. Only the tail is in the picture, no body, no head. The background is one plain flat pale lavender colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "cauda-ergue": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 8,
+  "refs": [
+   "chf/ref/cauda-ergue.png",
+   "r138/sem-lisa_2.png"
+  ],
+  "p": "Finish the picture of image 1, which is only a flat rough sketch: the tapering end of a giant snake's tail that enters from the left, curves up and ends in one big curved claw like a scythe, held by a golden ring. Follow exactly the same curve, width and position. Paint it in the same hand-pixeled 16-bit art style, brush language, pixel density and thin dark navy outlines as the snake queen in image 2: the tail has the same dark wine diamond scales with the same crossed black lines and the same soft red light from the upper left, the ring is shiny gold, and the claw is glossy black obsidian with one long pale blue highlight. Only the tail is in the picture, no body, no head. The background is one plain flat pale lavender colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ }
+}

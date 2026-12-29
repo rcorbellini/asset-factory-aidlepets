@@ -1,0 +1,24 @@
+{
+ "ruinas-figueira": {
+  "cru": 1,
+  "w": 960,
+  "h": 432,
+  "n": 6,
+  "refs": [
+   "planta/salas6/ruinas-figueira10.png",
+   "planta/_fundo-C-cd_92.png"
+  ],
+  "p": "Repaint image 1 as one finished hand-pixeled game background, in exactly the art style, brush language, light and pixel density of image 2: soft low-contrast ground with large ragged patches, thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, a few tiny warm lights. It is a wide view of one stretch of an ancient ruined plateau at late afternoon, seen from slightly above. Along the top, tumbled stone walls, towers and arches of an ancient city with dark round trees. The ground is short olive green grass with ragged patches of moss and bare earth. One very old road of broad flat paving slabs crosses from the left edge to the right edge at two thirds of the height; the slabs are sunk into the soil, flush with the grass, worn and pale lilac, some are missing. In the middle, just behind the road, stands a low broken stretch of old wall made of large stone blocks with moss in the joints. A big old fig tree grows on top of the wall: a short thick pale trunk, several thick knotted roots that run down over the front of the stone blocks to the ground, and a broad round crown of dark green leaves in three tones with small purple figs. A few fallen purple figs lie on the road. All the stone has the same weathered cream and lilac tones as the ruins behind. Dark ferns with fallen carved stones in the bottom corners. Keep the same layout, with everything in the same position and at the same size as in image 1. No characters, no people, no animals, no text, no letters, no user interface, no frame."
+ },
+ "ilha-pier": {
+  "cru": 1,
+  "w": 960,
+  "h": 432,
+  "n": 6,
+  "refs": [
+   "planta/salas7/ilha-pier.png",
+   "r70/costa_91.png"
+  ],
+  "p": "Repaint image 1 as one finished hand-pixeled game background, in exactly the art style, brush language, light and pixel density of image 2: soft low-contrast ground with large smooth patches, thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, a few tiny warm lights. It is a wide view of a quiet beach in the morning, seen from slightly above. On the left a pale golden sand beach with a leaning palm tree and smooth grey rocks at the top, and a big leafy plant with red hibiscus flowers in the bottom left corner. The shoreline with white foam runs diagonally down the picture. On the right the open deep teal sea. At two thirds of the height a straight old wooden pier of brown planks, with short thick posts on both sides, starts on the sand and goes horizontally over the water to the right, and ends in the open water; it casts a dark shadow on the water. Keep the same layout, with everything in the same position and at the same size as in image 1. No characters, no people, no animals, no text, no letters, no user interface, no frame."
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "ilha-coqueiral": {
+  "cru": 1,
+  "w": 960,
+  "h": 432,
+  "n": 6,
+  "refs": [
+   "planta/salas7/ilha-coqueiral.png",
+   "r63/selva_92.png"
+  ],
+  "p": "Repaint image 1 as one finished hand-pixeled game background, in exactly the art style, brush language, light and pixel density of image 2: soft low-contrast ground with large smooth patches, thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, a few tiny warm lights. It is a wide view of one stretch of a wild tropical island, seen from slightly above. Along the top, the edge of a dense tropical jungle with tall palm trees, big banana leaves and red hibiscus flowers, with teal sea between the trunks. The ground is pale golden sand with large soft shapes. A faint trail of trodden sand with a single line of small footprints crosses the sand horizontally at two thirds of the height, with no border lines. In the middle, in front of the trail, a big palm tree with coconuts leans to the left over the trail, and three brown coconuts lie on the sand. Plants, rocks or driftwood in the bottom corners. Keep the same layout, with everything in the same position and at the same size as in image 1. No characters, no people, no animals, no text, no letters, no user interface, no frame."
+ },
+ "ilha-caranguejos": {
+  "cru": 1,
+  "w": 960,
+  "h": 432,
+  "n": 6,
+  "refs": [
+   "planta/salas7/ilha-caranguejos.png",
+   "r63/enseada_92.png"
+  ],
+  "p": "Repaint image 1 as one finished hand-pixeled game background, in exactly the art style, brush language, light and pixel density of image 2: soft low-contrast ground with large smooth patches, thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, a few tiny warm lights. It is a wide view of one stretch of a wild tropical island, seen from slightly above. Along the top, a rocky cove with dark sea cliffs and green plants on the left, and the deep teal sea with a foamy shoreline on the right. The ground is pale golden sand with large soft shapes. A faint trail of trodden sand with a single line of small footprints crosses the sand horizontally at two thirds of the height, with no border lines. In the middle there are big smooth grey-blue sea rocks: three behind the trail, with a small dark burrow dug in the sand at the foot of the biggest one, and two in front of the trail. Plants, rocks or driftwood in the bottom corners. Keep the same layout, with everything in the same position and at the same size as in image 1. No characters, no people, no animals, no text, no letters, no user interface, no frame."
+ },
+ "ilha-gruta": {
+  "cru": 1,
+  "w": 960,
+  "h": 432,
+  "n": 6,
+  "refs": [
+   "planta/salas7/ilha-gruta.png",
+   "r63/enseada_92.png"
+  ],
+  "p": "Repaint image 1 as one finished hand-pixeled game background, in exactly the art style, brush language, light and pixel density of image 2: soft low-contrast ground with large smooth patches, thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, a few tiny warm lights. It is a wide view of one stretch of a wild tropical island, seen from slightly above. Along the top, dark sea cliffs with moss and red flowers on the left and in the middle, and the deep teal sea with a foamy shoreline on the right. The ground is pale golden sand with large soft shapes. A faint trail of trodden sand with a single line of small footprints crosses the sand horizontally at two thirds of the height, with no border lines. In the middle the cliff has a dark sea cave with a rounded natural mouth at its foot, right behind the trail, and in front of it a small round turquoise tide pool with two flat stepping stones lies across the trail. Plants, rocks or driftwood in the bottom corners. Keep the same layout, with everything in the same position and at the same size as in image 1. No characters, no people, no animals, no text, no letters, no user interface, no frame."
+ },
+ "ilha-fogueira": {
+  "cru": 1,
+  "w": 960,
+  "h": 432,
+  "n": 6,
+  "refs": [
+   "planta/salas7/ilha-fogueira.png",
+   "r63/tarde_92.png"
+  ],
+  "p": "Repaint image 1 as one finished hand-pixeled game background, in exactly the art style, brush language, light and pixel density of image 2: soft low-contrast ground with large smooth patches, thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, a few tiny warm lights. It is a wide view of one stretch of a wild tropical island, seen from slightly above. Along the top, the sea at sunset with a glittering golden band and a foamy shoreline, and palm trees with long purple shadows. The ground is pale golden sand with large soft shapes. A faint trail of trodden sand with a single line of small footprints crosses the sand horizontally at two thirds of the height, with no border lines. In the middle, just behind the trail, a campfire burns inside a ring of stones, with a warm glow on the sand, and a pale driftwood log lies on its left as a bench. Plants, rocks or driftwood in the bottom corners. Keep the same layout, with everything in the same position and at the same size as in image 1. No characters, no people, no animals, no text, no letters, no user interface, no frame."
+ },
+ "ilha-conchas": {
+  "cru": 1,
+  "w": 960,
+  "h": 432,
+  "n": 6,
+  "refs": [
+   "planta/salas7/ilha-conchas.png",
+   "r63/lagoa_91.png"
+  ],
+  "p": "Repaint image 1 as one finished hand-pixeled game background, in exactly the art style, brush language, light and pixel density of image 2: soft low-contrast ground with large smooth patches, thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, a few tiny warm lights. It is a wide view of one stretch of a wild tropical island, seen from slightly above. Along the top, a calm turquoise lagoon with a foamy shoreline, leaning palm trees and smooth stones. The ground is pale golden sand with large soft shapes. A faint trail of trodden sand with a single line of small footprints crosses the sand horizontally at two thirds of the height, with no border lines. In the middle, just behind the trail, a very large pink scallop shell stands half buried in the sand, with many small sea shells and a red starfish on the trail in front of it. Plants, rocks or driftwood in the bottom corners. Keep the same layout, with everything in the same position and at the same size as in image 1. No characters, no people, no animals, no text, no letters, no user interface, no frame."
+ },
+ "ilha-cristal": {
+  "cru": 1,
+  "w": 960,
+  "h": 432,
+  "n": 6,
+  "refs": [
+   "planta/salas7/ilha-cristal.png",
+   "r63/naufragio_91.png"
+  ],
+  "p": "Repaint image 1 as one finished hand-pixeled game background, in exactly the art style, brush language, light and pixel density of image 2: soft low-contrast ground with large smooth patches, thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, a few tiny warm lights. It is a wide view of one stretch of a wild tropical island, seen from slightly above. Along the top, the deep teal sea with a foamy shoreline, a palm tree on the left and the wreck of an old wooden ship on the right. The ground is pale golden sand with large soft shapes. A faint trail of trodden sand with a single line of small footprints crosses the sand horizontally at two thirds of the height, with no border lines. In the middle, just behind the trail, a cluster of glowing violet crystals grows from a dark rock on the sand, with a faint violet glow. Plants, rocks or driftwood in the bottom corners. Keep the same layout, with everything in the same position and at the same size as in image 1. No characters, no people, no animals, no text, no letters, no user interface, no frame."
+ },
+ "ilha-ninho": {
+  "cru": 1,
+  "w": 960,
+  "h": 432,
+  "n": 6,
+  "refs": [
+   "planta/salas7/ilha-ninho.png",
+   "r63/selva_91.png"
+  ],
+  "p": "Repaint image 1 as one finished hand-pixeled game background, in exactly the art style, brush language, light and pixel density of image 2: soft low-contrast ground with large smooth patches, thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, a few tiny warm lights. It is a wide view of one stretch of a wild tropical island, seen from slightly above. Along the top, the edge of a dense tropical jungle with tall palm trees, big banana leaves and red hibiscus flowers. The ground is pale golden sand with large soft shapes. A faint trail of trodden sand with a single line of small footprints crosses the sand horizontally at two thirds of the height, with no border lines. In the middle, just behind the trail, there is a big empty round nest made of woven twigs on the sand. Plants, rocks or driftwood in the bottom corners. Keep the same layout, with everything in the same position and at the same size as in image 1. No characters, no people, no animals, no text, no letters, no user interface, no frame."
+ },
+ "ilha-chegada": {
+  "cru": 1,
+  "w": 960,
+  "h": 432,
+  "n": 6,
+  "refs": [
+   "planta/salas7/ilha-chegada.png",
+   "r63/selva_91.png"
+  ],
+  "p": "Repaint image 1 as one finished hand-pixeled game background, in exactly the art style, brush language, light and pixel density of image 2: soft low-contrast ground with large smooth patches, thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, a few tiny warm lights. It is a wide view of one stretch of a wild tropical island, seen from slightly above. Along the top, the edge of a dense tropical jungle with tall palm trees, banana leaves and red hibiscus flowers on the right two thirds, and teal sea on the left. The ground is pale golden sand with large soft shapes. A faint trail of trodden sand with a single line of small footprints crosses the sand horizontally at two thirds of the height, with no border lines. On the left third there is open turquoise water with a foamy shoreline running from the top edge to the bottom edge; the sand beach is on the right of it. Plants, rocks or driftwood in the bottom corners. Keep the same layout, with everything in the same position and at the same size as in image 1. No characters, no people, no animals, no text, no letters, no user interface, no frame."
+ },
+ "ilha-rochedo": {
+  "cru": 1,
+  "w": 960,
+  "h": 432,
+  "n": 6,
+  "refs": [
+   "planta/salas7/ilha-rochedo.png",
+   "r63/enseada_92.png"
+  ],
+  "p": "Repaint image 1 as one finished hand-pixeled game background, in exactly the art style, brush language, light and pixel density of image 2: soft low-contrast ground with large smooth patches, thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, a few tiny warm lights. It is the open deep teal sea seen from slightly above, with a thin strip of pale sky with soft clouds along the top, long soft swell shapes and a few short light glints. In the middle a tall jagged weathered sea rock rises from the water, with cracks, ledges, green moss near the top, white seabird streaks and a round twig nest on its top, a smaller rock on each side, and a ring of white foam around their base. Keep the same layout, with everything in the same position and at the same size as in image 1. No characters, no people, no animals, no text, no letters, no user interface, no frame."
+ }
+}

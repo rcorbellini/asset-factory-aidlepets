@@ -1,0 +1,271 @@
+{
+ "nuvem": {
+  "arq": "r233/nuvem_1.png",
+  "n": 3,
+  "quadros": [
+   0,
+   1,
+   2
+  ],
+  "px": 60,
+  "base": 1
+ },
+ "gelo": {
+  "arq": "r233/gelo_3.png",
+  "n": 3,
+  "quadros": [
+   0,
+   1,
+   2
+  ],
+  "px": 64,
+  "base": 1
+ },
+ "gelo-p": {
+  "arq": "r233/gelo_3.png",
+  "n": 3,
+  "quadros": [
+   0,
+   1,
+   2
+  ],
+  "px": 44,
+  "base": 1
+ },
+ "vento": {
+  "arq": "r233/vento_1.png",
+  "n": 3,
+  "giro": {
+   "i": 1,
+   "n": 12,
+   "chato": 2.3
+  },
+  "px": 72
+ },
+ "pena": {
+  "arq": "r233/vento_3.png",
+  "n": 3,
+  "soltas": {
+   "i": 2,
+   "min": 300
+  },
+  "px": 64
+ },
+ "espinho": {
+  "arq": "r233/espinhos_2.png",
+  "n": 3,
+  "soltas": {
+   "i": 1,
+   "min": 260
+  },
+  "px": 100
+ },
+ "bafo": {
+  "arq": "r233/baforada_3.png",
+  "n": 4,
+  "quadros": [
+   1,
+   2
+  ],
+  "angulos": [
+   0,
+   30,
+   60,
+   90,
+   -30,
+   -60,
+   -90
+  ],
+  "base": 1,
+  "px": 84
+ },
+ "crista": {
+  "arq": "r235/crista_2.png",
+  "n": 4,
+  "quadros": [
+   0,
+   1,
+   2
+  ],
+  "base": 0,
+  "px": 40,
+  "ancora": "pe",
+  "onda": 1
+ },
+ "raiz": {
+  "arq": "r235/gaiola_3.png",
+  "n": 4,
+  "quadros": [
+   0,
+   1,
+   3
+  ],
+  "base": 1,
+  "px": 50,
+  "ancora": "pe"
+ },
+ "raiz-g": {
+  "arq": "r235/gaiola_3.png",
+  "n": 4,
+  "quadros": [
+   0,
+   1,
+   3
+  ],
+  "base": 1,
+  "px": 70,
+  "ancora": "pe"
+ },
+ "bolha": {
+  "arq": "r235/bolha_1.png",
+  "n": 4,
+  "quadros": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "base": 2,
+  "px": 15
+ },
+ "poca": {
+  "arq": "r235/veneno_1.png",
+  "n": 3,
+  "quadros": [
+   0,
+   1,
+   2
+  ],
+  "base": 1,
+  "px": 56,
+  "chato": 1.25,
+  "rampa": [
+   "#123a1c",
+   "#256a2c",
+   "#4aa038",
+   "#8fd84a",
+   "#e0ffa8"
+  ]
+ },
+ "vento-p": {
+  "arq": "r233/vento_1.png",
+  "n": 3,
+  "giro": {
+   "i": 1,
+   "n": 12,
+   "chato": 2.3
+  },
+  "px": 54
+ },
+ "gosminha": {
+  "arq": "r236/gosminha_2.png",
+  "n": 4,
+  "ancora": "pe",
+  "px": 22,
+  "rampa": [
+   "#0c3326",
+   "#1f7a58",
+   "#43c890",
+   "#92f5c6",
+   "#f2fff9"
+  ],
+  "quadros": [
+   {
+    "i": 1,
+    "px": 19,
+    "chato": 0.84
+   },
+   {
+    "i": 1,
+    "px": 22
+   },
+   {
+    "i": 1,
+    "px": 26,
+    "chato": 1.55
+   },
+   {
+    "arq": "r236/gosminha_3.png",
+    "i": 3,
+    "px": 26
+   }
+  ]
+ },
+ "breu": {
+  "arq": "r235/breu_3.png",
+  "n": 4,
+  "quadros": [
+   {
+    "i": 1,
+    "px": 62,
+    "tira": [
+     [
+      0,
+      0.63,
+      1,
+      1
+     ]
+    ]
+   },
+   {
+    "i": 2,
+    "px": 62,
+    "tira": [
+     [
+      0,
+      0.63,
+      1,
+      1
+     ]
+    ]
+   }
+  ],
+  "px": 62
+ },
+ "breu-pe": {
+  "arq": "r235/breu_3.png",
+  "n": 4,
+  "ancora": "pe",
+  "quadros": [
+   {
+    "arq": "r235/breu_2.png",
+    "i": 3,
+    "px": 50
+   },
+   {
+    "i": 3,
+    "px": 46
+   }
+  ],
+  "px": 50
+ },
+ "fome": {
+  "arq": "r235/mordida_3.png",
+  "n": 3,
+  "quadros": [
+   {
+    "i": 0,
+    "px": 22
+   },
+   {
+    "arq": "r235/mordida_1.png",
+    "i": 2,
+    "px": 22
+   }
+  ],
+  "px": 22
+ },
+ "crista-g": {
+  "arq": "r235/crista_1.png",
+  "n": 4,
+  "quadros": [
+   0,
+   1,
+   2
+  ],
+  "base": 0,
+  "px": 56,
+  "ancora": "pe",
+  "onda": 1
+ }
+}

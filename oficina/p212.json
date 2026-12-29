@@ -1,0 +1,32 @@
+{
+ "castanha_ferro-b": {
+  "cru": 1,
+  "w": 512,
+  "h": 512,
+  "n": 8,
+  "refs": [
+   "r199/castanha_3.png"
+  ],
+  "p": "Image 1 is a pixel art icon of a chestnut. Paint exactly the same chestnut again, with exactly the same silhouette, the same pointed top, the same size, the same place on the canvas and the same chunky pixel art style, but now it is made of dark polished iron: the shell is smooth steel-grey metal with one cold white shine and deep blue-purple shadows, the wide base at the bottom is a lighter steel band with four small round rivets, and there is one small spot of orange rust near the base. It is still clearly a chestnut. The background stays one plain flat pale peach colour, completely empty, no shadow, no text."
+ },
+ "elixir-b": {
+  "cru": 1,
+  "w": 512,
+  "h": 512,
+  "n": 8,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game item icon painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: big chunky pixels, simple clean clusters of three or four tones, rich warm colours with soft purple-tinted shadows, light from the upper left, a thin very dark warm outline. Large simple shapes that read at a very small size, no tiny details. One perfectly round glass flask with a very long thin neck, closed by a golden stopper with a thick golden ring around the neck. The round flask is completely full: the left half is hot bright orange liquid and the right half is cold bright blue liquid, and the wavy border between the two colours curls like a yin-yang symbol, with one round orange drop inside the blue side and one round blue drop inside the orange side. One soft white shine on the glass. One single thing, alone and centred, filling most of the picture, with a little empty space around it. It looks delicious and simple, with one strong clear shape. No creature, no person, no hand, no face. The background is one plain flat pale peach colour, completely empty: no table, no floor, no cast shadow, no frame, no lines and no text."
+ },
+ "elixir-c": {
+  "cru": 1,
+  "w": 512,
+  "h": 512,
+  "n": 8,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game item icon painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: big chunky pixels, simple clean clusters of three or four tones, rich warm colours with soft purple-tinted shadows, light from the upper left, a thin very dark warm outline. Large simple shapes that read at a very small size, no tiny details. One perfectly round glass flask with a very long thin neck, closed by a golden stopper with a thick golden ring around the neck. Inside the round flask a hot orange wave and a cold blue wave chase each other in a circle, like a whirlpool of two colours, two big comma shapes of the same size, orange above and blue below, filling the whole flask, never mixing. One soft white shine on the glass. One single thing, alone and centred, filling most of the picture, with a little empty space around it. It looks delicious and simple, with one strong clear shape. No creature, no person, no hand, no face. The background is one plain flat pale peach colour, completely empty: no table, no floor, no cast shadow, no frame, no lines and no text."
+ }
+}

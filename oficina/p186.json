@@ -1,0 +1,43 @@
+{
+ "bibi-mapa": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 6,
+  "refs": [
+   "r185/bibi-a_2.png"
+  ],
+  "p": "Image 1 turned into a flat colour part map for an animator. Exactly the same creature, in exactly the same pose, the same size and the same place on the canvas as image 1, with exactly the same silhouette, but every part is now filled with one single pure flat colour, with no shading, no texture, no outline, no gradient and no face drawing: the entire head, with its whole face, its fur, its cheeks, its muzzle, its nose and its mouth, is one single pure red (255,0,0); the two big fan fins at the sides of the head and the dark curled drop on top of the head are pure magenta (255,0,255); each of the eyes is one pure white oval; the scarf with its loose ends is pure cyan (0,255,255); the torso, with its back, its chest and its cream belly, is one single pure green (0,200,0); the whole tail is pure yellow (255,255,0); all four legs with their feet, from the hip and the shoulder down, are pure blue (0,90,255). The background is pure black. Hard clean edges between the parts. No text."
+ },
+ "jougofix-mapa": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 6,
+  "refs": [
+   "r185/jougofix-a_2.png"
+  ],
+  "p": "Image 1 turned into a flat colour part map for an animator. Exactly the same creature, in exactly the same pose, the same size and the same place on the canvas as image 1, with exactly the same silhouette, but every part is now filled with one single pure flat colour, with no shading, no texture, no outline, no gradient and no face drawing: the entire round head, with its whole face, its cheeks and its mouth, is one single pure red (255,0,0); the golden visor on the forehead is also the same pure red (255,0,0); the two short antennae with their tips are pure magenta (255,0,255); each of the eyes is one pure white oval; the scarf with its loose ends under the chin is pure cyan (0,255,255); the middle part of the body under the shell, with the whole copper belly, is one single pure green (0,200,0); the whole domed shell on its back with its golden rim is one single pure yellow (255,255,0); the tall glass crystal lantern on top of the shell, with its golden cap, the cloth ring at its foot, the green leaves and the golden star, is one single pure purple (128,0,255); all the legs with their feet are pure blue (0,90,255). There is no shadow on the floor. The background is pure black. Hard clean edges between the parts. No text."
+ },
+ "breu-b": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 8,
+  "refs": [
+   "r160/golem-sombra_1.png",
+   "mon/antigo-golem-sombra-adulto.png"
+  ],
+  "p": "Image 1 repainted in another material. Keep exactly the same creature, the same pose, the same face, the same round eyes, the same horns, the same ribbon, the same silhouette, the same size and the same place on the canvas as image 1. Only the material of the body changes: the smooth violet skin becomes rough cut amethyst stone, built of big flat facets that fit together like a gemstone, like the violet stones of image 2. Each facet has one clear flat tone: bright magenta violet where it faces the light at the upper left, violet in the middle and deep purple in the shade, with a small sharp highlight on a few edges and thin dark gaps between the big stones. The arms and the fists are big cut stones too. The part of the stone around the two eyes and the mouth stays flat and clean, so the face reads at once. No chest, no muscles, no neck. It is painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1. The background is one plain flat pale grey-lilac colour, completely empty: no floor, no cast shadow, no frame, no lines and no text."
+ },
+ "breu-c": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 8,
+  "refs": [
+   "r160/golem-sombra_1.png"
+  ],
+  "p": "Image 1 repainted in another material. Keep exactly the same creature, the same pose, the same face, the same round eyes, the same pink cheeks, the same horns, the same ribbon, the same silhouette, the same size and the same place on the canvas as image 1. Only the material of the body changes: the smooth violet skin becomes a big rough amethyst boulder cut in large flat facets, like a low-poly gemstone, with crisp straight edges between the facets. Bright magenta violet facets face the light at the upper left, violet facets in the middle, deep purple facets in the shade, and thin glowing magenta cracks where the arms and the legs meet the body. The fists are big faceted stones too. The area around the two eyes and the mouth stays clean, so the face reads at once. No chest, no muscles, no neck. It is painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1. The background is one plain flat pale grey-lilac colour, completely empty: no floor, no cast shadow, no frame, no lines and no text."
+ }
+}

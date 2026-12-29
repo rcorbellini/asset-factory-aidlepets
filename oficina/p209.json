@@ -1,0 +1,22 @@
+{
+ "relicario": {
+  "cru": 1,
+  "w": 512,
+  "h": 640,
+  "n": 8,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game item icon painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: big chunky pixels, simple clean clusters of three or four tones, rich warm colours with soft purple-tinted shadows, light from the upper left, a thin very dark warm outline. Large simple shapes that read at a very small size, no tiny details. A small old stone shrine: one short thick square pillar of warm grey sandstone blocks with a little green moss, standing on two wide low square stone steps, with a flat stone slab on top. In the middle of the front of the pillar there is one wide flat golden plaque with a dark empty smooth inside, like an empty little window. On top of the pillar an ornate golden cradle with four curved golden claws holds one big shiny egg made of mother-of-pearl, pale pink, white and pale blue, with a soft coral-pink shine. The egg is whole and precious and is about one third of the total height. One single tall narrow object, seen from the front and slightly from above, complete, alone and centred, standing upright and filling the height of the picture, with a little empty space around it. No creature, no person, no face, no letters. The background is one plain flat pale lavender colour, completely empty: no floor, no ground, no cast shadow, no frame, no lines and no text."
+ },
+ "relicario-b": {
+  "cru": 1,
+  "w": 512,
+  "h": 640,
+  "n": 8,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game item icon painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: big chunky pixels, simple clean clusters of three or four tones, rich warm colours with soft purple-tinted shadows, light from the upper left, a thin very dark warm outline. Large simple shapes that read at a very small size, no tiny details. A small old stone shrine: one short thick square pillar of blue-grey stone blocks with a little green moss, standing on two wide low square stone steps, with a flat stone slab on top. In the middle of the front of the pillar there is one wide flat golden plaque with a dark empty smooth inside, like an empty little window. On top of the pillar an ornate golden cradle with four curved golden claws holds one big shiny egg made of mother-of-pearl, pale pink, white and pale blue, with a soft coral-pink shine. The egg is whole and precious and is about one third of the total height. One single tall narrow object, seen from the front and slightly from above, complete, alone and centred, standing upright and filling the height of the picture, with a little empty space around it. No creature, no person, no face, no letters. The background is one plain flat pale peach colour, completely empty: no floor, no ground, no cast shadow, no frame, no lines and no text."
+ }
+}

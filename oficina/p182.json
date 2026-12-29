@@ -1,0 +1,24 @@
+{
+ "girino-a": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 8,
+  "refs": [
+   "mon/estilo-praca.png",
+   "r154/anfibio-mare_2.png"
+  ],
+  "p": "One single creature standing alone in the middle of an empty picture: the newborn baby of the creature of image 2. It is a tadpole. Its whole body is one single big smooth round egg-shaped head, resting on its belly, and the face is on that ball itself: no neck, no separate torso, no legs, no feet and no arms at all. It has the same soft teal-green skin and the same cream belly as image 2. From the back of the ball, at the left, grows one long swimming tail that sweeps out and curves upward, with a thin pale translucent fin along its whole length, ending in a small open tail fin with two soft points, folded in the middle like a tiny shallow cup. It wears a plain cream cotton ribbon tied in a small knot around the base of its tail. It is the hero of a cozy adventure game, a beloved gentle companion that lives with a family: friendly and curious, never scary, with two very large round shiny eyes far apart, each with a coloured iris and one white glint, chubby rosy cheeks and a small closed smiling mouth. Three-quarter view, facing right, the whole body visible, filling most of the picture with a small empty margin all around. It is painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1. Its colours are clean, bright and luminous, with soft shading in a few clear tones and a thin warm rim of light along the upper left edge. The thin outline is a dark tone of the colour of the body itself, warm and never black. The background is one plain flat pale grey-lilac colour, completely empty: no floor, no cast shadow, no frame, no lines and no text."
+ },
+ "girino-b": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 8,
+  "refs": [
+   "mon/estilo-praca.png",
+   "r154/anfibio-mare_2.png"
+  ],
+  "p": "One single creature standing alone in the middle of an empty picture: the newborn baby of the creature of image 2. It is a tadpole. Its whole body is one single big smooth round egg-shaped head, resting on its belly, and the face is on that ball itself: no neck, no separate torso, no legs, no feet and no arms at all. It has the same soft teal-green skin and the same cream belly as image 2. From the back of the ball, at the left, grows one long tail, thick at the base, that rises in a curve and gets thinner, ending in a wide pale turquoise fish-like fin with two rounded points. It wears a plain cream cotton ribbon tied in a small bow around the base of its tail, with two short loose ends. It is the hero of a cozy adventure game, a beloved gentle companion that lives with a family: friendly and curious, never scary, with two very large round shiny eyes far apart, each with a coloured iris and one white glint, chubby rosy cheeks and a small closed smiling mouth. Three-quarter view, facing right, the whole body visible, filling most of the picture with a small empty margin all around. It is painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1. Its colours are clean, bright and luminous, with soft shading in a few clear tones and a thin warm rim of light along the upper left edge. The thin outline is a dark tone of the colour of the body itself, warm and never black. The background is one plain flat pale grey-lilac colour, completely empty: no floor, no cast shadow, no frame, no lines and no text."
+ }
+}

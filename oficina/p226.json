@@ -1,0 +1,202 @@
+{
+ "combo-brasa+mare": {
+  "cru": 1,
+  "w": 1152,
+  "h": 1024,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game visual effects sprite sheet painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: chunky clustered shapes in three tones, muted hazy colours with one saturated glowing accent, crisp hard pixel edges, no blur and no gradients. The sheet shows one single big magic spell, a boiling spring, as an animation in four steps in two rows of two, with wide empty gaps between them. All four steps have the same width, and the two steps of a row stand on the same invisible ground line. Upper left: a small pool of blue water boiling over glowing orange ground, with the first puffs of white steam. Upper right: big billowing clouds of white steam rise high from a boiling blue pool, lit orange from below, with glowing orange embers around the rim. Lower left: the same boiling pool, the clouds of steam rolled to the other side with other bubbles and drops. Lower right: thin torn wisps of white steam over a small blue puddle with a few last orange embers. Every step is wide and rich, seen slightly from above as in a role-playing game, with a clean readable outline and clear three-tone cel shading lit from the upper left. Only the effect itself, no character, no creature, no animal, no person, no hands. The background is one plain flat medium slate blue colour, empty, with no floor, no cast shadows, no frames, no lines between the steps. No text, no letters, no numbers."
+ },
+ "combo-brasa+folha": {
+  "cru": 1,
+  "w": 1152,
+  "h": 1024,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game visual effects sprite sheet painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: chunky clustered shapes in three tones, muted hazy colours with one saturated glowing accent, crisp hard pixel edges, no blur and no gradients. The sheet shows one single big magic spell, a bush fire, as an animation in four steps in two rows of two, with wide empty gaps between them. All four steps have the same width, and the two steps of a row stand on the same invisible ground line. Upper left: low green thorny bushes with the first small orange flames. Upper right: a wide wall of burning green bushes and branches, tall orange and yellow flames from end to end, burning leaves flying up. Lower left: the same burning bushes, the flames bent to the other side, more branches glowing orange. Lower right: charred black branches with small orange flames, glowing embers and dark smoke. Every step is wide and rich, seen slightly from above as in a role-playing game, with a clean readable outline and clear three-tone cel shading lit from the upper left. Only the effect itself, no character, no creature, no animal, no person, no hands. The background is one plain flat pale lavender colour, empty, with no floor, no cast shadows, no frames, no lines between the steps. No text, no letters, no numbers."
+ },
+ "combo-brasa+raio": {
+  "cru": 1,
+  "w": 1152,
+  "h": 1024,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game visual effects sprite sheet painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: chunky clustered shapes in three tones, muted hazy colours with one saturated glowing accent, crisp hard pixel edges, no blur and no gradients. The sheet shows one single big magic spell, an explosion of plasma, as an animation in four steps in two rows of two, with wide empty gaps between them. All four steps have the same width, and the two steps of a row stand on the same invisible ground line. Upper left: a small white-hot ball of fire with yellow lightning arcs floating above the ground. Upper right: a big round ball of plasma, white in the middle, orange fire swirling around it and crooked yellow lightning arcs jumping off to all sides. Lower left: the ball has burst into a huge round explosion of orange fire and long crooked yellow lightning. Lower right: separate orange flames, short yellow arcs and rolling dark smoke around a black scorch mark. Every step is wide and rich, seen slightly from above as in a role-playing game, with a clean readable outline and clear three-tone cel shading lit from the upper left. Only the effect itself, no character, no creature, no animal, no person, no hands. The background is one plain flat medium slate blue colour, empty, with no floor, no cast shadows, no frames, no lines between the steps. No text, no letters, no numbers."
+ },
+ "combo-brasa+sombra": {
+  "cru": 1,
+  "w": 1152,
+  "h": 1024,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game visual effects sprite sheet painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: chunky clustered shapes in three tones, muted hazy colours with one saturated glowing accent, crisp hard pixel edges, no blur and no gradients. The sheet shows one single big magic spell, a dance of will-o-the-wisps, as an animation in four steps in two rows of two, with wide empty gaps between them. All four steps have the same width, and the two steps of a row stand on the same invisible ground line. Upper left: a dark violet pool of shadow with one small violet flame. Upper right: five floating ghost flames, violet outside with glowing orange hearts, dancing in a ring over a dark violet pool of shadow. Lower left: the same five ghost flames moved on around the ring, some behind and some in front. Lower right: two last small ghost flames going out in violet smoke over the fading dark pool. Every step is wide and rich, seen slightly from above as in a role-playing game, with a clean readable outline and clear three-tone cel shading lit from the upper left. Only the effect itself, no character, no creature, no animal, no person, no hands. The background is one plain flat pale peach colour, empty, with no floor, no cast shadows, no frames, no lines between the steps. No text, no letters, no numbers."
+ },
+ "combo-brasa+rocha": {
+  "cru": 1,
+  "w": 1152,
+  "h": 1024,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game visual effects sprite sheet painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: chunky clustered shapes in three tones, muted hazy colours with one saturated glowing accent, crisp hard pixel edges, no blur and no gradients. The sheet shows one single big magic spell, a mouth of magma, as an animation in four steps in two rows of two, with wide empty gaps between them. All four steps have the same width, and the two steps of a row stand on the same invisible ground line. Upper left: the ground cracks open, glowing orange cracks between dark stone plates. Upper right: thick broken plates of black stone around a bubbling pool of bright orange and yellow lava, a fountain of lava in the middle and hot rocks thrown up. Lower left: the same pool of lava with another big bubble bursting and other hot rocks in the air. Lower right: cooled black stone crust with thin glowing orange cracks and a little smoke. Every step is wide and rich, seen slightly from above as in a role-playing game, with a clean readable outline and clear three-tone cel shading lit from the upper left. Only the effect itself, no character, no creature, no animal, no person, no hands. The background is one plain flat pale lavender colour, empty, with no floor, no cast shadows, no frames, no lines between the steps. No text, no letters, no numbers."
+ },
+ "combo-folha+mare": {
+  "cru": 1,
+  "w": 1152,
+  "h": 1024,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game visual effects sprite sheet painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: chunky clustered shapes in three tones, muted hazy colours with one saturated glowing accent, crisp hard pixel edges, no blur and no gradients. The sheet shows one single big magic spell, a swamp that rises, as an animation in four steps in two rows of two, with wide empty gaps between them. All four steps have the same width, and the two steps of a row stand on the same invisible ground line. Upper left: murky green water spreading over the ground with a few bubbles. Upper right: a wide pool of murky green swamp water with tall reeds, brown cattails, round lily pads and big bubbles. Lower left: the same swamp with the reeds bent to the other side and other bubbles bursting. Lower right: a small murky puddle with two bent reeds and one lily pad sinking. Every step is wide and rich, seen slightly from above as in a role-playing game, with a clean readable outline and clear three-tone cel shading lit from the upper left. Only the effect itself, no character, no creature, no animal, no person, no hands. The background is one plain flat pale lavender colour, empty, with no floor, no cast shadows, no frames, no lines between the steps. No text, no letters, no numbers."
+ },
+ "combo-folha+raio": {
+  "cru": 1,
+  "w": 1152,
+  "h": 1024,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game visual effects sprite sheet painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: chunky clustered shapes in three tones, muted hazy colours with one saturated glowing accent, crisp hard pixel edges, no blur and no gradients. The sheet shows one single big magic spell, an electric bramble, as an animation in four steps in two rows of two, with wide empty gaps between them. All four steps have the same width, and the two steps of a row stand on the same invisible ground line. Upper left: short green thorny vines sprouting with yellow sparks on the thorns. Upper right: tall green thorny vines rising like a cage, bright yellow crooked lightning arcs jumping from thorn to thorn. Lower left: the same tall vines, the yellow lightning arcs jumping between other thorns. Lower right: the vines wilting and falling, with a few yellow sparks. Every step is wide and rich, seen slightly from above as in a role-playing game, with a clean readable outline and clear three-tone cel shading lit from the upper left. Only the effect itself, no character, no creature, no animal, no person, no hands. The background is one plain flat medium slate blue colour, empty, with no floor, no cast shadows, no frames, no lines between the steps. No text, no letters, no numbers."
+ },
+ "combo-folha+sombra": {
+  "cru": 1,
+  "w": 1152,
+  "h": 1024,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game visual effects sprite sheet painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: chunky clustered shapes in three tones, muted hazy colours with one saturated glowing accent, crisp hard pixel edges, no blur and no gradients. The sheet shows one single big magic spell, a cursed bramble, as an animation in four steps in two rows of two, with wide empty gaps between them. All four steps have the same width, and the two steps of a row stand on the same invisible ground line. Upper left: short black thorny vines sprouting out of a violet shadow. Upper right: a tall thicket of black and dark violet thorny vines curled over like claws, with long pale thorns, small glowing violet flowers and violet smoke at the foot. Lower left: the same thicket closed tighter, with more thorns and more glowing violet flowers. Lower right: the thorny vines withered and broken, violet petals and wisps of violet smoke. Every step is wide and rich, seen slightly from above as in a role-playing game, with a clean readable outline and clear three-tone cel shading lit from the upper left. Only the effect itself, no character, no creature, no animal, no person, no hands. The background is one plain flat pale peach colour, empty, with no floor, no cast shadows, no frames, no lines between the steps. No text, no letters, no numbers."
+ },
+ "combo-folha+rocha": {
+  "cru": 1,
+  "w": 1152,
+  "h": 1024,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game visual effects sprite sheet painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: chunky clustered shapes in three tones, muted hazy colours with one saturated glowing accent, crisp hard pixel edges, no blur and no gradients. The sheet shows one single big magic spell, a living wall, as an animation in four steps in two rows of two, with wide empty gaps between them. All four steps have the same width, and the two steps of a row stand on the same invisible ground line. Upper left: three big blocks of stone pushing up out of broken earth with green roots. Upper right: a wide wall of big stacked grey-brown stone blocks held together by thick green roots and leaves. Lower left: the same wall, taller, with more thick roots wrapped around the blocks and moss on the top. Lower right: the wall crumbling into loose blocks with torn green roots and dust. Every step is wide and rich, seen slightly from above as in a role-playing game, with a clean readable outline and clear three-tone cel shading lit from the upper left. Only the effect itself, no character, no creature, no animal, no person, no hands. The background is one plain flat pale lavender colour, empty, with no floor, no cast shadows, no frames, no lines between the steps. No text, no letters, no numbers."
+ },
+ "combo-raio+mare": {
+  "cru": 1,
+  "w": 1152,
+  "h": 1024,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game visual effects sprite sheet painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: chunky clustered shapes in three tones, muted hazy colours with one saturated glowing accent, crisp hard pixel edges, no blur and no gradients. The sheet shows one single big magic spell, an electrified pool, as an animation in four steps in two rows of two, with wide empty gaps between them. All four steps have the same width, and the two steps of a row stand on the same invisible ground line. Upper left: a small blue pool with yellow sparks. Upper right: a wide blue pool with tall splashes thrown up all around, bright yellow crooked lightning running over the water from the middle to the rim. Lower left: the same pool, the yellow lightning running over other places and other splashes in the air. Lower right: a flat blue puddle with a few small yellow arcs crawling over it. Every step is wide and rich, seen slightly from above as in a role-playing game, with a clean readable outline and clear three-tone cel shading lit from the upper left. Only the effect itself, no character, no creature, no animal, no person, no hands. The background is one plain flat pale peach colour, empty, with no floor, no cast shadows, no frames, no lines between the steps. No text, no letters, no numbers."
+ },
+ "combo-mare+sombra": {
+  "cru": 1,
+  "w": 1152,
+  "h": 1024,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game visual effects sprite sheet painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: chunky clustered shapes in three tones, muted hazy colours with one saturated glowing accent, crisp hard pixel edges, no blur and no gradients. The sheet shows one single big magic spell, a whirlpool of the abyss, as an animation in four steps in two rows of two, with wide empty gaps between them. All four steps have the same width, and the two steps of a row stand on the same invisible ground line. Upper left: dark blue water starting to turn in a circle on the ground. Upper right: a wide whirlpool seen slightly from above, dark indigo water with white foam turning in a spiral into a black hole in the middle, wisps of violet smoke pulled in from all sides. Lower left: the same whirlpool turned half around, the black hole deeper and wider. Lower right: the whirlpool closing, a small dark puddle with a ring of white foam and one violet wisp. Every step is wide and rich, seen slightly from above as in a role-playing game, with a clean readable outline and clear three-tone cel shading lit from the upper left. Only the effect itself, no character, no creature, no animal, no person, no hands. The background is one plain flat pale peach colour, empty, with no floor, no cast shadows, no frames, no lines between the steps. No text, no letters, no numbers."
+ },
+ "combo-rocha+mare": {
+  "cru": 1,
+  "w": 1152,
+  "h": 1024,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game visual effects sprite sheet painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: chunky clustered shapes in three tones, muted hazy colours with one saturated glowing accent, crisp hard pixel edges, no blur and no gradients. The sheet shows one single big magic spell, a burst of mud, as an animation in four steps in two rows of two, with wide empty gaps between them. All four steps have the same width, and the two steps of a row stand on the same invisible ground line. Upper left: thick brown mud welling up out of the ground. Upper right: a wide pool of thick wet brown mud with a tall crown of heavy mud drops and stones thrown up all around. Lower left: the same pool of mud, the crown falling back, with big mud bubbles and stones sticking out. Lower right: a flat dried pool of mud with cracks and a few stones. Every step is wide and rich, seen slightly from above as in a role-playing game, with a clean readable outline and clear three-tone cel shading lit from the upper left. Only the effect itself, no character, no creature, no animal, no person, no hands. The background is one plain flat pale lavender colour, empty, with no floor, no cast shadows, no frames, no lines between the steps. No text, no letters, no numbers."
+ },
+ "combo-raio+sombra": {
+  "cru": 1,
+  "w": 1152,
+  "h": 1024,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game visual effects sprite sheet painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: chunky clustered shapes in three tones, muted hazy colours with one saturated glowing accent, crisp hard pixel edges, no blur and no gradients. The sheet shows one single big magic spell, an eclipse, as an animation in four steps in two rows of two, with wide empty gaps between them. All four steps have the same width, and the two steps of a row stand on the same invisible ground line. Upper left: a small black ball floating high above the ground with a thin golden rim. Upper right: a big black sun floating high, with an uneven crown of golden-white light and violet smoke around it, crooked yellow lightning falling from it on a dark violet shadow on the ground. Lower left: the same black sun with other rays in its golden crown and the lightning falling in another place. Lower right: the black sun breaking up into violet smoke with only a thin golden crescent left. Every step is wide and rich, seen slightly from above as in a role-playing game, with a clean readable outline and clear three-tone cel shading lit from the upper left. Only the effect itself, no character, no creature, no animal, no person, no hands. The background is one plain flat pale peach colour, empty, with no floor, no cast shadows, no frames, no lines between the steps. No text, no letters, no numbers."
+ },
+ "combo-rocha+raio": {
+  "cru": 1,
+  "w": 1152,
+  "h": 1024,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game visual effects sprite sheet painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: chunky clustered shapes in three tones, muted hazy colours with one saturated glowing accent, crisp hard pixel edges, no blur and no gradients. The sheet shows one single big magic spell, a magnetic stone, as an animation in four steps in two rows of two, with wide empty gaps between them. All four steps have the same width, and the two steps of a row stand on the same invisible ground line. Upper left: loose stones and splinters rising off the ground with yellow sparks. Upper right: one big dark lodestone floating above the ground, crooked yellow lightning arcs around it and many stones and splinters flying in from all sides. Lower left: the big stone has slammed into the ground, slabs broken and tilted around it, yellow lightning and stones thrown out. Lower right: a pile of dark stones with a few yellow sparks and dust. Every step is wide and rich, seen slightly from above as in a role-playing game, with a clean readable outline and clear three-tone cel shading lit from the upper left. Only the effect itself, no character, no creature, no animal, no person, no hands. The background is one plain flat pale peach colour, empty, with no floor, no cast shadows, no frames, no lines between the steps. No text, no letters, no numbers."
+ },
+ "combo-rocha+sombra": {
+  "cru": 1,
+  "w": 1152,
+  "h": 1024,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game visual effects sprite sheet painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: chunky clustered shapes in three tones, muted hazy colours with one saturated glowing accent, crisp hard pixel edges, no blur and no gradients. The sheet shows one single big magic spell, an opened crypt, as an animation in four steps in two rows of two, with wide empty gaps between them. All four steps have the same width, and the two steps of a row stand on the same invisible ground line. Upper left: the tops of three old gravestones pushing up out of broken earth in violet fog. Upper right: three tall old grey gravestones with glowing violet runes, violet ghost lights rising between them and thick violet fog at the foot. Lower left: the same three gravestones, the runes glowing brighter and the violet lights higher. Lower right: the gravestones cracked and sinking, with thin violet fog. Every step is wide and rich, seen slightly from above as in a role-playing game, with a clean readable outline and clear three-tone cel shading lit from the upper left. Only the effect itself, no character, no creature, no animal, no person, no hands. The background is one plain flat pale peach colour, empty, with no floor, no cast shadows, no frames, no lines between the steps. No text, no letters, no numbers."
+ },
+ "combo-brasa+brasa": {
+  "cru": 1,
+  "w": 1152,
+  "h": 1024,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game visual effects sprite sheet painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: chunky clustered shapes in three tones, muted hazy colours with one saturated glowing accent, crisp hard pixel edges, no blur and no gradients. The sheet shows one single big magic spell, two pillars of fire that meet, as an animation in four steps in two rows of two, with wide empty gaps between them. All four steps have the same width, and the two steps of a row stand on the same invisible ground line. Upper left: two separate flames leaping out of the ground side by side. Upper right: two tall pillars of fire twisted around each other into one huge pillar, white-yellow in the middle and orange and red outside, with many curling tongues at the top. Lower left: the same huge double pillar twisted to the other side, with other tongues. Lower right: the pillar broken into many separate curling flames with dark smoke and embers. Every step is wide and rich, seen slightly from above as in a role-playing game, with a clean readable outline and clear three-tone cel shading lit from the upper left. Only the effect itself, no character, no creature, no animal, no person, no hands. The background is one plain flat pale lavender colour, empty, with no floor, no cast shadows, no frames, no lines between the steps. No text, no letters, no numbers."
+ },
+ "combo-mare+mare": {
+  "cru": 1,
+  "w": 1152,
+  "h": 1024,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game visual effects sprite sheet painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: chunky clustered shapes in three tones, muted hazy colours with one saturated glowing accent, crisp hard pixel edges, no blur and no gradients. The sheet shows one single big magic spell, two waves that crash into each other, as an animation in four steps in two rows of two, with wide empty gaps between them. All four steps have the same width, and the two steps of a row stand on the same invisible ground line. Upper left: two small blue waves curling toward each other. Upper right: two tall curling blue waves leaning against each other head on, with white foam meeting at the top like an arch. Lower left: the two waves crashed together into one very tall splash of blue water and white foam. Lower right: a wide blue puddle with white ripples and falling drops. Every step is wide and rich, seen slightly from above as in a role-playing game, with a clean readable outline and clear three-tone cel shading lit from the upper left. Only the effect itself, no character, no creature, no animal, no person, no hands. The background is one plain flat pale peach colour, empty, with no floor, no cast shadows, no frames, no lines between the steps. No text, no letters, no numbers."
+ },
+ "combo-folha+folha": {
+  "cru": 1,
+  "w": 1152,
+  "h": 1024,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game visual effects sprite sheet painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: chunky clustered shapes in three tones, muted hazy colours with one saturated glowing accent, crisp hard pixel edges, no blur and no gradients. The sheet shows one single big magic spell, two giant vines that braid, as an animation in four steps in two rows of two, with wide empty gaps between them. All four steps have the same width, and the two steps of a row stand on the same invisible ground line. Upper left: two thick green sprouts bursting out of the earth. Upper right: two giant thorny green vines braided around each other into one tall trunk, big leaves on both sides and one huge pink flower opening on the top. Lower left: the same braided giant vines, the flower fully open and leaves flying. Lower right: the vines bending down and falling apart, leaves and pink petals flying. Every step is wide and rich, seen slightly from above as in a role-playing game, with a clean readable outline and clear three-tone cel shading lit from the upper left. Only the effect itself, no character, no creature, no animal, no person, no hands. The background is one plain flat pale lavender colour, empty, with no floor, no cast shadows, no frames, no lines between the steps. No text, no letters, no numbers."
+ },
+ "combo-sombra+sombra": {
+  "cru": 1,
+  "w": 1152,
+  "h": 1024,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game visual effects sprite sheet painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: chunky clustered shapes in three tones, muted hazy colours with one saturated glowing accent, crisp hard pixel edges, no blur and no gradients. The sheet shows one single big magic spell, two eyes in the dark, as an animation in four steps in two rows of two, with wide empty gaps between them. All four steps have the same width, and the two steps of a row stand on the same invisible ground line. Upper left: a wide black and violet pool with two thin glowing slits in the smoke above it. Upper right: a huge cloud of dark violet smoke over a black pool with two big glowing violet eyes wide open side by side. Lower left: the same huge cloud, the two eyes looking to the other side, long curling wisps reaching out. Lower right: the cloud torn apart, one eye closed and one half closed, fading wisps. Every step is wide and rich, seen slightly from above as in a role-playing game, with a clean readable outline and clear three-tone cel shading lit from the upper left. Only the effect itself, no character, no creature, no animal, no person, no hands. The background is one plain flat pale peach colour, empty, with no floor, no cast shadows, no frames, no lines between the steps. No text, no letters, no numbers."
+ },
+ "combo-rocha+rocha": {
+  "cru": 1,
+  "w": 1152,
+  "h": 1024,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game visual effects sprite sheet painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: chunky clustered shapes in three tones, muted hazy colours with one saturated glowing accent, crisp hard pixel edges, no blur and no gradients. The sheet shows one single big magic spell, a mountain that breaks out of the ground, as an animation in four steps in two rows of two, with wide empty gaps between them. All four steps have the same width, and the two steps of a row stand on the same invisible ground line. Upper left: the ground bulging and cracking with stone tips coming out. Upper right: two crowns of tall pointed grey-brown stone slabs, a small one in front of a very tall one, broken ground and dust all around. Lower left: the same double crown, taller, with stones flying off to all sides. Lower right: the slabs fallen over each other in a big pile with dust. Every step is wide and rich, seen slightly from above as in a role-playing game, with a clean readable outline and clear three-tone cel shading lit from the upper left. Only the effect itself, no character, no creature, no animal, no person, no hands. The background is one plain flat pale lavender colour, empty, with no floor, no cast shadows, no frames, no lines between the steps. No text, no letters, no numbers."
+ }
+}

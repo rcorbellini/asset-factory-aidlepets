@@ -1,0 +1,322 @@
+{
+ "bolota-brasa": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 6,
+  "refs": [
+   "r154/bolota-brasa_2.png"
+  ],
+  "p": "Image 1 turned into a flat colour part map for an animator. Exactly the same creature, in exactly the same pose, the same size and the same place on the canvas as image 1, with exactly the same silhouette, but every part is now filled with one single pure flat colour, with no shading, no texture, no outline, no gradient and no face drawing: the whole block of the body together with the face, the cheeks, the nose, the mouth and the belly is one single pure red (255,0,0); the two flame ears and the candle wick with its flame are pure magenta (255,0,255); each of the eyes is one pure white oval; the ribbon with its loose ends is pure cyan (0,255,255); the whole tail is pure yellow (255,255,0); both arms, from the shoulder to the hand, are pure purple (128,0,255); both legs with their feet are pure blue (0,90,255). The background is pure black. Hard clean edges between the parts. No text."
+ },
+ "bolota-mare": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 6,
+  "refs": [
+   "r154/bolota-mare_3.png"
+  ],
+  "p": "Image 1 turned into a flat colour part map for an animator. Exactly the same creature, in exactly the same pose, the same size and the same place on the canvas as image 1, with exactly the same silhouette, but every part is now filled with one single pure flat colour, with no shading, no texture, no outline, no gradient and no face drawing: the whole block of the body together with the face, the cheeks, the nose, the mouth and the belly is one single pure red (255,0,0); the two big fan fins at the sides and the curled drop on top of the head are pure magenta (255,0,255); each of the eyes is one pure white oval; the ribbon with its loose ends is pure cyan (0,255,255); the whole tail is pure yellow (255,255,0); both arms, from the shoulder to the hand, are pure purple (128,0,255); both legs with their feet are pure blue (0,90,255). The background is pure black. Hard clean edges between the parts. No text."
+ },
+ "bolota-folha": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 6,
+  "refs": [
+   "r154/bolota-folha_3.png"
+  ],
+  "p": "Image 1 turned into a flat colour part map for an animator. Exactly the same creature, in exactly the same pose, the same size and the same place on the canvas as image 1, with exactly the same silhouette, but every part is now filled with one single pure flat colour, with no shading, no texture, no outline, no gradient and no face drawing: the whole block of the body together with the face, the cheeks, the nose, the mouth and the belly is one single pure red (255,0,0); the two big leaves on top of the head with their stem are pure magenta (255,0,255); each of the eyes is one pure white oval; the ribbon with its loose ends is pure cyan (0,255,255); both arms, from the shoulder to the hand, are pure purple (128,0,255); both legs with their feet are pure blue (0,90,255). The background is pure black. Hard clean edges between the parts. No text."
+ },
+ "bolota-raio": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 6,
+  "refs": [
+   "r154/bolota-raio_3.png"
+  ],
+  "p": "Image 1 turned into a flat colour part map for an animator. Exactly the same creature, in exactly the same pose, the same size and the same place on the canvas as image 1, with exactly the same silhouette, but every part is now filled with one single pure flat colour, with no shading, no texture, no outline, no gradient and no face drawing: the whole block of the body together with the face, the cheeks, the nose, the mouth and the belly is one single pure red (255,0,0); the whole tall purple crest is pure magenta (255,0,255); each of the eyes is one pure white oval; the ribbon with its loose ends is pure cyan (0,255,255); both arms, from the shoulder to the hand, are pure purple (128,0,255); both legs with their feet are pure blue (0,90,255). The background is pure black. Hard clean edges between the parts. No text."
+ },
+ "bolota-sombra": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 6,
+  "refs": [
+   "r154/bolota-sombra_3.png"
+  ],
+  "p": "Image 1 turned into a flat colour part map for an animator. Exactly the same creature, in exactly the same pose, the same size and the same place on the canvas as image 1, with exactly the same silhouette, but every part is now filled with one single pure flat colour, with no shading, no texture, no outline, no gradient and no face drawing: the whole block of the body together with the face, the cheeks, the nose, the mouth and the belly is one single pure red (255,0,0); the two small round ears are pure magenta (255,0,255); each of the eyes is one pure white oval; the ribbon with its loose ends is pure cyan (0,255,255); the whole tail is pure yellow (255,255,0); both arms, from the shoulder to the hand, are pure purple (128,0,255); both legs with their feet are pure blue (0,90,255). The background is pure black. Hard clean edges between the parts. No text."
+ },
+ "bolota-rocha": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 6,
+  "refs": [
+   "r154/bolota-rocha_2.png"
+  ],
+  "p": "Image 1 turned into a flat colour part map for an animator. Exactly the same creature, in exactly the same pose, the same size and the same place on the canvas as image 1, with exactly the same silhouette, but every part is now filled with one single pure flat colour, with no shading, no texture, no outline, no gradient and no face drawing: the whole block of the body together with the face, the cheeks, the nose, the mouth and the belly is one single pure red (255,0,0); the two stone ears are pure magenta (255,0,255); each of the eyes is one pure white oval; the ribbon with its loose ends is pure cyan (0,255,255); both arms, from the shoulder to the hand, are pure purple (128,0,255); both legs with their feet are pure blue (0,90,255). The background is pure black. Hard clean edges between the parts. No text."
+ },
+ "bolota-neutro": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 6,
+  "refs": [
+   "r154/bolota-neutro_1.png"
+  ],
+  "p": "Image 1 turned into a flat colour part map for an animator. Exactly the same creature, in exactly the same pose, the same size and the same place on the canvas as image 1, with exactly the same silhouette, but every part is now filled with one single pure flat colour, with no shading, no texture, no outline, no gradient and no face drawing: the whole block of the body together with the face, the cheeks, the nose, the mouth and the belly is one single pure red (255,0,0); the two long ears are pure magenta (255,0,255); each of the eyes is one pure white oval; the ribbon with its loose ends is pure cyan (0,255,255); the whole tail is pure yellow (255,255,0); both arms, from the shoulder to the hand, are pure purple (128,0,255); both legs with their feet are pure blue (0,90,255). The background is pure black. Hard clean edges between the parts. No text."
+ },
+ "bipede-brasa": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 6,
+  "refs": [
+   "r154/bipede-brasa_2.png"
+  ],
+  "p": "Image 1 turned into a flat colour part map for an animator. Exactly the same creature, in exactly the same pose, the same size and the same place on the canvas as image 1, with exactly the same silhouette, but every part is now filled with one single pure flat colour, with no shading, no texture, no outline, no gradient and no face drawing: the entire head, with its whole face, its fur, its cheeks, its muzzle, its nose and its mouth, is one single pure red (255,0,0); the whole spiky hair crest and the two ears is pure magenta (255,0,255); each of the eyes is one pure white oval; the scarf with its loose ends is pure cyan (0,255,255); the torso, with its back, its chest and its cream belly, is one single pure green (0,200,0); the whole cape hanging behind its back is pure yellow (255,255,0); both arms, from the shoulder to the hand, are pure purple (128,0,255); both legs with their feet are pure blue (0,90,255). The background is pure black. Hard clean edges between the parts. No text."
+ },
+ "bipede-mare": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 6,
+  "refs": [
+   "r154/bipede-mare_2.png"
+  ],
+  "p": "Image 1 turned into a flat colour part map for an animator. Exactly the same creature, in exactly the same pose, the same size and the same place on the canvas as image 1, with exactly the same silhouette, but every part is now filled with one single pure flat colour, with no shading, no texture, no outline, no gradient and no face drawing: the entire head, with its whole face, its fur, its cheeks, its muzzle, its nose and its mouth, is one single pure red (255,0,0); the two tiny ears and the curl of hair on top of the head are pure magenta (255,0,255); each of the eyes is one pure white oval; the scarf with its loose ends is pure cyan (0,255,255); the torso, with its back, its chest and its cream belly, is one single pure green (0,200,0); the whole tail is pure yellow (255,255,0); both arms, from the shoulder to the hand, are pure purple (128,0,255); both legs with their feet are pure blue (0,90,255). The background is pure black. Hard clean edges between the parts. No text."
+ },
+ "bipede-folha": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 6,
+  "refs": [
+   "r154/bipede-folha_3.png"
+  ],
+  "p": "Image 1 turned into a flat colour part map for an animator. Exactly the same creature, in exactly the same pose, the same size and the same place on the canvas as image 1, with exactly the same silhouette, but every part is now filled with one single pure flat colour, with no shading, no texture, no outline, no gradient and no face drawing: the entire head, with its whole face, its fur, its cheeks, its muzzle, its nose and its mouth, is one single pure red (255,0,0); only the two round ears (the leafy mane is part of the head and stays pure red) are pure magenta (255,0,255); each of the eyes is one pure white oval; the scarf with its loose ends is pure cyan (0,255,255); the torso, with its back, its chest and its cream belly, is one single pure green (0,200,0); the whole tail is pure yellow (255,255,0); both arms, from the shoulder to the hand, are pure purple (128,0,255); both legs with their feet are pure blue (0,90,255). The background is pure black. Hard clean edges between the parts. No text."
+ },
+ "bipede-raio": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 6,
+  "refs": [
+   "r154/bipede-raio_2.png"
+  ],
+  "p": "Image 1 turned into a flat colour part map for an animator. Exactly the same creature, in exactly the same pose, the same size and the same place on the canvas as image 1, with exactly the same silhouette, but every part is now filled with one single pure flat colour, with no shading, no texture, no outline, no gradient and no face drawing: the entire head, with its whole face, its fur, its cheeks, its muzzle, its nose and its mouth, is one single pure red (255,0,0); the two ears are pure magenta (255,0,255); each of the eyes is one pure white oval; the scarf with its loose ends is pure cyan (0,255,255); the torso, with its back, its chest and its cream belly, is one single pure green (0,200,0); the whole tail is pure yellow (255,255,0); both arms, from the shoulder to the hand, are pure purple (128,0,255); both legs with their feet are pure blue (0,90,255). The background is pure black. Hard clean edges between the parts. No text."
+ },
+ "bipede-sombra": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 6,
+  "refs": [
+   "r154/bipede-sombra_1.png"
+  ],
+  "p": "Image 1 turned into a flat colour part map for an animator. Exactly the same creature, in exactly the same pose, the same size and the same place on the canvas as image 1, with exactly the same silhouette, but every part is now filled with one single pure flat colour, with no shading, no texture, no outline, no gradient and no face drawing: the entire head, with its whole face, its fur, its cheeks, its muzzle, its nose and its mouth, is one single pure red (255,0,0); the two big round ears are pure magenta (255,0,255); each of the eyes is one pure white oval; the scarf with its loose ends is pure cyan (0,255,255); the torso, with its back, its chest and its cream belly, is one single pure green (0,200,0); the whole tail is pure yellow (255,255,0); both arms, from the shoulder to the hand, are pure purple (128,0,255); both legs with their feet are pure blue (0,90,255). The background is pure black. Hard clean edges between the parts. No text."
+ },
+ "bipede-rocha": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 6,
+  "refs": [
+   "r154/bipede-rocha_2.png"
+  ],
+  "p": "Image 1 turned into a flat colour part map for an animator. Exactly the same creature, in exactly the same pose, the same size and the same place on the canvas as image 1, with exactly the same silhouette, but every part is now filled with one single pure flat colour, with no shading, no texture, no outline, no gradient and no face drawing: the entire head, with its whole face, its fur, its cheeks, its muzzle, its nose and its mouth, is one single pure red (255,0,0); the swept-back crest on top of the head is pure magenta (255,0,255); each of the eyes is one pure white oval; the scarf with its loose ends is pure cyan (0,255,255); the torso, with its back, its chest and its cream belly, is one single pure green (0,200,0); the whole tail is pure yellow (255,255,0); both arms, from the shoulder to the hand, are pure purple (128,0,255); both legs with their feet are pure blue (0,90,255). The background is pure black. Hard clean edges between the parts. No text."
+ },
+ "bipede-neutro": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 6,
+  "refs": [
+   "r154/bipede-neutro_1.png"
+  ],
+  "p": "Image 1 turned into a flat colour part map for an animator. Exactly the same creature, in exactly the same pose, the same size and the same place on the canvas as image 1, with exactly the same silhouette, but every part is now filled with one single pure flat colour, with no shading, no texture, no outline, no gradient and no face drawing: the entire head, with its whole face, its fur, its cheeks, its muzzle, its nose and its mouth, is one single pure red (255,0,0); each of the eyes is one pure white oval; the scarf with its loose ends is pure cyan (0,255,255); the torso, with its back, its chest and its cream belly, is one single pure green (0,200,0); both arms, from the shoulder to the hand, are pure purple (128,0,255); both legs with their feet are pure blue (0,90,255). The background is pure black. Hard clean edges between the parts. No text."
+ },
+ "quadrupede-brasa": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 6,
+  "refs": [
+   "r154/quadrupede-brasa_1.png"
+  ],
+  "p": "Image 1 turned into a flat colour part map for an animator. Exactly the same creature, in exactly the same pose, the same size and the same place on the canvas as image 1, with exactly the same silhouette, but every part is now filled with one single pure flat colour, with no shading, no texture, no outline, no gradient and no face drawing: the entire head, with its whole face, its fur, its cheeks, its muzzle, its nose and its mouth, is one single pure red (255,0,0); the two big ears are pure magenta (255,0,255); each of the eyes is one pure white oval; the scarf with its loose ends is pure cyan (0,255,255); the torso, with its back, its chest and its cream belly, is one single pure green (0,200,0); the whole tail is pure yellow (255,255,0); all four legs with their feet, from the hip and the shoulder down, are pure blue (0,90,255). The background is pure black. Hard clean edges between the parts. No text."
+ },
+ "quadrupede-folha": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 6,
+  "refs": [
+   "r154/quadrupede-folha_1.png"
+  ],
+  "p": "Image 1 turned into a flat colour part map for an animator. Exactly the same creature, in exactly the same pose, the same size and the same place on the canvas as image 1, with exactly the same silhouette, but every part is now filled with one single pure flat colour, with no shading, no texture, no outline, no gradient and no face drawing: the entire head, with its whole face, its fur, its cheeks, its muzzle, its nose and its mouth, is one single pure red (255,0,0); the two big ears are pure magenta (255,0,255); each of the eyes is one pure white oval; the scarf with its loose ends is pure cyan (0,255,255); the torso, with its back, its chest and its cream belly, is one single pure green (0,200,0); the whole tail is pure yellow (255,255,0); all four legs with their feet, from the hip and the shoulder down, are pure blue (0,90,255). The background is pure black. Hard clean edges between the parts. No text."
+ },
+ "quadrupede-raio": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 6,
+  "refs": [
+   "r154/quadrupede-raio_1.png"
+  ],
+  "p": "Image 1 turned into a flat colour part map for an animator. Exactly the same creature, in exactly the same pose, the same size and the same place on the canvas as image 1, with exactly the same silhouette, but every part is now filled with one single pure flat colour, with no shading, no texture, no outline, no gradient and no face drawing: the entire head, with its whole face, its fur, its cheeks, its muzzle, its nose and its mouth, is one single pure red (255,0,0); the two round ears are pure magenta (255,0,255); each of the eyes is one pure white oval; the scarf with its loose ends is pure cyan (0,255,255); the torso, with its back, its chest and its cream belly, is one single pure green (0,200,0); the whole tail is pure yellow (255,255,0); all four legs with their feet, from the hip and the shoulder down, are pure blue (0,90,255). The background is pure black. Hard clean edges between the parts. No text."
+ },
+ "quadrupede-rocha": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 6,
+  "refs": [
+   "r154/quadrupede-rocha_1.png"
+  ],
+  "p": "Image 1 turned into a flat colour part map for an animator. Exactly the same creature, in exactly the same pose, the same size and the same place on the canvas as image 1, with exactly the same silhouette, but every part is now filled with one single pure flat colour, with no shading, no texture, no outline, no gradient and no face drawing: the entire head, with its whole face, its fur, its cheeks, its muzzle, its nose and its mouth, is one single pure red (255,0,0); the two horns and the two ears are pure magenta (255,0,255); each of the eyes is one pure white oval; the scarf with its loose ends is pure cyan (0,255,255); the torso, with its back, its chest and its cream belly, is one single pure green (0,200,0); the whole tail is pure yellow (255,255,0); all four legs with their feet, from the hip and the shoulder down, are pure blue (0,90,255). The background is pure black. Hard clean edges between the parts. No text."
+ },
+ "quadrupede-neutro": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 6,
+  "refs": [
+   "r154/quadrupede-neutro_2.png"
+  ],
+  "p": "Image 1 turned into a flat colour part map for an animator. Exactly the same creature, in exactly the same pose, the same size and the same place on the canvas as image 1, with exactly the same silhouette, but every part is now filled with one single pure flat colour, with no shading, no texture, no outline, no gradient and no face drawing: the entire head, with its whole face, its fur, its cheeks, its muzzle, its nose and its mouth, is one single pure red (255,0,0); the two ears are pure magenta (255,0,255); each of the eyes is one pure white oval; the scarf with its loose ends is pure cyan (0,255,255); the torso, with its back, its chest and its cream belly, is one single pure green (0,200,0); the whole tail is pure yellow (255,255,0); all four legs with their feet, from the hip and the shoulder down, are pure blue (0,90,255). The background is pure black. Hard clean edges between the parts. No text."
+ },
+ "ave-brasa": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 6,
+  "refs": [
+   "r154/ave-brasa_3.png"
+  ],
+  "p": "Image 1 turned into a flat colour part map for an animator. Exactly the same creature, in exactly the same pose, the same size and the same place on the canvas as image 1, with exactly the same silhouette, but every part is now filled with one single pure flat colour, with no shading, no texture, no outline, no gradient and no face drawing: the entire head, with its whole face, its fur, its cheeks, its muzzle, its nose, its beak and its mouth, is one single pure red (255,0,0); each of the eyes is one pure white oval; the scarf with its loose ends is pure cyan (0,255,255); the torso, with its back, its chest and its cream belly, is one single pure green (0,200,0); the whole tail is pure yellow (255,255,0); the wings are pure purple (128,0,255); both legs with their feet are pure blue (0,90,255). The background is pure black. Hard clean edges between the parts. No text."
+ },
+ "ave-mare": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 6,
+  "refs": [
+   "r154/ave-mare_3.png"
+  ],
+  "p": "Image 1 turned into a flat colour part map for an animator. Exactly the same creature, in exactly the same pose, the same size and the same place on the canvas as image 1, with exactly the same silhouette, but every part is now filled with one single pure flat colour, with no shading, no texture, no outline, no gradient and no face drawing: the entire head, with its whole face, its fur, its cheeks, its muzzle, its nose, its beak and its mouth, is one single pure red (255,0,0); the spiky crest on top of the head is pure magenta (255,0,255); each of the eyes is one pure white oval; the scarf with its loose ends is pure cyan (0,255,255); the torso, with its back, its chest and its cream belly, is one single pure green (0,200,0); the whole tail is pure yellow (255,255,0); the wings are pure purple (128,0,255); both legs with their feet are pure blue (0,90,255). The background is pure black. Hard clean edges between the parts. No text."
+ },
+ "ave-folha": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 6,
+  "refs": [
+   "r154/ave-folha_2.png"
+  ],
+  "p": "Image 1 turned into a flat colour part map for an animator. Exactly the same creature, in exactly the same pose, the same size and the same place on the canvas as image 1, with exactly the same silhouette, but every part is now filled with one single pure flat colour, with no shading, no texture, no outline, no gradient and no face drawing: the entire head, with its whole face, its fur, its cheeks, its muzzle, its nose, its beak and its mouth, is one single pure red (255,0,0); each of the eyes is one pure white oval; the scarf with its loose ends is pure cyan (0,255,255); the torso, with its back, its chest and its cream belly, is one single pure green (0,200,0); the whole tail is pure yellow (255,255,0); the wings are pure purple (128,0,255); both legs with their feet are pure blue (0,90,255). The background is pure black. Hard clean edges between the parts. No text."
+ },
+ "ave-raio": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 6,
+  "refs": [
+   "r154/ave-raio_2.png"
+  ],
+  "p": "Image 1 turned into a flat colour part map for an animator. Exactly the same creature, in exactly the same pose, the same size and the same place on the canvas as image 1, with exactly the same silhouette, but every part is now filled with one single pure flat colour, with no shading, no texture, no outline, no gradient and no face drawing: the entire head, with its whole face, its fur, its cheeks, its muzzle, its nose, its beak and its mouth, is one single pure red (255,0,0); the golden crest on top of the head is pure magenta (255,0,255); each of the eyes is one pure white oval; the scarf with its loose ends is pure cyan (0,255,255); the torso, with its back, its chest and its cream belly, is one single pure green (0,200,0); the whole tail is pure yellow (255,255,0); the wings are pure purple (128,0,255); both legs with their feet are pure blue (0,90,255). The background is pure black. Hard clean edges between the parts. No text."
+ },
+ "ave-sombra": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 6,
+  "refs": [
+   "r154/ave-sombra_3.png"
+  ],
+  "p": "Image 1 turned into a flat colour part map for an animator. Exactly the same creature, in exactly the same pose, the same size and the same place on the canvas as image 1, with exactly the same silhouette, but every part is now filled with one single pure flat colour, with no shading, no texture, no outline, no gradient and no face drawing: the entire head, with its whole face, its fur, its cheeks, its muzzle, its nose, its beak and its mouth, is one single pure red (255,0,0); the two little feather tufts on top of the head are pure magenta (255,0,255); each of the eyes is one pure white oval; the scarf with its loose ends is pure cyan (0,255,255); the torso, with its back, its chest and its cream belly, is one single pure green (0,200,0); the whole tail is pure yellow (255,255,0); the wings are pure purple (128,0,255); both legs with their feet are pure blue (0,90,255). The background is pure black. Hard clean edges between the parts. No text."
+ },
+ "ave-rocha": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 6,
+  "refs": [
+   "r154/ave-rocha_3.png"
+  ],
+  "p": "Image 1 turned into a flat colour part map for an animator. Exactly the same creature, in exactly the same pose, the same size and the same place on the canvas as image 1, with exactly the same silhouette, but every part is now filled with one single pure flat colour, with no shading, no texture, no outline, no gradient and no face drawing: the entire head, with its whole face, its fur, its cheeks, its muzzle, its nose, its beak and its mouth, is one single pure red (255,0,0); each of the eyes is one pure white oval; the scarf with its loose ends is pure cyan (0,255,255); the torso, with its back, its chest and its cream belly, is one single pure green (0,200,0); the whole tail is pure yellow (255,255,0); the wings are pure purple (128,0,255); both legs with their feet are pure blue (0,90,255). The background is pure black. Hard clean edges between the parts. No text."
+ },
+ "ave-neutro": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 6,
+  "refs": [
+   "r154/ave-neutro_2.png"
+  ],
+  "p": "Image 1 turned into a flat colour part map for an animator. Exactly the same creature, in exactly the same pose, the same size and the same place on the canvas as image 1, with exactly the same silhouette, but every part is now filled with one single pure flat colour, with no shading, no texture, no outline, no gradient and no face drawing: the entire head, with its whole face, its fur, its cheeks, its muzzle, its nose, its beak and its mouth, is one single pure red (255,0,0); each of the eyes is one pure white oval; the scarf with its loose ends is pure cyan (0,255,255); the torso, with its back, its chest and its cream belly, is one single pure green (0,200,0); the whole tail is pure yellow (255,255,0); the wings are pure purple (128,0,255); both legs with their feet are pure blue (0,90,255). The background is pure black. Hard clean edges between the parts. No text."
+ },
+ "serpente-brasa": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 6,
+  "refs": [
+   "r154/serpente-brasa_3.png"
+  ],
+  "p": "Image 1 turned into a flat colour part map for an animator. Exactly the same creature, in exactly the same pose, the same size and the same place on the canvas as image 1, with exactly the same silhouette, but every part is now filled with one single pure flat colour, with no shading, no texture, no outline, no gradient and no face drawing: the entire head, with its whole face, its fur, its cheeks, its muzzle, its nose and its mouth, is one single pure red (255,0,0); the flames on top of the head and along the back of the neck are pure magenta (255,0,255); each of the eyes is one pure white oval; the scarf with its loose ends is pure cyan (0,255,255); the raised neck between the head and the coil is pure purple (128,0,255); the thick coil lying on the ground is one single pure green (0,200,0); the loose tip of the tail that sticks out of the coil is pure yellow (255,255,0). The background is pure black. Hard clean edges between the parts. No text."
+ },
+ "serpente-mare": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 6,
+  "refs": [
+   "r154/serpente-mare_1.png"
+  ],
+  "p": "Image 1 turned into a flat colour part map for an animator. Exactly the same creature, in exactly the same pose, the same size and the same place on the canvas as image 1, with exactly the same silhouette, but every part is now filled with one single pure flat colour, with no shading, no texture, no outline, no gradient and no face drawing: the entire head, with its whole face, its fur, its cheeks, its muzzle, its nose and its mouth, is one single pure red (255,0,0); the two fan fins at the sides of the head are pure magenta (255,0,255); each of the eyes is one pure white oval; the scarf with its loose ends is pure cyan (0,255,255); the raised neck between the head and the coil is pure purple (128,0,255); the thick coil lying on the ground is one single pure green (0,200,0); the loose tip of the tail that sticks out of the coil is pure yellow (255,255,0). The background is pure black. Hard clean edges between the parts. No text."
+ },
+ "serpente-folha": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 6,
+  "refs": [
+   "r154/serpente-folha_3.png"
+  ],
+  "p": "Image 1 turned into a flat colour part map for an animator. Exactly the same creature, in exactly the same pose, the same size and the same place on the canvas as image 1, with exactly the same silhouette, but every part is now filled with one single pure flat colour, with no shading, no texture, no outline, no gradient and no face drawing: the entire head, with its whole face, its fur, its cheeks, its muzzle, its nose and its mouth, is one single pure red (255,0,0); the hood of big leaves around the head is pure magenta (255,0,255); each of the eyes is one pure white oval; the scarf with its loose ends is pure cyan (0,255,255); the raised neck between the head and the coil is pure purple (128,0,255); the thick coil lying on the ground is one single pure green (0,200,0); the loose tip of the tail that sticks out of the coil is pure yellow (255,255,0). The background is pure black. Hard clean edges between the parts. No text."
+ },
+ "serpente-raio": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 6,
+  "refs": [
+   "r154/serpente-raio_3.png"
+  ],
+  "p": "Image 1 turned into a flat colour part map for an animator. Exactly the same creature, in exactly the same pose, the same size and the same place on the canvas as image 1, with exactly the same silhouette, but every part is now filled with one single pure flat colour, with no shading, no texture, no outline, no gradient and no face drawing: the entire head, with its whole face, its fur, its cheeks, its muzzle, its nose and its mouth, is one single pure red (255,0,0); the two small horns are pure magenta (255,0,255); each of the eyes is one pure white oval; the scarf with its loose ends is pure cyan (0,255,255); the raised neck between the head and the coil is pure purple (128,0,255); the thick coil lying on the ground is one single pure green (0,200,0); the loose tip of the tail that sticks out of the coil is pure yellow (255,255,0). The background is pure black. Hard clean edges between the parts. No text."
+ },
+ "serpente-sombra": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 6,
+  "refs": [
+   "r154/serpente-sombra_3.png"
+  ],
+  "p": "Image 1 turned into a flat colour part map for an animator. Exactly the same creature, in exactly the same pose, the same size and the same place on the canvas as image 1, with exactly the same silhouette, but every part is now filled with one single pure flat colour, with no shading, no texture, no outline, no gradient and no face drawing: the entire head, with its whole face, its fur, its cheeks, its muzzle, its nose and its mouth, is one single pure red (255,0,0); the two antennae are pure magenta (255,0,255); each of the eyes is one pure white oval; the scarf with its loose ends is pure cyan (0,255,255); the raised neck between the head and the coil is pure purple (128,0,255); the thick coil lying on the ground is one single pure green (0,200,0); the loose tip of the tail that sticks out of the coil is pure yellow (255,255,0). The background is pure black. Hard clean edges between the parts. No text."
+ },
+ "serpente-rocha": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 6,
+  "refs": [
+   "r154/serpente-rocha_1.png"
+  ],
+  "p": "Image 1 turned into a flat colour part map for an animator. Exactly the same creature, in exactly the same pose, the same size and the same place on the canvas as image 1, with exactly the same silhouette, but every part is now filled with one single pure flat colour, with no shading, no texture, no outline, no gradient and no face drawing: the entire head, with its whole face, its fur, its cheeks, its muzzle, its nose and its mouth, is one single pure red (255,0,0); each of the eyes is one pure white oval; the scarf with its loose ends is pure cyan (0,255,255); the raised neck between the head and the coil is pure purple (128,0,255); the thick coil lying on the ground is one single pure green (0,200,0); the loose tip of the tail that sticks out of the coil is pure yellow (255,255,0). The background is pure black. Hard clean edges between the parts. No text."
+ }
+}

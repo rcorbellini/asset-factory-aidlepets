@@ -1,0 +1,42 @@
+{
+ "kraken-tinta": {
+  "cru": 1,
+  "w": 672,
+  "h": 576,
+  "n": 8,
+  "refs": [
+   "chf/ref/kraken.png"
+  ],
+  "p": "A special effect for a video game, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark navy outlines and colours as image 1, which shows a gigantic purple octopus. There is no octopus in the new picture, only a big plume of its ink spreading under water, like thick black smoke: one single soft billowing mass with a ragged swirling silhouette, long curling wisps and flame-like tongues of ink drifting off to both sides and upwards, spiral swirls drawn inside it, flat cel shading in four tones: black-violet in the core, deep purple, violet and a few thin lilac highlights along the upper left curls. It is smoke-like ink: no balls, no bubbles, no spheres, no grapes, no berries, no stones. No octopus, no tentacles, no suckers, no eyes, no face. The plume is alone and centred, a little wider and taller than the creature of image 1. The background stays one plain flat pale lavender colour, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "kraken-tinta-b": {
+  "cru": 1,
+  "w": 672,
+  "h": 576,
+  "n": 8,
+  "refs": [
+   "chf/ref/kraken.png"
+  ],
+  "p": "A game effect sprite in the hand-pixeled art style, pixel density, thin dark navy outlines and purple palette of image 1: a dark ink cloud puffed out by a giant squid, seen from the side. The cloud looks like a cartoon storm of black-purple smoke: wavy swirling folds, spiral curls and wispy pointed tails flying off its edges, widest in the middle, low and flat at the bottom. Flat cel shading with violet folds and lilac rim light on the upper left. The creature of image 1 does not appear at all: no octopus, no arms, no eyes. No balls, no spheres, no bubbles. The background stays one plain flat pale lavender colour, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "golem-casca-1": {
+  "cru": 1,
+  "w": 672,
+  "h": 576,
+  "n": 8,
+  "refs": [
+   "r120/golem-casca_1.png"
+  ],
+  "p": "The same picture as image 1, in exactly the same hand-pixeled art style, pixel density, thin dark navy outlines and colours: the same huge round ball of carved grey stone blocks, in exactly the same place, with exactly the same size, the same round outline, the same moss on the top, the same iron bands and the same glowing teal rune. The only change: one big jagged crack now runs across the front of the ball from the upper right to the middle, with bright teal light shining out of it, and two of its stone blocks beside the crack are chipped. Everything else stays identical to image 1. Nothing flies around it, no debris, no dust, no particles. The background stays one plain flat pale lavender colour, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "golem-casca-2": {
+  "cru": 1,
+  "w": 672,
+  "h": 576,
+  "n": 8,
+  "refs": [
+   "r120/golem-casca_1.png"
+  ],
+  "p": "The same picture as image 1, in exactly the same hand-pixeled art style, pixel density, thin dark navy outlines and colours: the same huge round ball of carved grey stone blocks, in exactly the same place, with exactly the same size, the same round outline, the same moss on the top, the same iron bands and the same glowing teal rune. The only change: the ball is about to burst: several big jagged cracks run across it in all directions from the rune, with strong bright teal light shining out of them, some stone blocks are missing pieces and show teal light inside, and the lower iron band is snapped in two. Everything else stays identical to image 1. Nothing flies around it, no debris, no dust, no particles. The background stays one plain flat pale lavender colour, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ }
+}

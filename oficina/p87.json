@@ -1,0 +1,22 @@
+{
+ "pico_besouro": {
+  "cru": 1,
+  "w": 1280,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/estilo-pico.png"
+  ],
+  "p": "Video game monster design sheet painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, light from the upper left, muted hazy colours with one saturated glowing accent. Four different design proposals of the same small monster: a mountain beetle walking to the right on six dark blue legs, its dark head with two angry yellow eyes and a small icicle horn is clearly visible in front on the right side, and on its back it carries a big round dome shell made of clear blue ice with a bright yellow lightning bolt trapped and glowing inside the ice. The four designs stand in one single row, evenly spaced, each complete with empty space around it. Every one is seen from the side in a slightly high three-quarter view, moving to the right: the head and the face are on the right side of its body, the back and the tail on the left side. Simple bold silhouette that reads at a tiny size, big clear eyes, fierce but charming, full of personality. The background is one plain flat medium sage green colour, empty, with no floor, no cast shadows, no frames and no lines. No text, no letters, no numbers, no user interface."
+ },
+ "gruta_morcego": {
+  "cru": 1,
+  "w": 1280,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/estilo-gruta.png"
+  ],
+  "p": "Video game monster design sheet painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, light from the upper left, muted hazy colours with one saturated glowing accent. Four different design proposals of the same small monster: a pale blind cave bat flying with its ragged purple wings raised high: both of its eyes are always closed, drawn only as two short dark curved lines, gigantic round ears like satellite dishes with glowing violet inner folds, shaggy pale fur, a small leaf-shaped nose and a wide open shouting mouth with two fangs. The four designs stand in one single row, evenly spaced, each complete with empty space around it. Every one is seen from the side in a slightly high three-quarter view, moving to the right: the head and the face are on the right side of its body, the back and the tail on the left side. Simple bold silhouette that reads at a tiny size, big clear eyes, fierce but charming, full of personality. The background is one plain flat pale lavender colour, empty, with no floor, no cast shadows, no frames and no lines. No text, no letters, no numbers, no user interface."
+ }
+}

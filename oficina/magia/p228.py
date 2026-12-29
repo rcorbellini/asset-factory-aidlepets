@@ -1,0 +1,14 @@
+import json
+exec(open('magia/p222.py').read().split("B = {")[0])
+B = dict(ref='r223/raio-v_2.png', forma='a real lightning strike that falls from the top edge of the picture to the ground', dono='The bolts fall from the very top edge of the picture, crooked and natural, and the big burst stays where the bolt hits the ground.')
+O = " Every bolt has a clean thin dark outline, so that it is easy to read on bright sand, with three tones inside. "
+V = {
+ 'raio': ("bright: white hot in the middle, strong golden yellow around it, and a thin dark brown outline; the burst on the ground has long uneven points in white, yellow and orange; in step three short separate yellow arcs with the same dark outline jump over a dark scorch mark; in step four a dark scorch mark with a few yellow sparks", 'medium slate blue'),
+ 'raio+brasa': ("red hot: the bolts are white in the middle with fiery orange and deep red edges, small flames lick off them, and the burst on the ground is an explosion of orange fire with flying embers; in step three short orange arcs jump over small burning flames; in step four a dark scorch mark with small orange flames and glowing embers", 'medium slate blue'),
+ 'raio+mare': ("a strike into water: the bolts are white with bright yellow and pale blue edges, and where the bolt hits, a tall crown of blue water splashes up around the burst; in step three yellow arcs crawl over a blue pool with drops in the air; in step four a blue puddle with white ripples and a few tiny yellow sparks", 'pale peach'),
+ 'raio+folha': ("a living branch: the bolts are bright yellow in the middle with fresh green edges and carry small green leaves along them like a branch, and where the bolt hits, green thorny vines and leaves burst out of the ground with the yellow burst; in step three short yellow-green arcs and flying leaves over curling vines; in step four a dark scorch mark with one green sprout, two leaves and a few yellow sparks", 'pale lavender'),
+ 'raio+sombra': ("black lightning: the bolts are almost black in the middle with bright glowing violet edges, and where the bolt hits, a burst of violet light and dark violet smoke curls up; in step three short violet arcs jump in dark violet smoke; in step four a black and violet scorch mark with two violet wisps", 'pale peach'),
+ 'raio+rocha': ("a strike that breaks the ground: the bolts are white and golden yellow, and where the bolt hits, big grey-brown stone slabs are thrown up and tilted around the yellow burst, with stones flying in the air; in step three yellow arcs jump between the broken slabs; in step four a low pile of grey-brown stones with a few yellow sparks", 'pale lavender'),
+}
+P = {k: dict(cru=1, w=1536, h=704, n=6, refs=[B['ref']], p=BASE.format(forma=B['forma'], q=q, dono=B['dono']) + O + FIM.format(fundo=f)) for k, (q, f) in V.items()}
+json.dump(P, open('p228.json','w'), indent=1); print(len(P))

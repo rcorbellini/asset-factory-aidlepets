@@ -1,0 +1,92 @@
+{
+ "sombraviva": {
+  "cru": 1,
+  "w": 1280,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/estilo-abismo.png"
+  ],
+  "p": "Video game monster design sheet painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, light from the upper left, muted hazy colours with one saturated glowing accent. Four different design proposals of the same small monster: a lost shadow that came loose from the ground and stands up by itself: a soft rounded body made of dark indigo ink, with one tall pointed tip on the head bending over to the left like a sleeping cap, two very big round glowing violet eyes set wide apart and no mouth, two short arms ending in three thick rounded claws, a small torn scarf of fog around the neck, tiny violet stars shining inside its dark body, and the bottom melting into a wavy ragged puddle of ink on the ground with no legs. The four designs stand in one single row, evenly spaced, each complete with empty space around it. Every one is seen from the side in a slightly high three-quarter view, moving to the right: the head and the face are on the right side of its body, the back and the tail on the left side. Simple bold silhouette that reads at a tiny size, big clear eyes, fierce but charming, full of personality. The background is one plain flat pale lavender colour, empty, with no floor, no cast shadows, no frames and no lines. No text, no letters, no numbers, no user interface."
+ },
+ "pedreira_morcego-e": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/pedreira_morcego.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: hurt, knocked backwards in the air, both big grey bat wings still wide open and raised, the yellow helmet tilted, the eyes squeezed shut. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "pedreira_fantasma-c": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/pedreira_fantasma.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: swollen big and round, leaning back to the left, the cheeks full of dust, about to blow, still wearing the same red neckerchief tied around its neck. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "pedreira_cogumelinho-c": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/pedreira_cogumelinho.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: squatting down very low on its two little feet, the flat stone pulled down over its eyes, about to jump, nothing under its feet. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "pedreira_lesma-b": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/pedreira_lesma.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: crawling like a snail, the long flat foot stretched, the neck leaning forward, both eye stalks pointing forward, the same big grey spiral shell on its back. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "pedreira_lesma-d": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/pedreira_lesma.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: spitting: the neck stretched forward to the right, the mouth wide open, both eye stalks up, the same big grey spiral shell still on its back. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "gruta_lesma-c": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/gruta_lesma.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: the neck pulled back to the left against its purple crystal shell, the cheeks very swollen and round, the lips closed, about to spit, the shell in its normal purple colours without any glow or halo. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "devorador-b": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/devorador.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: walking, the other leg forward, the violet lantern still hanging above its forehead. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "devorador-d": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/ref/devorador.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark blue outlines and colours as image 1, exactly the same creature with the same face, the same proportions and the same size, facing right, now in a new pose: lunging forward to the right and biting, the gigantic jaw stretched far forward, the violet lantern still hanging above its forehead, the body low and stretched. The whole creature is visible with empty space around it. The background stays one plain flat colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ }
+}

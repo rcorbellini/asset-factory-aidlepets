@@ -1,0 +1,11 @@
+"""os três jeitos do pescoço da Rainha, com a cabeça do Dragão (calmo, bote, caído). uso: pescoco1.py pNN.json"""
+import json, sys
+FUNDO = " Only the neck and the head are in the picture, no body, no legs, no wings, no arms. The background stays one plain flat pale lavender colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+JEITO = "in exactly the same hand-pixeled art style, brush language, pixel density, thin dark navy outlines and colours as image 1"
+CAB = "the same big head of a horned dragon with black obsidian horns, dark red-brown charcoal skin with small glowing orange cracks and golden eyes, like the dragon of image 2"
+P = {
+ 'calmo': f"The same long thick serpent neck of image 1, {JEITO}, clean and complete: wine-red scales on its back, pale nacre plates on its belly side, two wide smooth golden rings around it, and one wide golden collar where the head begins. It rises from the bottom left in one strong elegant S-shaped curve and ends on the upper right in {CAB}, looking to the right, mouth closed, proud and calm. The neck is cut flat at the bottom left.",
+ 'bote': f"The same long thick serpent neck of image 1, {JEITO}, now striking: wine-red scales on its back, pale nacre plates on its belly side, two wide smooth golden rings around it, and one wide golden collar where the head begins. It starts at the bottom left and is stretched far forward and down to the right in one low fast curve, ending on the right side in {CAB}, attacking with its mouth wide open, showing its fangs and a glowing throat, eyes furious. The neck is cut flat at the bottom left.",
+ 'caido': f"The same long thick serpent neck of image 1, {JEITO}, now exhausted: wine-red scales on its back, pale nacre plates on its belly side, two wide smooth golden rings around it, and one wide golden collar where the head begins. It starts at the bottom left, rises a little in a low arch and falls down to the right, ending at the bottom right in {CAB}, hanging down asleep with its eyes closed and its mouth closed, almost touching the ground. The neck is cut flat at the bottom left.",
+}
+json.dump({f'pesc-{k}': dict(cru=1, w=640, h=640, n=8, refs=['chf/ref-pescoco.png', 'r104/dragao_53.png'], p=v + FUNDO) for k, v in P.items()}, open(sys.argv[1], 'w'), indent=1); print(len(P))

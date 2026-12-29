@@ -1,0 +1,152 @@
+{
+ "Fjoaninha": {
+  "cru": 1,
+  "w": 1280,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/joaninha-5.png"
+  ],
+  "p": "Image 1 shows the same small monster five times in a row. Redraw it as an animation sheet in exactly the same hand-pixeled art style, brush language, pixel density, outlines and colours as image 1: the same creature with the same face, facing right in all five drawings, but each one in a different pose. From left to right: 1) standing still, exactly as in image 1; 2) walking, the legs in the opposite step; 3) crouched very low to the ground, the green shell split open in the middle and lifted, about to charge; 4) charging to the right head first, the body tilted forward and stretched, the shell open and transparent wings buzzing behind; 5) hurt, tilted backwards with its eyes squeezed shut and its legs in the air. The background stays one plain flat pale lavender colour, empty, with no floor and no cast shadows. No text, no letters, no numbers."
+ },
+ "Ujoaninha1": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/joaninha-1.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, outlines and colours as image 1, facing right, now in a new pose: walking, the legs in the opposite step. The whole creature is visible with empty space around it. The background stays one plain flat pale lavender colour, empty, with no floor and no cast shadows. No text."
+ },
+ "Ujoaninha2": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/joaninha-1.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, outlines and colours as image 1, facing right, now in a new pose: crouched very low to the ground, the green shell split open in the middle and lifted, about to charge. The whole creature is visible with empty space around it. The background stays one plain flat pale lavender colour, empty, with no floor and no cast shadows. No text."
+ },
+ "Ujoaninha3": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/joaninha-1.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, outlines and colours as image 1, facing right, now in a new pose: charging to the right head first, the body tilted forward and stretched, the shell open and transparent wings buzzing behind. The whole creature is visible with empty space around it. The background stays one plain flat pale lavender colour, empty, with no floor and no cast shadows. No text."
+ },
+ "Ujoaninha4": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/joaninha-1.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, outlines and colours as image 1, facing right, now in a new pose: hurt, tilted backwards with its eyes squeezed shut and its legs in the air. The whole creature is visible with empty space around it. The background stays one plain flat pale lavender colour, empty, with no floor and no cast shadows. No text."
+ },
+ "Fcaranguejo": {
+  "cru": 1,
+  "w": 1280,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/caranguejo-5.png"
+  ],
+  "p": "Image 1 shows the same small monster five times in a row. Redraw it as an animation sheet in exactly the same hand-pixeled art style, brush language, pixel density, outlines and colours as image 1: the same creature with the same face, facing right in all five drawings, but each one in a different pose. From left to right: 1) standing still, exactly as in image 1; 2) walking sideways, the legs in the opposite step; 3) rearing back with the enormous pincer raised high above its head, wide open; 4) striking to the right, the enormous pincer stretched far forward and snapping shut; 5) hurt, tilted backwards with its eyes squeezed shut. The background stays one plain flat pale lavender colour, empty, with no floor and no cast shadows. No text, no letters, no numbers."
+ },
+ "Ucaranguejo1": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/caranguejo-1.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, outlines and colours as image 1, facing right, now in a new pose: walking sideways, the legs in the opposite step. The whole creature is visible with empty space around it. The background stays one plain flat pale lavender colour, empty, with no floor and no cast shadows. No text."
+ },
+ "Ucaranguejo2": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/caranguejo-1.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, outlines and colours as image 1, facing right, now in a new pose: rearing back with the enormous pincer raised high above its head, wide open. The whole creature is visible with empty space around it. The background stays one plain flat pale lavender colour, empty, with no floor and no cast shadows. No text."
+ },
+ "Ucaranguejo3": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/caranguejo-1.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, outlines and colours as image 1, facing right, now in a new pose: striking to the right, the enormous pincer stretched far forward and snapping shut. The whole creature is visible with empty space around it. The background stays one plain flat pale lavender colour, empty, with no floor and no cast shadows. No text."
+ },
+ "Ucaranguejo4": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/caranguejo-1.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, outlines and colours as image 1, facing right, now in a new pose: hurt, tilted backwards with its eyes squeezed shut. The whole creature is visible with empty space around it. The background stays one plain flat pale lavender colour, empty, with no floor and no cast shadows. No text."
+ },
+ "Fmagmazinho": {
+  "cru": 1,
+  "w": 1280,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/magmazinho-5.png"
+  ],
+  "p": "Image 1 shows the same small monster five times in a row. Redraw it as an animation sheet in exactly the same hand-pixeled art style, brush language, pixel density, outlines and colours as image 1: the same creature with the same face, facing right in all five drawings, but each one in a different pose. From left to right: 1) standing still, exactly as in image 1; 2) hopping, the whole body stretched tall in the air; 3) squashed flat and wide, leaning back to the left, cheeks swollen, about to spit; 4) lunging to the right with a huge wide open glowing mouth full of lava; 5) hurt, squashed, with its eyes squeezed shut. The background stays one plain flat pale lavender colour, empty, with no floor and no cast shadows. No text, no letters, no numbers."
+ },
+ "Umagmazinho1": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/magmazinho-1.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, outlines and colours as image 1, facing right, now in a new pose: hopping, the whole body stretched tall in the air. The whole creature is visible with empty space around it. The background stays one plain flat pale lavender colour, empty, with no floor and no cast shadows. No text."
+ },
+ "Umagmazinho2": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/magmazinho-1.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, outlines and colours as image 1, facing right, now in a new pose: squashed flat and wide, leaning back to the left, cheeks swollen, about to spit. The whole creature is visible with empty space around it. The background stays one plain flat pale lavender colour, empty, with no floor and no cast shadows. No text."
+ },
+ "Umagmazinho3": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/magmazinho-1.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, outlines and colours as image 1, facing right, now in a new pose: lunging to the right with a huge wide open glowing mouth full of lava. The whole creature is visible with empty space around it. The background stays one plain flat pale lavender colour, empty, with no floor and no cast shadows. No text."
+ },
+ "Umagmazinho4": {
+  "cru": 1,
+  "w": 384,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/magmazinho-1.png"
+  ],
+  "p": "The same small monster of image 1, in exactly the same hand-pixeled art style, brush language, pixel density, outlines and colours as image 1, facing right, now in a new pose: hurt, squashed, with its eyes squeezed shut. The whole creature is visible with empty space around it. The background stays one plain flat pale lavender colour, empty, with no floor and no cast shadows. No text."
+ }
+}

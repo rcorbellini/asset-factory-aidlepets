@@ -1,9 +1,29 @@
 .venv/
-runtime/
-runs/
-examples/*/bundle/
 __pycache__/
 .pytest_cache/
-*.egg-info/
 .ruff_cache/
-references/
+# as entregas ficam nas releases e neste PC
+entregas/
+# a oficina: vai para o git só o que se escreve (os scripts, os moldes e os pedidos). As pinturas, os modelos e o ambiente ficam no PC
+oficina/v/
+oficina/hf/
+oficina/emb/
+oficina/cache/
+oficina/**/*.png
+oficina/**/*.webp
+oficina/**/*.gif
+oficina/**/*.jpg
+oficina/**/*.mp4
+oficina/**/*.npz
+oficina/**/*.npy
+oficina/**/*.pkl
+oficina/**/*.pt
+oficina/**/*.txt
+oficina/**/*.log
+oficina/fila.lock
+# rascunhos de conferência, presos a pastas temporárias
+oficina/apoio/
+oficina/chf-copia-2612/
+oficina/chf/ver/
+oficina/prova/
+oficina/revisao-chefoes/

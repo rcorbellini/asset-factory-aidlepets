@@ -1,0 +1,62 @@
+{
+ "magmazinho": {
+  "cru": 1,
+  "w": 1280,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/estilo-vulcao.png"
+  ],
+  "p": "Clean video game sprite sheet painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, light from the upper left, muted hazy colours with one saturated glowing accent. The sheet shows one small monster five times in a row, always facing right in a slightly high three-quarter side view: a little hopping blob of molten lava with dark cracked basalt plates sitting on its back like a broken shell, glowing orange cracks, angry bright yellow eyes and a small flame on top. From left to right: 1) sitting still, squat and round; 2) leaping in the air, body stretched tall; 3) squashed low and leaning back, cheeks puffed, about to attack; 4) lunging forward with a huge wide open glowing mouth, spitting embers; 5) hurt, knocked backwards, eyes shut tight. Exactly the same creature, the same size and the same colours in all five poses, evenly spaced in one single row, every pose complete with empty space around it. Simple bold readable silhouette, big expressive eyes, fierce but charming little monster. The background is one plain flat pale lavender colour, empty, with no floor, no cast shadows, no frames and no lines. No text, no letters, no numbers, no user interface."
+ },
+ "caranguejo": {
+  "cru": 1,
+  "w": 1280,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/estilo-bosque.png"
+  ],
+  "p": "Clean video game sprite sheet painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, light from the upper left, muted hazy colours with one saturated glowing accent. The sheet shows one small monster five times in a row, always facing right in a slightly high three-quarter side view: a sturdy little crab with a domed teal shell, one enormous right claw and one tiny claw, eyes on short stalks, eyebrows angry. From left to right: 1) standing, claws low; 2) walking, legs mid-step; 3) rearing back with the enormous claw raised high and open; 4) striking forward, the enormous claw snapping shut far in front of it; 5) hurt, knocked backwards, eyes shut tight. Exactly the same creature, the same size and the same colours in all five poses, evenly spaced in one single row, every pose complete with empty space around it. Simple bold readable silhouette, big expressive eyes, fierce but charming little monster. The background is one plain flat pale lavender colour, empty, with no floor, no cast shadows, no frames and no lines. No text, no letters, no numbers, no user interface."
+ },
+ "joaninha": {
+  "cru": 1,
+  "w": 1280,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/estilo-bosque.png"
+  ],
+  "p": "Clean video game sprite sheet painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, light from the upper left, muted hazy colours with one saturated glowing accent. The sheet shows one small monster five times in a row, always facing right in a slightly high three-quarter side view: a round chubby ladybug knight with a big glossy green shell with dark spots, small dark head with two angry cream eyes, short antennae and six stubby legs. From left to right: 1) standing; 2) walking, legs mid-step; 3) crouched low, shell half open, wings buzzing, about to charge; 4) charging forward head first, body stretched, wings open; 5) hurt, knocked backwards, eyes shut tight. Exactly the same creature, the same size and the same colours in all five poses, evenly spaced in one single row, every pose complete with empty space around it. Simple bold readable silhouette, big expressive eyes, fierce but charming little monster. The background is one plain flat pale lavender colour, empty, with no floor, no cast shadows, no frames and no lines. No text, no letters, no numbers, no user interface."
+ },
+ "morcego": {
+  "cru": 1,
+  "w": 1280,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/estilo-bosque.png"
+  ],
+  "p": "Clean video game sprite sheet painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, light from the upper left, muted hazy colours with one saturated glowing accent. The sheet shows one small monster five times in a row, always facing right in a slightly high three-quarter side view: a round fluffy purple bat with enormous pink-lined ears, big angry yellow eyes, two white fangs and ragged membrane wings. From left to right: 1) flying with wings raised high; 2) flying with wings pushed down low; 3) wings pulled far back, mouth closed, about to dive; 4) diving forward with a wide open mouth showing its fangs, wings swept back; 5) hurt, wings crumpled, eyes shut tight. Exactly the same creature, the same size and the same colours in all five poses, evenly spaced in one single row, every pose complete with empty space around it. Simple bold readable silhouette, big expressive eyes, fierce but charming little monster. The background is one plain flat pale lavender colour, empty, with no floor, no cast shadows, no frames and no lines. No text, no letters, no numbers, no user interface."
+ },
+ "tatu": {
+  "cru": 1,
+  "w": 1280,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/estilo-vulcao.png"
+  ],
+  "p": "Clean video game sprite sheet painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, light from the upper left, muted hazy colours with one saturated glowing accent. The sheet shows one small monster five times in a row, always facing right in a slightly high three-quarter side view: a stocky armadillo with a huge banded basalt shell with glowing orange lava lines between the bands, small brown snout, tiny angry eyes, thick claws. From left to right: 1) standing; 2) walking, legs mid-step; 3) crouched and curling up, about to roll; 4) rolled up into a spinning armored ball, shell only; 5) hurt, knocked backwards, eyes shut tight. Exactly the same creature, the same size and the same colours in all five poses, evenly spaced in one single row, every pose complete with empty space around it. Simple bold readable silhouette, big expressive eyes, fierce but charming little monster. The background is one plain flat pale lavender colour, empty, with no floor, no cast shadows, no frames and no lines. No text, no letters, no numbers, no user interface."
+ },
+ "fumarola": {
+  "cru": 1,
+  "w": 1280,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/estilo-vulcao.png"
+  ],
+  "p": "Clean video game sprite sheet painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, light from the upper left, muted hazy colours with one saturated glowing accent. The sheet shows one small monster five times in a row, always facing right in a slightly high three-quarter side view: a floating smoke ghost made of dark grey billowing smoke with two hollow glowing orange eyes and an ember glowing inside its chest, no legs, a wispy tail of smoke. From left to right: 1) floating calmly; 2) floating, body leaning and tail swaying the other way; 3) pulled back and swollen, chest glowing bright, about to attack; 4) stretched forward with two smoky arms and a wide open burning mouth; 5) hurt, torn apart in wisps, eyes shut tight. Exactly the same creature, the same size and the same colours in all five poses, evenly spaced in one single row, every pose complete with empty space around it. Simple bold readable silhouette, big expressive eyes, fierce but charming little monster. The background is one plain flat pale lavender colour, empty, with no floor, no cast shadows, no frames and no lines. No text, no letters, no numbers, no user interface."
+ }
+}

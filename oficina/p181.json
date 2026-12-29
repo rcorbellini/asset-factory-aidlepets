@@ -1,0 +1,12 @@
+{
+ "quadrupede-sombra": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 6,
+  "refs": [
+   "r180/quadrupede-sombra_1.png"
+  ],
+  "p": "Image 1 turned into a flat colour part map for an animator. Exactly the same creature, in exactly the same pose, the same size and the same place on the canvas as image 1, with exactly the same silhouette, but every part is now filled with one single pure flat colour, with no shading, no texture, no outline, no gradient and no face drawing: the entire head, with its whole face, its fur, its cheeks, its muzzle, its nose and its mouth, is one single pure red (255,0,0); the two tiny ears are pure magenta (255,0,255); each of the eyes is one pure white oval; the scarf with its loose ends is pure cyan (0,255,255); the torso, with its back, its chest and its cream belly, is one single pure green (0,200,0); the whole tail is pure yellow (255,255,0); all four legs with their feet, from the hip and the shoulder down, are pure blue (0,90,255). The background is pure black. Hard clean edges between the parts. No text."
+ }
+}

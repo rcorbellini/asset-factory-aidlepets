@@ -1,0 +1,32 @@
+{
+ "corpo_a_corpo_testas": {
+  "cru": 1,
+  "w": 512,
+  "h": 512,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "One square ability icon of a video game, painted edge to edge in the same hand-pixeled art style, brush language and colours as image 1: chunky clustered shapes in three tones, clear dark outline around the subject, light from the upper left, crisp hard pixel edges, no blur. The icon shows one single big subject that fills almost the whole square and reads at a glance even when very small: two big ram heads seen from the side, one on the left and one on the right, pushing hard forehead against forehead, with thick curled horns, and one short bright yellow spark exactly where they touch. Behind it a plain deep moss green background, darker in the corners and a little lighter around the subject. The background is empty and simple, with no pattern, no frame and no border. No text, no letters, no numbers, no person."
+ },
+ "corpo_a_corpo_patas": {
+  "cru": 1,
+  "w": 512,
+  "h": 512,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "One square ability icon of a video game, painted edge to edge in the same hand-pixeled art style, brush language and colours as image 1: chunky clustered shapes in three tones, clear dark outline around the subject, light from the upper left, crisp hard pixel edges, no blur. The icon shows one single big subject that fills almost the whole square and reads at a glance even when very small: two big round furry paws, a brown one coming from the lower left and a grey one coming from the upper right, locked together in a tight wrestling grip in the middle, with short white claws and three short bright yellow sparks around the grip. Behind it a plain deep moss green background, darker in the corners and a little lighter around the subject. The background is empty and simple, with no pattern, no frame and no border. No text, no letters, no numbers, no person."
+ },
+ "corpo_a_corpo_bichos": {
+  "cru": 1,
+  "w": 512,
+  "h": 512,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "One square ability icon of a video game, painted edge to edge in the same hand-pixeled art style, brush language and colours as image 1: chunky clustered shapes in three tones, clear dark outline around the subject, light from the upper left, crisp hard pixel edges, no blur. The icon shows one single big subject that fills almost the whole square and reads at a glance even when very small: two chubby round armadillo shells pressed hard against each other, a brown one on the left and a grey one on the right, squashed flat where they touch, with one short bright yellow spark above the contact line. Behind it a plain deep moss green background, darker in the corners and a little lighter around the subject. The background is empty and simple, with no pattern, no frame and no border. No text, no letters, no numbers, no person."
+ }
+}

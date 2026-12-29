@@ -1,0 +1,22 @@
+{
+ "g_mordida": {
+  "cru": 1,
+  "w": 1280,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game visual effects sprite sheet painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: chunky clustered shapes in three tones, muted hazy colours with one saturated glowing accent, crisp hard pixel edges, no blur and no gradients. The sheet shows one single effect, a ghostly animal bite: an upper row and a lower row of long sharp pointed white fangs like the jaws of a crocodile, triangular teeth only, without any head, gums or lips, as an animation in four steps standing in one row from left to right, evenly spaced, all centred on the same height: 1) the two rows of pointed fangs wide open and far apart, small; 2) the two rows of pointed fangs big and half closed; 3) the two rows of pointed fangs locked together in a zigzag with a small white spark; 4) only a few broken white triangular chips flying apart. Only the effect itself, no character, no creature, no person. The background is one plain flat medium slate blue colour, empty, with no floor, no shadows, no frames and no lines. No text, no letters, no numbers."
+ },
+ "g_garra": {
+  "cru": 1,
+  "w": 1280,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game visual effects sprite sheet painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: chunky clustered shapes in three tones, muted hazy colours with one saturated glowing accent, crisp hard pixel edges, no blur and no gradients. The sheet shows one single effect, a monster claw swipe: exactly three thick parallel curved slash marks side by side, going diagonally down to the right, as an animation in four steps standing in one row from left to right, evenly spaced, all centred on the same height: 1) three short thin parallel slashes just starting at the top; 2) three long thick parallel bright white slashes at full size with a pale yellow edge; 3) the three parallel slashes getting thinner and broken in the middle; 4) only thin broken bits of the three slashes. Only the effect itself, no character, no creature, no person. The background is one plain flat medium slate blue colour, empty, with no floor, no shadows, no frames and no lines. No text, no letters, no numbers."
+ }
+}

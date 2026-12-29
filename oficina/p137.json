@@ -1,0 +1,35 @@
+{
+ "garra-furia": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 8,
+  "refs": [
+   "r136/rainha9-furia_5.png",
+   "r136/rainha9-bate_4.png"
+  ],
+  "p": "The same picture as image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark navy outlines and colours: exactly the same furious cobra queen in exactly the same place and size, with the same glowing gold eyes, the same open mouth, the same dark scales with coral-red embers, the same nacre belly, the same coil and the same tail. The only change is her right side arm, the one on the right side of the picture: that arm is now stretched out and down to the right exactly like the stretched arm of image 2, with the golden bracelet on the wrist and the open hand with long black claws striking the ground at the lower right, in front of the coil. The other arm on the left keeps resting on the coil in the same place. Only two arms. The background stays one plain flat pale lavender colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "garra-ferida": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 8,
+  "refs": [
+   "r136/rainha9-ferida_2.png",
+   "r136/rainha9-bate_4.png"
+  ],
+  "p": "The same picture as image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark navy outlines and colours: exactly the same wounded cobra queen in exactly the same place and size, with the same coral cracks on her nacre belly, the same face, the same scales, the same coil and the same tail. The only change is her right side arm, the one on the right side of the picture: that arm is now stretched out and down to the right exactly like the stretched arm of image 2, with the golden bracelet on the wrist and the open hand with long black claws striking the ground at the lower right, in front of the coil. The other arm on the left keeps resting on the coil in the same place. Only two arms. The background stays one plain flat pale lavender colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "garra-calma": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 8,
+  "refs": [
+   "r133/rainha8-nua_2.png",
+   "r136/rainha9-bate_4.png"
+  ],
+  "p": "The same picture as image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark navy outlines and colours: exactly the same cobra queen in exactly the same place and size, with the same white nacre belly, the same scales, the same coil and the same tail. The only change is her right side arm, the one on the right side of the picture: that arm is now stretched out and down to the right exactly like the stretched arm of image 2, with the golden bracelet on the wrist and the open hand with long black claws striking the ground at the lower right, in front of the coil. The other arm on the left keeps resting on the coil in the same place. Only two arms. Her eyes are open and gold and she shows her fangs like in image 2. The background stays one plain flat pale lavender colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ }
+}

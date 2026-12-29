@@ -1,0 +1,20 @@
+"""teste de estilo dos monstros: cinco poses do mesmo bicho numa folha"""
+import json
+from PIL import Image
+B = Image.open('/home/rcorbellini/aidlepets-bosque/docs/cenas/bosque/pintura.png').convert('RGB')
+B.crop((0, 0, 376, 300)).resize((752, 600), Image.NEAREST).save('mon/estilo-bosque.png')
+V = Image.open('/home/rcorbellini/aidlepets-bosque/docs/cenas/vulcao/pintura.png').convert('RGB'); V.crop((0, 300, 376, 600)).resize((752, 600), Image.NEAREST).save('mon/estilo-vulcao.png')
+EST = "Clean video game sprite sheet painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, light from the upper left, muted hazy colours with one saturated glowing accent. "
+FIM = " Exactly the same creature, the same size and the same colours in all five poses, evenly spaced in one single row, every pose complete with empty space around it. Simple bold readable silhouette, big expressive eyes, fierce but charming little monster. The background is one plain flat pale lavender colour, empty, with no floor, no cast shadows, no frames and no lines. No text, no letters, no numbers, no user interface."
+def folha(desc, p1, p2, p3, p4, p5): return EST + f"The sheet shows one small monster five times in a row, always facing right in a slightly high three-quarter side view: {desc}. From left to right: 1) {p1}; 2) {p2}; 3) {p3}; 4) {p4}; 5) {p5}." + FIM
+M = {
+ 'magmazinho': folha("a little hopping blob of molten lava with dark cracked basalt plates sitting on its back like a broken shell, glowing orange cracks, angry bright yellow eyes and a small flame on top", "sitting still, squat and round", "leaping in the air, body stretched tall", "squashed low and leaning back, cheeks puffed, about to attack", "lunging forward with a huge wide open glowing mouth, spitting embers", "hurt, knocked backwards, eyes shut tight"),
+ 'caranguejo': folha("a sturdy little crab with a domed teal shell, one enormous right claw and one tiny claw, eyes on short stalks, eyebrows angry", "standing, claws low", "walking, legs mid-step", "rearing back with the enormous claw raised high and open", "striking forward, the enormous claw snapping shut far in front of it", "hurt, knocked backwards, eyes shut tight"),
+ 'joaninha': folha("a round chubby ladybug knight with a big glossy green shell with dark spots, small dark head with two angry cream eyes, short antennae and six stubby legs", "standing", "walking, legs mid-step", "crouched low, shell half open, wings buzzing, about to charge", "charging forward head first, body stretched, wings open", "hurt, knocked backwards, eyes shut tight"),
+ 'morcego': folha("a round fluffy purple bat with enormous pink-lined ears, big angry yellow eyes, two white fangs and ragged membrane wings", "flying with wings raised high", "flying with wings pushed down low", "wings pulled far back, mouth closed, about to dive", "diving forward with a wide open mouth showing its fangs, wings swept back", "hurt, wings crumpled, eyes shut tight"),
+ 'tatu': folha("a stocky armadillo with a huge banded basalt shell with glowing orange lava lines between the bands, small brown snout, tiny angry eyes, thick claws", "standing", "walking, legs mid-step", "crouched and curling up, about to roll", "rolled up into a spinning armored ball, shell only", "hurt, knocked backwards, eyes shut tight"),
+ 'fumarola': folha("a floating smoke ghost made of dark grey billowing smoke with two hollow glowing orange eyes and an ember glowing inside its chest, no legs, a wispy tail of smoke", "floating calmly", "floating, body leaning and tail swaying the other way", "pulled back and swollen, chest glowing bright, about to attack", "stretched forward with two smoky arms and a wide open burning mouth", "hurt, torn apart in wisps, eyes shut tight"),
+}
+P = {}
+for k, t in M.items(): P[k] = dict(cru=1, w=1280, h=320, n=6, refs=['mon/estilo-vulcao.png' if k in ('magmazinho', 'tatu', 'fumarola') else 'mon/estilo-bosque.png'], p=t)
+json.dump(P, open('p80.json', 'w'), ensure_ascii=False, indent=1); print(len(P))

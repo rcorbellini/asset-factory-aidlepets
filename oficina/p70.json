@@ -1,0 +1,24 @@
+{
+ "desembarque": {
+  "cru": 1,
+  "w": 960,
+  "h": 432,
+  "n": 6,
+  "refs": [
+   "planta/_ref-praia1.png",
+   "planta/_ref-praia2.png"
+  ],
+  "p": "Hand-pixeled game background in exactly the same art style, brush language and pixel density as the reference images: soft low-contrast ground with large smooth patches, thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, a few tiny warm lights. A wide horizontal view of the shore of a wild tropical island in the morning, seen from slightly above in a three-quarter view. The whole left third of the picture, from the top edge to the bottom edge, is clear teal sea, deeper at the far left and turquoise near the shore. The shoreline runs down the picture from the top to the bottom, gently curved, with white foam and a band of wet sand. The right two thirds are a wide empty beach of pale golden sand with large soft dune shapes and lilac shadows, calm in the middle. Behind the beach, along the top right, the edge of a dense jungle with leaning palm trees, big banana leaves and red hibiscus flowers. In the bottom right corner a piece of driftwood and beach grass. No characters, no people, no animals, no footprints, no text, no letters, no user interface, no frame."
+ },
+ "costa": {
+  "cru": 1,
+  "w": 960,
+  "h": 432,
+  "n": 6,
+  "refs": [
+   "planta/_ref-praia1.png",
+   "planta/_ref-praia2.png"
+  ],
+  "p": "Hand-pixeled game background in exactly the same art style, brush language and pixel density as the reference images: soft low-contrast ground with large smooth patches, thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, a few tiny warm lights. A wide horizontal view of a quiet beach in the morning, seen from slightly above in a three-quarter view. The left third of the picture is a beach of pale golden sand with large soft dune shapes and lilac shadows, with one leaning palm tree and a few smooth grey rocks near the top left corner. The shoreline runs down the picture from the top edge to the bottom edge, gently curved, with white foam and a band of wet sand. The whole right two thirds of the picture, from the top edge to the bottom edge, are open sea seen from above, turquoise near the shore and deep teal far from it, with large soft patches and a few short light glints, completely empty. In the bottom left corner big dark leaves with a red hibiscus flower. No characters, no people, no animals, no footprints, no text, no letters, no user interface, no frame."
+ }
+}

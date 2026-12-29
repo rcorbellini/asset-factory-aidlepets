@@ -1,0 +1,12 @@
+{
+ "Pr": {
+  "cru": 1,
+  "w": 800,
+  "h": 400,
+  "n": 6,
+  "refs": [
+   "planta/bancas/estilo.png"
+  ],
+  "p": "A sprite sheet with eight small separate wooden wall shelves in a grid of four columns and two rows, in exactly the same hand-pixeled art style, brush language and pixel density as the market stalls of image 1: thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, light from the upper left. Each shelf is one short horizontal brown wooden plank with a few small goods standing on it. First row, left to right: a shelf with three small jam jars, red, yellow and purple, with white lids; a shelf with three small potion bottles, red, blue and green, with corks; a shelf with three thread spools, pink, blue and yellow; a shelf with two small iron helmets. Second row, left to right: a shelf with a bunch of carrots and a honey jar; a shelf with three small potion bottles, yellow, purple and pink, with corks; a shelf with two small paint pots, green and pink; a shelf with two small red shields with a golden cross. Seen exactly from the front. Each shelf is alone, small, centred in its own cell and never touches the others. The background is one plain flat pale lavender colour, empty, with no wall, no floor and no cast shadows. No characters, no people, no animals, no text, no letters, no numbers, no user interface."
+ }
+}

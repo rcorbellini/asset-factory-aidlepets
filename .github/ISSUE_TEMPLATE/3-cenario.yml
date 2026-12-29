@@ -1,0 +1,67 @@
+name: Cenário
+description: Muda a luz, a estação ou um detalhe de um lugar do jogo, ou propõe um lugar novo.
+title: "[Cenário] "
+body:
+- type: markdown
+  attributes:
+    value: |-
+      Num lugar que já existe, **cada coisa fica onde está**, porque o jogo usa os caminhos e os objetos dele. Peça a luz, a estação ou um detalhe.
+
+      Um lugar novo sai só como proposta de pintura: os caminhos e os objetos se fazem depois, numa sessão.
+
+      O pedido e as pinturas ficam **públicos**. Use só imagem nossa: nada de outro jogo.
+- type: dropdown
+  id: lugar
+  attributes:
+    label: Lugar
+    options:
+    - Rancho
+    - Praça
+    - Campo de treino
+    - Feira
+    - Bosque
+    - Praia
+    - Pântano
+    - Geleira
+    - Dunas
+    - Cidadela do céu
+    - Abismo
+    - Vulcão
+    - Pico
+    - Gruta
+    - Pedreira
+    - Forte
+    - Arena
+    - Lugar novo
+    default: 0
+  validations:
+    required: true
+- type: textarea
+  id: texto
+  attributes:
+    label: O que muda, ou como é
+    description: Para um lugar novo, conte o marco dele, o chão e o que há nas bordas.
+    placeholder: 'Fim de tarde de outono: folhas laranja no chão, luz dourada e baixa. As sombras são castanhas, nunca azuis.'
+  validations:
+    required: true
+- type: dropdown
+  id: quantas
+  attributes:
+    label: Quantas propostas
+    description: Uma imagem por proposta, com sementes seguidas.
+    options:
+    - "1"
+    - "2"
+    - "3"
+    - "4"
+    default: 3
+  validations:
+    required: true
+- type: input
+  id: semente
+  attributes:
+    label: Primeira semente
+    description: Opcional. O mesmo pedido com outra semente dá outras propostas. Em branco, começa na 1.
+    placeholder: "5"
+  validations:
+    required: false

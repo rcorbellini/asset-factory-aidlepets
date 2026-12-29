@@ -1,4 +1,4 @@
-name: Pedido de asset
+name: Pedido de arte
 on:
   issues:
     types: [opened, reopened]
@@ -6,25 +6,20 @@ permissions:
   issues: write
 jobs:
   fila:
+    # só o dono pede, e só pelos formulários. A pintura é no PC dele: aqui o pedido só ganha a etiqueta da fila
     if: >-
       github.repository == 'rcorbellini/asset-factory-aidlepets' &&
       github.event.issue.user.id == 151217 &&
       github.actor == github.repository_owner &&
       (
-        (startsWith(github.event.issue.title, '[Personagem]') && contains(github.event.issue.body, '### Nome da espécie')) ||
-        (startsWith(github.event.issue.title, '[Cenário]') && contains(github.event.issue.body, '### Cenário')) ||
-        (startsWith(github.event.issue.title, '[Cenário novo]') && contains(github.event.issue.body, '### Nome do cenário')) ||
-        (startsWith(github.event.issue.title, '[Peça]') && contains(github.event.issue.body, '### Tipo de peça')) ||
-        (startsWith(github.event.issue.title, '[Atualizar]') && contains(github.event.issue.body, '### Commit esperado')) ||
-        (startsWith(github.event.issue.title, '[Instalar]') && contains(github.event.issue.body, '### O que instalar')) ||
-        (startsWith(github.event.issue.title, '[Cenário 3D]') && contains(github.event.issue.body, '### Nome do layout')) ||
-        (startsWith(github.event.issue.title, '[Escolher pintura]') && contains(github.event.issue.body, '### Pintura escolhida')) ||
-        (startsWith(github.event.issue.title, '[Asset]') && contains(github.event.issue.body, '### Entrega'))
+        (startsWith(github.event.issue.title, '[Pintura]') && contains(github.event.issue.body, '### Como é')) ||
+        (startsWith(github.event.issue.title, '[Variar]') && contains(github.event.issue.body, '### O que muda')) ||
+        (startsWith(github.event.issue.title, '[Cenário]') && contains(github.event.issue.body, '### Lugar'))
       )
     runs-on: ubuntu-latest
     timeout-minutes: 2
     steps:
-      - name: Encaminhar à fila de geração
+      - name: Põe na fila da pintura
         env:
           GH_TOKEN: ${{ github.token }}
           NUMBER: ${{ github.event.issue.number }}

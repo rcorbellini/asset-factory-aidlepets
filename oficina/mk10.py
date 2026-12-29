@@ -1,0 +1,6 @@
+import json
+EST=("in exactly the same hand-pixeled art style, brush language and pixel density as image 2: soft low-contrast ground with large ragged patches, thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, a few tiny warm lights. The light is a little warmer than in image 2: a calm late afternoon. ")
+KEEP="Keep the same layout and the same objects of image 1, each one in the same position and at the same small size, with the wide open empty ground in the middle. "
+N=" No characters, no people, no animals, no text, no user interface."
+D={'feira':"A cheerful market square: narrow plaster houses painted ochre, coral and pale blue with orange tiled roofs, hanging flowers, bunting and warm windows along the top, houses on both sides, a stone gate arch at the bottom. The huge empty square is calm worn stone paving in muted greyish beige, medium brightness, very low contrast, soft large ragged patches of shade and only a few faint cobble lines here and there. No market stalls, the square is empty."}
+json.dump({k:{'p':"Repaint the place shown in image 1 "+EST+KEEP+w+N,'refs':[f'planta/{k}-off.png','bosque-base.png']} for k,w in D.items()},open('p10.json','w'))

@@ -1,0 +1,123 @@
+{
+ "ent-fb": {
+  "cru": 1,
+  "w": 672,
+  "h": 576,
+  "n": 8,
+  "refs": [
+   "chf/limpo/ent-b.png",
+   "chf/limpo/ent-f.png"
+  ],
+  "p": "The same picture as image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark navy outlines and colours: the same ancient walking tree with the face carved in its bent trunk, spread roots, a big green canopy on its back and one long branch arm, in exactly the same pose, the same place and the same size as image 1, with exactly the same limbs. The only change: now it is badly hurt with the same wounds and the same colours as the creature of image 2: badly hurt: its canopy turned yellow and brown like in autumn with big bare gaps and many leaves missing, one big branch broken with a pale splintered end, deep cracks in the bark, its amber eyes burning red. Nothing flies around it, no debris, no particles, no fire and no smoke. The background stays one plain flat pale lavender colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "ent-fc": {
+  "cru": 1,
+  "w": 672,
+  "h": 576,
+  "n": 8,
+  "refs": [
+   "chf/limpo/ent-c.png",
+   "chf/limpo/ent-f.png"
+  ],
+  "p": "The same picture as image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark navy outlines and colours: the same ancient walking tree with the face carved in its bent trunk, spread roots, a big green canopy on its back and one long branch arm, in exactly the same pose, the same place and the same size as image 1, with exactly the same limbs. The only change: now it is badly hurt with the same wounds and the same colours as the creature of image 2: badly hurt: its canopy turned yellow and brown like in autumn with big bare gaps and many leaves missing, one big branch broken with a pale splintered end, deep cracks in the bark, its amber eyes burning red. Nothing flies around it, no debris, no particles, no fire and no smoke. The background stays one plain flat pale lavender colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "ent-fd": {
+  "cru": 1,
+  "w": 672,
+  "h": 576,
+  "n": 8,
+  "refs": [
+   "chf/limpo/ent-d.png",
+   "chf/limpo/ent-f.png"
+  ],
+  "p": "The same picture as image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark navy outlines and colours: the same ancient walking tree with the face carved in its bent trunk, spread roots, a big green canopy on its back and one long branch arm, in exactly the same pose, the same place and the same size as image 1, with exactly the same limbs. The only change: now it is badly hurt with the same wounds and the same colours as the creature of image 2: badly hurt: its canopy turned yellow and brown like in autumn with big bare gaps and many leaves missing, one big branch broken with a pale splintered end, deep cracks in the bark, its amber eyes burning red. It is exhausted and its eyes are almost closed. Nothing flies around it, no debris, no particles, no fire and no smoke. The background stays one plain flat pale lavender colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "reigosma-fe": {
+  "cru": 1,
+  "w": 672,
+  "h": 576,
+  "n": 8,
+  "refs": [
+   "chf/limpo/reigosma-e.png",
+   "chf/limpo/reigosma-f.png"
+  ],
+  "p": "The same picture as image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark navy outlines and colours: the same gigantic mother slime made of pearly lilac jelly with heavy eyelids and two see-through jelly bubbles full of baby slimes on her back, in exactly the same pose, the same place and the same size as image 1, with exactly the same limbs. The only change: now it is badly hurt with the same wounds and the same colours as the creature of image 2: badly hurt: the two bubbles on her back have burst and hang empty in torn shreds, there are dents and drips of jelly all over her body, dark tired rings under her half-closed eyes. Nothing flies around it, no debris, no particles, no fire and no smoke. The background stays one plain flat pale lavender colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "reigosma-fb": {
+  "cru": 1,
+  "w": 672,
+  "h": 576,
+  "n": 8,
+  "refs": [
+   "chf/limpo/reigosma-b.png",
+   "chf/limpo/reigosma-f.png"
+  ],
+  "p": "The same picture as image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark navy outlines and colours: the same gigantic mother slime made of pearly lilac jelly with heavy eyelids and two see-through jelly bubbles full of baby slimes on her back, in exactly the same pose, the same place and the same size as image 1, with exactly the same limbs. The only change: now it is badly hurt with the same wounds and the same colours as the creature of image 2: badly hurt: the two bubbles on her back have burst and hang empty in torn shreds, there are dents and drips of jelly all over her body, dark tired rings under her half-closed eyes. Nothing flies around it, no debris, no particles, no fire and no smoke. The background stays one plain flat pale lavender colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "reigosma-fc": {
+  "cru": 1,
+  "w": 672,
+  "h": 576,
+  "n": 8,
+  "refs": [
+   "chf/limpo/reigosma-c.png",
+   "chf/limpo/reigosma-f.png"
+  ],
+  "p": "The same picture as image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark navy outlines and colours: the same gigantic mother slime made of pearly lilac jelly with heavy eyelids and two see-through jelly bubbles full of baby slimes on her back, in exactly the same pose, the same place and the same size as image 1, with exactly the same limbs. The only change: now it is badly hurt with the same wounds and the same colours as the creature of image 2: badly hurt: the two bubbles on her back have burst and hang empty in torn shreds, there are dents and drips of jelly all over her body, dark tired rings under her half-closed eyes. Nothing flies around it, no debris, no particles, no fire and no smoke. The background stays one plain flat pale lavender colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "reigosma-fd": {
+  "cru": 1,
+  "w": 672,
+  "h": 576,
+  "n": 8,
+  "refs": [
+   "chf/limpo/reigosma-d.png",
+   "chf/limpo/reigosma-f.png"
+  ],
+  "p": "The same picture as image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark navy outlines and colours: the same gigantic mother slime made of pearly lilac jelly with heavy eyelids and two see-through jelly bubbles full of baby slimes on her back, in exactly the same pose, the same place and the same size as image 1, with exactly the same limbs. The only change: now it is badly hurt with the same wounds and the same colours as the creature of image 2: badly hurt: the two bubbles on her back have burst and hang empty in torn shreds, there are dents and drips of jelly all over her body, dark tired rings under her half-closed eyes. It is exhausted and its eyes are almost closed. Nothing flies around it, no debris, no particles, no fire and no smoke. The background stays one plain flat pale lavender colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "devoradorrei-fe": {
+  "cru": 1,
+  "w": 672,
+  "h": 576,
+  "n": 8,
+  "refs": [
+   "chf/limpo/devoradorrei-e.png",
+   "chf/limpo/devoradorrei-f.png"
+  ],
+  "p": "The same picture as image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark navy outlines and colours: the same gigantic abyssal angler fish with an enormous mouth, slate-blue plates and a glowing amber lantern on a stalk, in exactly the same pose, the same place and the same size as image 1, with exactly the same limbs. The only change: now it is badly hurt with the same wounds and the same colours as the creature of image 2: badly hurt: two fangs broken, the back plates cracked and one missing, a torn fin, scars on the jaw, the lantern flickering dim orange, its eye red with rage. Nothing flies around it, no debris, no particles, no fire and no smoke. The background stays one plain flat pale lavender colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "devoradorrei-fb": {
+  "cru": 1,
+  "w": 672,
+  "h": 576,
+  "n": 8,
+  "refs": [
+   "chf/limpo/devoradorrei-b.png",
+   "chf/limpo/devoradorrei-f.png"
+  ],
+  "p": "The same picture as image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark navy outlines and colours: the same gigantic abyssal angler fish with an enormous mouth, slate-blue plates and a glowing amber lantern on a stalk, in exactly the same pose, the same place and the same size as image 1, with exactly the same limbs. The only change: now it is badly hurt with the same wounds and the same colours as the creature of image 2: badly hurt: two fangs broken, the back plates cracked and one missing, a torn fin, scars on the jaw, the lantern flickering dim orange, its eye red with rage. Nothing flies around it, no debris, no particles, no fire and no smoke. The background stays one plain flat pale lavender colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "devoradorrei-fc": {
+  "cru": 1,
+  "w": 672,
+  "h": 576,
+  "n": 8,
+  "refs": [
+   "chf/limpo/devoradorrei-c.png",
+   "chf/limpo/devoradorrei-f.png"
+  ],
+  "p": "The same picture as image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark navy outlines and colours: the same gigantic abyssal angler fish with an enormous mouth, slate-blue plates and a glowing amber lantern on a stalk, in exactly the same pose, the same place and the same size as image 1, with exactly the same limbs. The only change: now it is badly hurt with the same wounds and the same colours as the creature of image 2: badly hurt: two fangs broken, the back plates cracked and one missing, a torn fin, scars on the jaw, the lantern flickering dim orange, its eye red with rage. Nothing flies around it, no debris, no particles, no fire and no smoke. The background stays one plain flat pale lavender colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "devoradorrei-fd": {
+  "cru": 1,
+  "w": 672,
+  "h": 576,
+  "n": 8,
+  "refs": [
+   "chf/limpo/devoradorrei-d.png",
+   "chf/limpo/devoradorrei-f.png"
+  ],
+  "p": "The same picture as image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark navy outlines and colours: the same gigantic abyssal angler fish with an enormous mouth, slate-blue plates and a glowing amber lantern on a stalk, in exactly the same pose, the same place and the same size as image 1, with exactly the same limbs. The only change: now it is badly hurt with the same wounds and the same colours as the creature of image 2: badly hurt: two fangs broken, the back plates cracked and one missing, a torn fin, scars on the jaw, the lantern flickering dim orange, its eye red with rage. It is exhausted and its eyes are almost closed. Nothing flies around it, no debris, no particles, no fire and no smoke. The background stays one plain flat pale lavender colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ }
+}

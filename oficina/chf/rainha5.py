@@ -1,0 +1,15 @@
+"""a Rainha das Doze: o corpo em cada jeito (furiosa, ferida, cansada, os braços que batem) e o que fica. uso: rainha5.py pNN.json"""
+import json, sys
+FUNDO = " The background stays one plain flat pale lavender colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+JEITO = "in exactly the same hand-pixeled art style, brush language, pixel density, thin dark navy outlines and colours as image 1"
+MESMA = f"The same cobra queen of image 1, {JEITO}, exactly the same creature in exactly the same place and size, the same coiled body, the same big round hood with golden rim, golden ribs and exactly twelve jewels in golden points, the same nacre belly, without arms"
+I, H, F = 'r105/rainha4-I_64.png', 'r105/rainha4-H_64.png', 'r102/rainha3-F_33.png'
+P = {
+ 'furia': dict(refs=[I], p=f"{MESMA}. But now she is furious: both eyes wide open and glowing bright gold, her mouth wide open hissing with two long ivory fangs and a glowing coral-red throat, and the dark membrane of the hood glows with warm coral-red light between the golden ribs."),
+ 'ferida': dict(refs=[I], p=f"{MESMA}. But now she is badly hurt and still proud: the membrane of the hood is torn with three big ragged holes, long dark cracks run across her nacre belly with coral-red light shining out of them, deep scars on her scales, dents in the golden rim, one eye closed and the other eye open and glowing gold."),
+ 'cansada': dict(refs=[I], p=f"{MESMA}. But now she is exhausted: her head hangs low in front of her chest with the eyes closed and the mouth a little open, her neck bent like a wilted flower, the light of her nacre belly is dull."),
+ 'bate': dict(refs=[H, F], p=f"The same cobra queen of image 1, {JEITO}, exactly the same creature in exactly the same place and size, the same coiled body, the same hood with golden rim and exactly twelve jewels. But now both long arms reach forward over the front of her coiled body and her big dark curved claws are slammed on the ground in front of it, digging into the floor, her golden eyes open and furious, her mouth open."),
+ 'ninho': dict(refs=[I], p=f"No snake and no creature any more, {JEITO}. Only what is left after the queen of image 1 went back into the ground: a low round nest made of her shed empty wine-red scaly skin coiled in one ring, a broken piece of the golden rim with three jewels lying on it, and in the middle one big shiny egg of white nacre with a few coral-red spots standing upright, glowing softly. No head, no eyes, no hood."),
+ 'ovo': dict(refs=[I], p=f"No snake and no creature, {JEITO}. Only one single big egg standing upright in the middle of the picture, made of the same pearly nacre as the belly of image 1, white with soft lilac shadows and light blue and pink reflections, with five coral-red round spots and a thin golden ring of small leaves holding it at the bottom. No head, no eyes, no body."),
+}
+json.dump({f'corpo-{k}': dict(cru=1, w=640, h=640, n=8, refs=v['refs'], p=v['p'] + FUNDO) for k, v in P.items()}, open(sys.argv[1], 'w'), indent=1); print(len(P))

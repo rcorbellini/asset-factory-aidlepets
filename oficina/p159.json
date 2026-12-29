@@ -1,0 +1,22 @@
+{
+ "golem-mare": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 8,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "One single creature standing alone in the middle of an empty picture. It is a chunky living statue: one broad block of a body with the face on its upper part and no neck, two very thick heavy arms with big round fists hanging almost to the ground and held away from the body, and two short thick legs apart from each other. Its whole body is one single giant round scallop seashell in ocean blue and cream, standing upright like a shield, with deep ribs that open like a fan and a wavy scalloped top edge, and the face sits right in the middle of the shell, with no separate head; its arms and legs are smooth wet blue-grey river pebbles, a small branch of coral pink grows from the top edge, and a white pearl shines below the face. It wears a plain cream cotton ribbon tied around one of its wrists, with two loose ends. It is the hero of a cozy adventure game, a beloved gentle companion that lives with a family: friendly and brave, never scary, with a very big head and two very large round shiny eyes far apart, each with a coloured iris and one white glint, and a small closed mouth. Three-quarter view, facing right, the whole body visible, filling most of the picture with a small empty margin all around. It is painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1. Its colours are clean, bright and luminous, with soft shading in a few clear tones and a thin warm rim of light along the upper left edge. The thin outline is a dark tone of the colour of the body itself, warm and never black. The background is one plain flat pale grey-lilac colour, completely empty: no floor, no cast shadow, no frame, no lines and no text."
+ },
+ "golem-raio": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 8,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "One single creature standing alone in the middle of an empty picture. It is a chunky living statue: one broad block of a body with the face on its upper part and no neck, two very thick heavy arms with big round fists hanging almost to the ground and held away from the body, and two short thick legs apart from each other. Its whole body is one single rough block of translucent golden amber with flat chipped facets like a big uncut gemstone, and the face sits on the upper part of the block, with no separate head; a jagged white-yellow spark with thin branches glows frozen deep inside its belly, its arms and legs are chunky pieces of darker honey amber, and three short pointed amber crystals grow on top like a little crown. It wears a plain cream cotton ribbon tied around one of its wrists, with two loose ends. It is the hero of a cozy adventure game, a beloved gentle companion that lives with a family: friendly and brave, never scary, with a very big head and two very large round shiny eyes far apart, each with a coloured iris and one white glint, and a small closed mouth. Three-quarter view, facing right, the whole body visible, filling most of the picture with a small empty margin all around. It is painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1. Its colours are clean, bright and luminous, with soft shading in a few clear tones and a thin warm rim of light along the upper left edge. The thin outline is a dark tone of the colour of the body itself, warm and never black. The background is one plain flat pale grey-lilac colour, completely empty: no floor, no cast shadow, no frame, no lines and no text."
+ }
+}

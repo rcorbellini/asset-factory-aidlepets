@@ -1,0 +1,17 @@
+name: Testes
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  testes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: ln -s "$PWD/oficina" "$HOME/gerador-cenarios"
+      - run: uv run -q ruff check .
+      - run: uv run -q pytest -q

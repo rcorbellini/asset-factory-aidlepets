@@ -1,0 +1,46 @@
+{
+ "berrante-b": {
+  "cru": 1,
+  "w": 512,
+  "h": 512,
+  "n": 8,
+  "refs": [
+   "mon/estilo-praca.png",
+   "itens/guia-berrante.png"
+  ],
+  "p": "Video game item icon painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: big chunky pixels, simple clean clusters of three or four tones, rich warm colours with soft purple-tinted shadows, light from the upper left, a thin very dark warm outline. Large simple shapes that read at a very small size, no tiny details. Image 2 is a flat drawing of one curved blowing horn: keep exactly its shape, its size, its position and its open round mouth at the upper right and its narrow mouthpiece at the upper left, but repaint it completely in the pixel art style of image 1, with rich volume and texture. The horn is cream-white ivory with a few soft brown growth lines near the thin end, a bright golden mouthpiece and a golden rim all around the open mouth; the inside of the mouth is dark brown. One single object, alone and centred. No creature, no person, no hand. The background is one plain flat pale peach colour, completely empty: no floor, no cast shadow, no frame, no lines and no text."
+ },
+ "berrante_reforco-b": {
+  "cru": 1,
+  "w": 512,
+  "h": 512,
+  "n": 8,
+  "refs": [
+   "mon/estilo-praca.png",
+   "itens/guia-berrante.png"
+  ],
+  "p": "Video game item icon painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: big chunky pixels, simple clean clusters of three or four tones, rich warm colours with soft purple-tinted shadows, light from the upper left, a thin very dark warm outline. Large simple shapes that read at a very small size, no tiny details. Image 2 is a flat drawing of one curved blowing horn: keep exactly its shape, its size, its position and its open round mouth at the upper right and its narrow mouthpiece at the upper left, but repaint it completely in the pixel art style of image 1, with rich volume and texture. The horn is dark blue-grey iron, like the iron gate of a wall, with an iron rim around the open mouth, a bronze mouthpiece, and one very wide orange bronze band with big round rivets that wraps around the middle of the horn; the inside of the mouth is almost black. One single object, alone and centred. No creature, no person, no hand. The background is one plain flat pale peach colour, completely empty: no floor, no cast shadow, no frame, no lines and no text."
+ },
+ "berrante_comando-b": {
+  "cru": 1,
+  "w": 512,
+  "h": 512,
+  "n": 8,
+  "refs": [
+   "mon/estilo-praca.png",
+   "itens/guia-berrante.png"
+  ],
+  "p": "Video game item icon painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: big chunky pixels, simple clean clusters of three or four tones, rich warm colours with soft purple-tinted shadows, light from the upper left, a thin very dark warm outline. Large simple shapes that read at a very small size, no tiny details. Image 2 is a flat drawing of one curved blowing horn: keep exactly its shape, its size, its position and its open round mouth at the upper right and its narrow mouthpiece at the upper left, but repaint it completely in the pixel art style of image 1, with rich volume and texture. The horn is bright crimson red lacquer like a war banner, with a golden mouthpiece and a golden rim around the open mouth, and one big golden tassel on a short golden cord that hangs down from the middle of the horn; the inside of the mouth is very dark red. One single object, alone and centred. No creature, no person, no hand. The background is one plain flat pale peach colour, completely empty: no floor, no cast shadow, no frame, no lines and no text."
+ },
+ "berrante_rancho-b": {
+  "cru": 1,
+  "w": 512,
+  "h": 512,
+  "n": 8,
+  "refs": [
+   "mon/estilo-praca.png",
+   "itens/guia-berrante.png"
+  ],
+  "p": "Video game item icon painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: big chunky pixels, simple clean clusters of three or four tones, rich warm colours with soft purple-tinted shadows, light from the upper left, a thin very dark warm outline. Large simple shapes that read at a very small size, no tiny details. Image 2 is a flat drawing of one curved blowing horn: keep exactly its shape, its size, its position and its open round mouth at the upper right and its narrow mouthpiece at the upper left, but repaint it completely in the pixel art style of image 1, with rich volume and texture. The horn is warm brown walnut wood with visible grain, with a dark iron mouthpiece and a plain wooden rim around the open mouth, and one thick braided yellow straw strap that makes a tall arc above the horn, tied to the mouthpiece on the left and to the rim on the right; the inside of the mouth is very dark brown. One single object, alone and centred. No creature, no person, no hand. The background is one plain flat pale peach colour, completely empty: no floor, no cast shadow, no frame, no lines and no text."
+ }
+}

@@ -1,0 +1,99 @@
+name: Pintura nova
+description: Um bichinho, um monstrinho, um chefão, um item, uma magia ou um ícone, no nosso traço.
+title: "[Pintura] "
+body:
+- type: markdown
+  attributes:
+    value: |-
+      Conte só **o que é a coisa**, em português mesmo. O traço, a luz, a pose e o fundo já são os nossos.
+
+      Você recebe a folha com as propostas e um ZIP com a pintura inteira, a recortada e a do tamanho do jogo. Nada entra no jogo sozinho.
+
+      O pedido e as pinturas ficam **públicos**. Use só imagem nossa: nada de outro jogo.
+- type: dropdown
+  id: tipo
+  attributes:
+    label: O que é
+    description: Decide a medida, a pose e o molde.
+    options:
+    - Bichinho
+    - Monstrinho
+    - Chefão
+    - Item ou equipamento
+    - Comida
+    - Coisa do rancho ou baú
+    - Magia em quatro momentos
+    - Ícone de talento
+    default: 0
+  validations:
+    required: true
+- type: textarea
+  id: texto
+  attributes:
+    label: Como é
+    description: A forma, a matéria, as cores e a peça que a faz única. Duas ou três frases bastam.
+    placeholder: Uma chaleira velha de ferro viva, com pernas curtas de caranguejo e brasa acesa por dentro. Solta vapor quando fica zangada.
+  validations:
+    required: true
+- type: dropdown
+  id: lugar
+  attributes:
+    label: De onde é
+    description: A pintura desse lugar empresta o traço e a luz. Para o que é de todo lugar, use a Praça.
+    options:
+    - Praça
+    - Bosque
+    - Praia
+    - Pântano
+    - Geleira
+    - Dunas
+    - Cidadela do céu
+    - Abismo
+    - Vulcão
+    - Pico
+    - Gruta
+    - Pedreira
+    default: 0
+  validations:
+    required: true
+- type: dropdown
+  id: fundo
+  attributes:
+    label: Cor do fundo
+    description: O fundo é tirado depois. Troque se a coisa tiver a mesma cor dele.
+    options:
+    - Automática
+    - Lilás
+    - Pêssego
+    - Verde-sálvia
+    default: 0
+  validations:
+    required: true
+- type: textarea
+  id: imagem
+  attributes:
+    label: Referência nossa
+    description: Opcional. Arraste um PNG, JPG ou WebP de até 8 MB com um desenho nosso para partir dele.
+  validations:
+    required: false
+- type: dropdown
+  id: quantas
+  attributes:
+    label: Quantas propostas
+    description: Uma imagem por proposta, com sementes seguidas.
+    options:
+    - "1"
+    - "2"
+    - "3"
+    - "4"
+    default: 3
+  validations:
+    required: true
+- type: input
+  id: semente
+  attributes:
+    label: Primeira semente
+    description: Opcional. O mesmo pedido com outra semente dá outras propostas. Em branco, começa na 1.
+    placeholder: "5"
+  validations:
+    required: false

@@ -1,0 +1,22 @@
+{
+ "valeQ": {
+  "cru": 1,
+  "w": 976,
+  "h": 864,
+  "n": 6,
+  "refs": [
+   "planta/mapa/vale-v3.png"
+  ],
+  "p": "Repaint image 1 in exactly the same hand-pixeled art style, brush language and pixel density as image 1 itself: thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, a few tiny warm lights. Keep every landmark, road, river and coastline exactly in the same place, with the same size and the same colours. Only clean it up: the foot of the dark volcano blends into the purple rocky cliff below it with jagged rock steps and boulders, with no straight horizontal seam; the river flows naturally into the sea with a little white foam at its mouth; the dirt road reaches the stone entrance of the cave. No characters, no people, no animals, no text, no letters, no arrows, no user interface."
+ },
+ "fronteiraQ": {
+  "cru": 1,
+  "w": 976,
+  "h": 864,
+  "n": 6,
+  "refs": [
+   "planta/mapa/fronteira-v3.png"
+  ],
+  "p": "Repaint image 1 in exactly the same hand-pixeled art style, brush language and pixel density as image 1 itself: thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, a few tiny warm lights. Keep every landmark, road, river and coastline exactly in the same place, with the same size and the same colours. Only clean it up: at the bottom there is one single huge dark round pit in cracked purple rock, with giant curved bone ribs arching over it like the rib cage of a dead beast and glowing violet crystals growing on its rim; the sand of the desert is smooth, with only soft dune shadows; the road from the stone portal to the floating island ends at a few old stone steps under the island. No characters, no people, no animals, no text, no letters, no arrows, no user interface."
+ }
+}

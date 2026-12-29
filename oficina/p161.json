@@ -1,0 +1,162 @@
+{
+ "inseto-brasa": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 6,
+  "refs": [
+   "r154/inseto-brasa_2.png"
+  ],
+  "p": "Image 1 turned into a flat colour part map for an animator. Exactly the same creature, in exactly the same pose, the same size and the same place on the canvas as image 1, with exactly the same silhouette, but every part is now filled with one single pure flat colour, with no shading, no texture, no outline, no gradient and no face drawing: the entire head, with its whole face, its fur, its cheeks, its muzzle, its nose and its mouth, is one single pure red (255,0,0); the two antennae are pure magenta (255,0,255); each of the eyes is one pure white oval; the scarf with its loose ends is pure cyan (0,255,255); the middle part of the body, where the legs come out, is pure green (0,200,0); the whole abdomen at the left is pure yellow (255,255,0); all the legs are pure blue (0,90,255). The background is pure black. Hard clean edges between the parts. No text."
+ },
+ "inseto-mare": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 6,
+  "refs": [
+   "r154/inseto-mare_2.png"
+  ],
+  "p": "Image 1 turned into a flat colour part map for an animator. Exactly the same creature, in exactly the same pose, the same size and the same place on the canvas as image 1, with exactly the same silhouette, but every part is now filled with one single pure flat colour, with no shading, no texture, no outline, no gradient and no face drawing: the entire head, with its whole face, its fur, its cheeks, its muzzle, its nose and its mouth, is one single pure red (255,0,0); the two antennae are pure magenta (255,0,255); each of the eyes is one pure white oval; the scarf with its loose ends is pure cyan (0,255,255); the middle part of the body, where the legs come out, is pure green (0,200,0); the whole abdomen at the left is pure yellow (255,255,0); the wings are pure purple (128,0,255); all the legs are pure blue (0,90,255). The background is pure black. Hard clean edges between the parts. No text."
+ },
+ "inseto-folha": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 6,
+  "refs": [
+   "r154/inseto-folha_2.png"
+  ],
+  "p": "Image 1 turned into a flat colour part map for an animator. Exactly the same creature, in exactly the same pose, the same size and the same place on the canvas as image 1, with exactly the same silhouette, but every part is now filled with one single pure flat colour, with no shading, no texture, no outline, no gradient and no face drawing: the entire head, with its whole face, its fur, its cheeks, its muzzle, its nose and its mouth, is one single pure red (255,0,0); the two antennae are pure magenta (255,0,255); each of the eyes is one pure white oval; the scarf with its loose ends is pure cyan (0,255,255); the middle part of the body, where the legs come out, is pure green (0,200,0); the domed shell on its back with the crystal and the leaves is pure yellow (255,255,0); all the legs are pure blue (0,90,255). The background is pure black. Hard clean edges between the parts. No text."
+ },
+ "inseto-raio": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 6,
+  "refs": [
+   "r154/inseto-raio_2.png"
+  ],
+  "p": "Image 1 turned into a flat colour part map for an animator. Exactly the same creature, in exactly the same pose, the same size and the same place on the canvas as image 1, with exactly the same silhouette, but every part is now filled with one single pure flat colour, with no shading, no texture, no outline, no gradient and no face drawing: the entire head, with its whole face, its fur, its cheeks, its muzzle, its nose and its mouth, is one single pure red (255,0,0); the two antennae are pure magenta (255,0,255); each of the eyes is one pure white oval; the scarf with its loose ends is pure cyan (0,255,255); the middle part of the body, where the legs come out, is pure green (0,200,0); the whole abdomen at the left is pure yellow (255,255,0); the wings are pure purple (128,0,255); all the legs are pure blue (0,90,255). The background is pure black. Hard clean edges between the parts. No text."
+ },
+ "inseto-sombra": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 6,
+  "refs": [
+   "r154/inseto-sombra_2.png"
+  ],
+  "p": "Image 1 turned into a flat colour part map for an animator. Exactly the same creature, in exactly the same pose, the same size and the same place on the canvas as image 1, with exactly the same silhouette, but every part is now filled with one single pure flat colour, with no shading, no texture, no outline, no gradient and no face drawing: the entire head, with its whole face, its fur, its cheeks, its muzzle, its nose and its mouth, is one single pure red (255,0,0); the two antennae are pure magenta (255,0,255); each of the eyes is one pure white oval; the scarf with its loose ends is pure cyan (0,255,255); the middle part of the body, where the legs come out, is pure green (0,200,0); the whole abdomen at the left is pure yellow (255,255,0); the wings are pure purple (128,0,255); all the legs are pure blue (0,90,255). The background is pure black. Hard clean edges between the parts. No text."
+ },
+ "inseto-rocha": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 6,
+  "refs": [
+   "r154/inseto-rocha_2.png"
+  ],
+  "p": "Image 1 turned into a flat colour part map for an animator. Exactly the same creature, in exactly the same pose, the same size and the same place on the canvas as image 1, with exactly the same silhouette, but every part is now filled with one single pure flat colour, with no shading, no texture, no outline, no gradient and no face drawing: the entire head, with its whole face, its fur, its cheeks, its muzzle, its nose and its mouth, is one single pure red (255,0,0); the two antennae are pure magenta (255,0,255); each of the eyes is one pure white oval; the scarf with its loose ends is pure cyan (0,255,255); the middle part of the body, where the legs come out, is pure green (0,200,0); the domed back made of stone plates is pure yellow (255,255,0); all the legs are pure blue (0,90,255). The background is pure black. Hard clean edges between the parts. No text."
+ },
+ "inseto-neutro": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 6,
+  "refs": [
+   "r154/inseto-neutro_2.png"
+  ],
+  "p": "Image 1 turned into a flat colour part map for an animator. Exactly the same creature, in exactly the same pose, the same size and the same place on the canvas as image 1, with exactly the same silhouette, but every part is now filled with one single pure flat colour, with no shading, no texture, no outline, no gradient and no face drawing: the entire head, with its whole face, its fur, its cheeks, its muzzle, its nose and its mouth, is one single pure red (255,0,0); the two antennae are pure magenta (255,0,255); each of the eyes is one pure white oval; the scarf with its loose ends is pure cyan (0,255,255); the middle part of the body, where the legs come out, is pure green (0,200,0); the last two round segments of the body, at the left end, is pure yellow (255,255,0); all the legs are pure blue (0,90,255). The background is pure black. Hard clean edges between the parts. No text."
+ },
+ "golem-brasa": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 6,
+  "refs": [
+   "r154/golem-brasa_1.png"
+  ],
+  "p": "Image 1 turned into a flat colour part map for an animator. Exactly the same creature, in exactly the same pose, the same size and the same place on the canvas as image 1, with exactly the same silhouette, but every part is now filled with one single pure flat colour, with no shading, no texture, no outline, no gradient and no face drawing: the whole block of the body together with the face, the cheeks, the nose, the mouth and the belly is one single pure red (255,0,0); the milky quartz crystals on the shoulders are pure magenta (255,0,255); each of the eyes is one pure white oval; the ribbon with its loose ends is pure cyan (0,255,255); the whole tail is pure yellow (255,255,0); both arms, from the shoulder to the hand, are pure purple (128,0,255); both legs with their feet are pure blue (0,90,255). The background is pure black. Hard clean edges between the parts. No text."
+ },
+ "golem-folha": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 6,
+  "refs": [
+   "r154/golem-folha_3.png"
+  ],
+  "p": "Image 1 turned into a flat colour part map for an animator. Exactly the same creature, in exactly the same pose, the same size and the same place on the canvas as image 1, with exactly the same silhouette, but every part is now filled with one single pure flat colour, with no shading, no texture, no outline, no gradient and no face drawing: the whole block of the body together with the face, the cheeks, the nose, the mouth and the belly is one single pure red (255,0,0); the sprout with the flower on top is pure magenta (255,0,255); each of the eyes is one pure white oval; the ribbon with its loose ends is pure cyan (0,255,255); the whole tail is pure yellow (255,255,0); both arms, from the shoulder to the hand, are pure purple (128,0,255); both legs with their feet are pure blue (0,90,255). The background is pure black. Hard clean edges between the parts. No text."
+ },
+ "golem-rocha": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 6,
+  "refs": [
+   "r154/golem-rocha_1.png"
+  ],
+  "p": "Image 1 turned into a flat colour part map for an animator. Exactly the same creature, in exactly the same pose, the same size and the same place on the canvas as image 1, with exactly the same silhouette, but every part is now filled with one single pure flat colour, with no shading, no texture, no outline, no gradient and no face drawing: the whole block of the body together with the face, the cheeks, the nose, the mouth and the belly is one single pure red (255,0,0); the bushes and the little tree on top are pure magenta (255,0,255); each of the eyes is one pure white oval; the ribbon with its loose ends is pure cyan (0,255,255); the whole tail is pure yellow (255,255,0); both arms, from the shoulder to the hand, are pure purple (128,0,255); both legs with their feet are pure blue (0,90,255). The background is pure black. Hard clean edges between the parts. No text."
+ },
+ "anfibio-brasa": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 6,
+  "refs": [
+   "r154/anfibio-brasa_2.png"
+  ],
+  "p": "Image 1 turned into a flat colour part map for an animator. Exactly the same creature, in exactly the same pose, the same size and the same place on the canvas as image 1, with exactly the same silhouette, but every part is now filled with one single pure flat colour, with no shading, no texture, no outline, no gradient and no face drawing: the entire head, with its whole face, its fur, its cheeks, its muzzle, its nose and its mouth, is one single pure red (255,0,0); the tiny curl of flame on the brow is pure magenta (255,0,255); each of the eyes is one pure white oval; the scarf with its loose ends is pure cyan (0,255,255); the torso, with its back, its chest and its cream belly, is one single pure green (0,200,0); all four legs with their feet, from the hip and the shoulder down, are pure blue (0,90,255). The background is pure black. Hard clean edges between the parts. No text."
+ },
+ "anfibio-folha": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 6,
+  "refs": [
+   "r154/anfibio-folha_3.png"
+  ],
+  "p": "Image 1 turned into a flat colour part map for an animator. Exactly the same creature, in exactly the same pose, the same size and the same place on the canvas as image 1, with exactly the same silhouette, but every part is now filled with one single pure flat colour, with no shading, no texture, no outline, no gradient and no face drawing: the entire head, with its whole face, its fur, its cheeks, its muzzle, its nose and its mouth, is one single pure red (255,0,0); the two leaves over the brows are pure magenta (255,0,255); each of the eyes is one pure white oval; the scarf with its loose ends is pure cyan (0,255,255); the torso, with its back, its chest and its cream belly, is one single pure green (0,200,0); all four legs with their feet, from the hip and the shoulder down, are pure blue (0,90,255). The background is pure black. Hard clean edges between the parts. No text."
+ },
+ "anfibio-mare": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 6,
+  "refs": [
+   "r154/anfibio-mare_2.png"
+  ],
+  "p": "Image 1 turned into a flat colour part map for an animator. Exactly the same creature, in exactly the same pose, the same size and the same place on the canvas as image 1, with exactly the same silhouette, but every part is now filled with one single pure flat colour, with no shading, no texture, no outline, no gradient and no face drawing: the entire head, with its whole face, its fur, its cheeks, its muzzle, its nose and its mouth, is one single pure red (255,0,0); each of the eyes is one pure white oval; the scarf with its loose ends is pure cyan (0,255,255); the torso, with its back, its chest and its cream belly, is one single pure green (0,200,0); the whole long raised tail together with the bowl of water at its tip is pure yellow (255,255,0); all four legs with their feet, from the hip and the shoulder down, are pure blue (0,90,255). The background is pure black. Hard clean edges between the parts. No text."
+ },
+ "anfibio-raio": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 6,
+  "refs": [
+   "r154/anfibio-raio_1.png"
+  ],
+  "p": "Image 1 turned into a flat colour part map for an animator. Exactly the same creature, in exactly the same pose, the same size and the same place on the canvas as image 1, with exactly the same silhouette, but every part is now filled with one single pure flat colour, with no shading, no texture, no outline, no gradient and no face drawing: the entire head, with its whole face, its fur, its cheeks, its muzzle, its nose and its mouth, is one single pure red (255,0,0); each of the eyes is one pure white oval; the scarf with its loose ends is pure cyan (0,255,255); the torso, with its back, its chest and its cream belly, is one single pure green (0,200,0); all four legs with their feet, from the hip and the shoulder down, are pure blue (0,90,255). The background is pure black. Hard clean edges between the parts. No text."
+ },
+ "anfibio-sombra": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 6,
+  "refs": [
+   "r154/anfibio-sombra_2.png"
+  ],
+  "p": "Image 1 turned into a flat colour part map for an animator. Exactly the same creature, in exactly the same pose, the same size and the same place on the canvas as image 1, with exactly the same silhouette, but every part is now filled with one single pure flat colour, with no shading, no texture, no outline, no gradient and no face drawing: the entire head, with its whole face, its fur, its cheeks, its muzzle, its nose and its mouth, is one single pure red (255,0,0); all the feathery gills are pure magenta (255,0,255); each of the eyes is one pure white oval; the scarf with its loose ends is pure cyan (0,255,255); the torso, with its back, its chest and its cream belly, is one single pure green (0,200,0); the whole long tail is pure yellow (255,255,0); all four legs with their feet, from the hip and the shoulder down, are pure blue (0,90,255). The background is pure black. Hard clean edges between the parts. No text."
+ },
+ "serpente-neutro": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 6,
+  "refs": [
+   "r154/serpente-neutro_1.png"
+  ],
+  "p": "Image 1 turned into a flat colour part map for an animator. Exactly the same creature, in exactly the same pose, the same size and the same place on the canvas as image 1, with exactly the same silhouette, but every part is now filled with one single pure flat colour, with no shading, no texture, no outline, no gradient and no face drawing: the entire head, with its whole face, its fur, its cheeks, its muzzle, its nose and its mouth, is one single pure red (255,0,0); each of the eyes is one pure white oval; the scarf with its loose ends is pure cyan (0,255,255); the raised neck between the head and the coil is pure purple (128,0,255); the thick coil lying on the ground is one single pure green (0,200,0); the loose tip of the tail that sticks out of the coil is pure yellow (255,255,0). The background is pure black. Hard clean edges between the parts. No text."
+ }
+}

@@ -1,0 +1,218 @@
+{
+ "aguia": {
+  "s": 2
+ },
+ "certeiro": {
+  "s": 2
+ },
+ "impeto": {
+  "s": 2
+ },
+ "firme": {
+  "s": 2
+ },
+ "execucao": {
+  "s": 2,
+  "tom": 14
+ },
+ "furia-escolha": {
+  "s": 2,
+  "tom": 11,
+  "escuro": 0.7,
+  "claro": 1.25
+ },
+ "cacador": {
+  "s": 2
+ },
+ "fenix": {
+  "s": 2
+ },
+ "sol": {
+  "s": 2
+ },
+ "dragao": {
+  "s": 2,
+  "tom": 11,
+  "escuro": 0.7,
+  "claro": 1.25
+ },
+ "tiro": {
+  "s": 2
+ },
+ "guarda_arcana": {
+  "s": 1
+ },
+ "muralha": {
+  "s": 2
+ },
+ "guarda": {
+  "s": 2
+ },
+ "brilho": {
+  "s": 2
+ },
+ "mare_cheia": {
+  "s": 2
+ },
+ "corrente_longa": {
+  "s": 2
+ },
+ "pavor": {
+  "s": 2
+ },
+ "canalizar": {
+  "s": 1,
+  "tom": 12,
+  "claro": 1.25
+ },
+ "vastidao": {
+  "s": 2
+ },
+ "arcano": {
+  "s": 2
+ },
+ "estouro": {
+  "s": 2
+ },
+ "vidente": {
+  "s": 2
+ },
+ "lua": {
+  "s": 2
+ },
+ "oraculo": {
+  "s": 2
+ },
+ "meteoro": {
+  "s": 2
+ },
+ "avatar": {
+  "s": 2
+ },
+ "socorro": {
+  "s": 2
+ },
+ "bolha": {
+  "s": 2
+ },
+ "partilha_garra": {
+  "s": 2,
+  "escuro": 0.3
+ },
+ "abrir_guarda": {
+  "s": 1,
+  "tom": 16,
+  "tira": [
+   [
+    0.62,
+    0.05,
+    0.98,
+    0.34
+   ]
+  ]
+ },
+ "transborda": {
+  "s": 2
+ },
+ "poder-raio": {
+  "s": 2
+ },
+ "poder-rocha": {
+  "s": 2
+ },
+ "poder-brasa": {
+  "s": 3
+ },
+ "poder-mare": {
+  "s": 3
+ },
+ "poder-folha": {
+  "s": 1
+ },
+ "poder-sombra": {
+  "s": 3
+ },
+ "poder-neutro": {
+  "s": 3
+ },
+ "ultimo_de_pe": {
+  "s": 1,
+  "claro": 2.2,
+  "tom": 30
+ },
+ "sangria": {
+  "s": 1,
+  "tom": 14,
+  "luz": 1.2
+ },
+ "tomar_frente": {
+  "s": 1,
+  "tom": 16,
+  "claro": 1.3
+ },
+ "furia": {
+  "r": "r232",
+  "s": 2,
+  "tom": 12,
+  "escuro": 0.7,
+  "claro": 1.25
+ },
+ "duplo": {
+  "r": "r232",
+  "s": 3,
+  "tom": 14,
+  "claro": 1.3
+ },
+ "selo_arcano": {
+  "r": "r232",
+  "s": 3
+ },
+ "leque": {
+  "r": "r232",
+  "s": 1
+ },
+ "estrela": {
+  "s": 1
+ },
+ "mare_socorro": {
+  "r": "r232",
+  "s": 1
+ },
+ "pedra": {
+  "r": "r232",
+  "s": 1,
+  "luz": 1.05
+ },
+ "casca": {
+  "r": "r232",
+  "s": 1
+ },
+ "investida": {
+  "luz": 1.3
+ },
+ "raiz_funda": {
+  "luz": 1.15
+ },
+ "montanha": {
+  "luz": 1.12
+ },
+ "tita": {
+  "luz": 1.2
+ },
+ "ombro": {
+  "r": "r233",
+  "s": 2
+ },
+ "sentinela": {
+  "r": "r234",
+  "s": 3,
+  "tira": [
+   [
+    0,
+    0.86,
+    1,
+    1
+   ]
+  ]
+ }
+}

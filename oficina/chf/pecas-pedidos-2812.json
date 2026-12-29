@@ -1,0 +1,24 @@
+{
+ "queixo-1": {
+  "cru": 1,
+  "w": 672,
+  "h": 576,
+  "n": 8,
+  "refs": [
+   "chf/ref/queixo-1.png",
+   "chf/limpo/devoradorrei-a.png"
+  ],
+  "p": "The same picture as image 1, in exactly the same hand-pixeled art style, pixel density and thin dark navy outlines: the same arched jaw, in exactly the same place, with exactly the same size and the same outline, with the same wine red gum along its lower edge and the same ivory fangs pointing straight down. The only change: the pale bone of the arch is now covered by overlapping slate blue armour plates with lit upper edges and small rivet dots, in the colours of the armoured fish of image 2, bright blue grey on the top and dark blue near the gum. The fangs stay ivory and get longer and sharper. No fish, no eye, no lantern, no lower jaw, nothing below the fangs. The background stays one plain flat pale lavender colour, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "queixo-3": {
+  "cru": 1,
+  "w": 672,
+  "h": 576,
+  "n": 8,
+  "refs": [
+   "chf/ref/queixo-3.png",
+   "chf/limpo/devoradorrei-a.png"
+  ],
+  "p": "The same picture as image 1, in exactly the same hand-pixeled art style, pixel density and thin dark navy outlines: the same arched jaw, in exactly the same place, with exactly the same size and the same outline, with the same wine red gum along its lower edge and the same ivory fangs pointing straight down. The only change: the pale bone of the arch is now covered by overlapping slate blue armour plates with lit upper edges and small rivet dots, in the colours of the armoured fish of image 2, bright blue grey on the top and dark blue near the gum. The fangs stay ivory and get longer and sharper. No fish, no eye, no lantern, no lower jaw, nothing below the fangs. The background stays one plain flat pale lavender colour, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ }
+}

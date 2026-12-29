@@ -1,0 +1,22 @@
+{
+"mimo-mao2": {
+"cru": 1,
+"w": 640,
+"h": 640,
+"n": 8,
+"refs": [
+"mon/estilo-praca.png"
+],
+"p": "One single friendly hand in a chubby soft brown leather mitten-like glove with a big wide cream cloth cuff, seen from behind: only the smooth rounded back of the hand is visible, with three simple stitched lines, and the short round fingertips point straight down, resting on top of something soft as if petting a small animal. The big cream cuff is at the top of the picture. The palm is not visible. Nothing after the cuff: no arm, no skin, no person, no animal. It fills most of the picture with a small empty margin all around. It is painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1. Its colours are clean, bright and luminous, with soft shading in a few clear tones and a thin warm rim of light along the upper left edge. The thin outline is a dark warm tone, never black. The background is one plain flat pale grey-lilac colour, completely empty: no floor, no cast shadow, no frame, no lines and no text."
+},
+"mimo-braco2": {
+"cru": 1,
+"w": 640,
+"h": 640,
+"n": 8,
+"refs": [
+"mon/estilo-praca.png"
+],
+"p": "One single chubby arm of a cream cloth sleeve that curves like a big letter C open to the right, as if it were hugging a round pillow from the left side: it starts at the upper left, bulges out to the left, and ends at the lower right in one closed round soft brown leather mitten-like glove. The sleeve is puffy and simple with two folds. Nothing else: no person, no body, no pillow. It fills most of the picture with a small empty margin all around. It is painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1. Its colours are clean, bright and luminous, with soft shading in a few clear tones and a thin warm rim of light along the upper left edge. The thin outline is a dark warm tone, never black. The background is one plain flat pale grey-lilac colour, completely empty: no floor, no cast shadow, no frame, no lines and no text."
+}
+}

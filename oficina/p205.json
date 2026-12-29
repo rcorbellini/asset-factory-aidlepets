@@ -1,0 +1,22 @@
+{
+ "pedras-b": {
+  "cru": 1,
+  "w": 576,
+  "h": 576,
+  "n": 8,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game farm prop sprite painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: big chunky pixels, simple clean clusters of three or four tones, warm late afternoon light from the upper left, soft purple-tinted shadows, a thin very dark warm outline. Large simple shapes that read at a very small size, no tiny details. A small dry zen garden: three smooth round grey-blue river stones, one big in the middle, one medium on the left and one small on the right, each with a small cap of bright green moss. They lie on a low flat oval bed of pale cream sand raked in soft curved lines around them. Only stones, sand and moss: no wood, no post, no box, no wall, no tree. One single low and wide object, seen from the front and slightly from above, complete, alone and centred, filling most of the width of the picture, with a little empty space around it. No creature, no person. The background is one plain flat pale lavender colour, completely empty: no floor, no grass field, no cast shadow, no frame, no lines and no text."
+ },
+ "pedras-c": {
+  "cru": 1,
+  "w": 576,
+  "h": 576,
+  "n": 8,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game farm prop sprite painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: big chunky pixels, simple clean clusters of three or four tones, warm late afternoon light from the upper left, soft purple-tinted shadows, a thin very dark warm outline. Large simple shapes that read at a very small size, no tiny details. Three rounded boulders of different heights grouped close together, blue-grey with soft light tops and small patches of green moss, standing on a thin round island of pale cream sand with two curved raked lines in front of them. Only boulders, sand and moss: no wood, no post, no box, no wall, no tree. One single low and wide object, seen from the front and slightly from above, complete, alone and centred, filling most of the width of the picture, with a little empty space around it. No creature, no person. The background is one plain flat pale lavender colour, completely empty: no floor, no grass field, no cast shadow, no frame, no lines and no text."
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "barco": {
+  "cru": 1,
+  "w": 960,
+  "h": 432,
+  "n": 6,
+  "refs": [
+   "planta/salas8/barco.png",
+   "planta/_barco-praia.png"
+  ],
+  "p": "Repaint image 1 as one finished hand-pixeled game picture, in exactly the art style, brush language, light and pixel density of image 2: thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones. It shows the same small old wooden rowing boat three times in a row, seen exactly from the side, on flat plain teal water: a short brown plank hull with a lighter gunwale, a short mast near the left end with a small patched sail in wide cream and red stripes, billowing to the right, and a tiny yellow pennant on top. The third boat also has a small glowing lantern on a short post at its right end. A little white foam where the hull meets the water. Keep the same layout, with everything in the same position and at the same size as in image 1. No characters, no people, no animals, no text, no letters, no frame."
+ },
+ "ilhas": {
+  "cru": 1,
+  "w": 960,
+  "h": 432,
+  "n": 6,
+  "refs": [
+   "planta/salas8/ilhas.png",
+   "r60/ilha-mar_81.png"
+  ],
+  "p": "Repaint image 1 as one finished hand-pixeled game picture, in exactly the art style, brush language, light and pixel density of image 2: thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones. It is the open deep teal sea seen from slightly above, with a thin strip of pale sky with soft clouds along the top. On the horizon line there are four small distant tropical islands in a row, each bigger than the one before it, from a tiny one on the left to a larger one on the right: a pale sand beach, a dark green forest mound and a few palm trees, with a thin line of shallow turquoise water and foam below each one. Keep the same layout, with everything in the same position and at the same size as in image 1. No characters, no people, no animals, no text, no letters, no frame."
+ }
+}

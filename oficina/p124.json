@@ -1,0 +1,46 @@
+{
+ "sombra-fe": {
+  "cru": 1,
+  "w": 672,
+  "h": 576,
+  "n": 8,
+  "refs": [
+   "chf/limpo/sombra-e.png",
+   "chf/limpo/sombra-f.png"
+  ],
+  "p": "The same picture as image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark navy outlines and colours: the same living wave of dark shadow with glowing yellow eyes, a crooked mouth and two long thin arms, in exactly the same pose, the same place and the same size as image 1, with exactly the same limbs. The only change: now it is badly hurt with the same wounds and the same colours as the creature of image 2: badly hurt: the darkness is torn with many ragged holes where pale lilac light shines through, the strips short and shredded, one eye closed, the other eyes red with rage. Nothing flies around it, no debris, no particles, no fire and no smoke. The background stays one plain flat pale green colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "sombra-fb": {
+  "cru": 1,
+  "w": 672,
+  "h": 576,
+  "n": 8,
+  "refs": [
+   "chf/limpo/sombra-b.png",
+   "chf/limpo/sombra-f.png"
+  ],
+  "p": "The same picture as image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark navy outlines and colours: the same living wave of dark shadow with glowing yellow eyes, a crooked mouth and two long thin arms, in exactly the same pose, the same place and the same size as image 1, with exactly the same limbs. The only change: now it is badly hurt with the same wounds and the same colours as the creature of image 2: badly hurt: the darkness is torn with many ragged holes where pale lilac light shines through, the strips short and shredded, one eye closed, the other eyes red with rage. Nothing flies around it, no debris, no particles, no fire and no smoke. The background stays one plain flat pale green colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "sombra-fc": {
+  "cru": 1,
+  "w": 672,
+  "h": 576,
+  "n": 8,
+  "refs": [
+   "chf/limpo/sombra-c.png",
+   "chf/limpo/sombra-f.png"
+  ],
+  "p": "The same picture as image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark navy outlines and colours: the same living wave of dark shadow with glowing yellow eyes, a crooked mouth and two long thin arms, in exactly the same pose, the same place and the same size as image 1, with exactly the same limbs. The only change: now it is badly hurt with the same wounds and the same colours as the creature of image 2: badly hurt: the darkness is torn with many ragged holes where pale lilac light shines through, the strips short and shredded, one eye closed, the other eyes red with rage. Nothing flies around it, no debris, no particles, no fire and no smoke. The background stays one plain flat pale green colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "sombra-fd": {
+  "cru": 1,
+  "w": 672,
+  "h": 576,
+  "n": 8,
+  "refs": [
+   "chf/limpo/sombra-d.png",
+   "chf/limpo/sombra-f.png"
+  ],
+  "p": "The same picture as image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark navy outlines and colours: the same living wave of dark shadow with glowing yellow eyes, a crooked mouth and two long thin arms, in exactly the same pose, the same place and the same size as image 1, with exactly the same limbs. The only change: now it is badly hurt with the same wounds and the same colours as the creature of image 2: badly hurt: the darkness is torn with many ragged holes where pale lilac light shines through, the strips short and shredded, one eye closed, the other eyes red with rage. It is exhausted and its eyes are almost closed. Nothing flies around it, no debris, no particles, no fire and no smoke. The background stays one plain flat pale green colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ }
+}

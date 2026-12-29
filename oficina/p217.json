@@ -1,0 +1,22 @@
+{
+ "fogo6": {
+  "cru": 1,
+  "w": 1248,
+  "h": 832,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game visual effects sprite sheet painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: chunky clustered shapes in three tones, muted hazy colours with one saturated glowing accent, crisp hard pixel edges, no blur and no gradients. The sheet shows one single magic spell, a pillar of fire that bursts out of the ground, as an animation in six steps in two rows of three, evenly spaced, every step standing on the same invisible ground line of its row: 1) a small glowing orange crack in the ground with two tiny flames; 2) flames leaping up half high, wide at the bottom; 3) a tall twisting pillar of fire, wide at the foot, bright yellow-white in the middle and orange and red outside, crowned by several curling tongues of flame; 4) the same tall pillar of fire twisted to the other side, with other tongues of flame at the top; 5) the pillar breaking into separate curling flames with dark smoke rolling between them; 6) a few embers and one low wisp of dark smoke over a black scorch mark. Only the effect itself, no character, no creature, no person, no hands. The background is one plain flat pale lavender colour, empty, with no floor, no shadows, no frames, no lines between the steps. No text, no letters, no numbers."
+ },
+ "fogo4": {
+  "cru": 1,
+  "w": 1536,
+  "h": 512,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game visual effects sprite sheet painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: chunky clustered shapes in three tones, muted hazy colours with one saturated glowing accent, crisp hard pixel edges, no blur and no gradients. The sheet shows one single magic spell, a pillar of fire that bursts out of the ground, as an animation in four steps standing in one row from left to right, evenly spaced, all standing on the same invisible ground line: 1) flames leaping up half high, wide at the bottom; 2) a tall twisting pillar of fire, wide at the foot, bright yellow-white in the middle and orange and red outside, crowned by several curling tongues of flame; 3) the pillar breaking into separate curling flames with dark smoke rolling between them; 4) a few embers and one low wisp of dark smoke over a black scorch mark. Only the effect itself, no character, no creature, no person, no hands. The background is one plain flat pale lavender colour, empty, with no floor, no shadows, no frames, no lines between the steps. No text, no letters, no numbers."
+ }
+}

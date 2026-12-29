@@ -1,0 +1,57 @@
+{
+ "selva": {
+  "cru": 1,
+  "w": 960,
+  "h": 432,
+  "n": 6,
+  "refs": [
+   "planta/_ref-praia1.png",
+   "planta/_ref-praia2.png"
+  ],
+  "p": "Hand-pixeled game background in exactly the same art style, brush language and pixel density as the reference images: soft low-contrast ground with large smooth patches, thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, a few tiny warm lights. A wide horizontal view of one stretch of a wild tropical island in the morning, seen from slightly above in a three-quarter view. The ground is pale golden sand with large soft dune shapes and lilac shadows, empty and calm in the middle. A faint trail of trodden sand crosses from the left edge to the right edge at two thirds of the height, with no border lines. Along the top, the edge of a dense tropical jungle: tall leaning palm trees with coconuts, big banana leaves, ferns and red hibiscus flowers, with a glimpse of teal sea between the trunks. In the bottom left corner a big fern bush, in the bottom right corner a piece of driftwood with leaves. No characters, no people, no animals, no text, no letters, no user interface, no frame."
+ },
+ "enseada": {
+  "cru": 1,
+  "w": 960,
+  "h": 432,
+  "n": 6,
+  "refs": [
+   "planta/_ref-praia1.png",
+   "planta/_ref-praia2.png"
+  ],
+  "p": "Hand-pixeled game background in exactly the same art style, brush language and pixel density as the reference images: soft low-contrast ground with large smooth patches, thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, a few tiny warm lights. A wide horizontal view of one stretch of a wild tropical island in the morning, seen from slightly above in a three-quarter view. The ground is pale golden sand with large soft dune shapes and lilac shadows, empty and calm in the middle. A faint trail of trodden sand crosses from the left edge to the right edge at two thirds of the height, with no border lines. Along the top, a rocky cove: dark blue-grey sea cliffs with green plants on top on the left and on the right, and between them the deep teal sea with a foamy shoreline. In the bottom left corner mossy rocks, in the bottom right corner tall beach grass. No characters, no people, no animals, no text, no letters, no user interface, no frame."
+ },
+ "lagoa": {
+  "cru": 1,
+  "w": 960,
+  "h": 432,
+  "n": 6,
+  "refs": [
+   "planta/_ref-praia1.png",
+   "planta/_ref-praia2.png"
+  ],
+  "p": "Hand-pixeled game background in exactly the same art style, brush language and pixel density as the reference images: soft low-contrast ground with large smooth patches, thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, a few tiny warm lights. A wide horizontal view of one stretch of a wild tropical island in the morning, seen from slightly above in a three-quarter view. The ground is pale golden sand with large soft dune shapes and lilac shadows, empty and calm in the middle. A faint trail of trodden sand crosses from the left edge to the right edge at two thirds of the height, with no border lines. Along the top, a calm turquoise lagoon with a foamy shoreline, two groups of palm trees of different sizes leaning over the water, smooth stones and water plants. In the bottom left corner big leaves with yellow flowers, in the bottom right corner a cluster of rocks with shells. No characters, no people, no animals, no text, no letters, no user interface, no frame."
+ },
+ "tarde": {
+  "cru": 1,
+  "w": 960,
+  "h": 432,
+  "n": 6,
+  "refs": [
+   "planta/_ref-praia1.png",
+   "planta/_ref-praia2.png"
+  ],
+  "p": "Hand-pixeled game background in exactly the same art style, brush language and pixel density as the reference images: soft low-contrast ground with large smooth patches, thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, a few tiny warm lights. A wide horizontal view of one stretch of a wild tropical island in the morning, seen from slightly above in a three-quarter view. The ground is pale golden sand with large soft dune shapes and lilac shadows, empty and calm in the middle. A faint trail of trodden sand crosses from the left edge to the right edge at two thirds of the height, with no border lines. It is late afternoon: warm orange light, long purple shadows. Along the top, the sea at sunset with a glittering golden band and a foamy shoreline, one tall palm tree on the left and a group of three palm trees on the right. In the bottom corners dark leaves. No characters, no people, no animals, no text, no letters, no user interface, no frame."
+ },
+ "naufragio": {
+  "cru": 1,
+  "w": 960,
+  "h": 432,
+  "n": 6,
+  "refs": [
+   "planta/_ref-praia1.png",
+   "planta/_ref-praia2.png"
+  ],
+  "p": "Hand-pixeled game background in exactly the same art style, brush language and pixel density as the reference images: soft low-contrast ground with large smooth patches, thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, a few tiny warm lights. A wide horizontal view of one stretch of a wild tropical island in the morning, seen from slightly above in a three-quarter view. The ground is pale golden sand with large soft dune shapes and lilac shadows, empty and calm in the middle. A faint trail of trodden sand crosses from the left edge to the right edge at two thirds of the height, with no border lines. Along the top, the deep teal sea with a foamy shoreline, and on the right the broken wooden ribs of an old shipwreck half buried in the sand, with a few palm trees on the left. In the bottom left corner barrels and driftwood, in the bottom right corner big dark leaves. No characters, no people, no animals, no text, no letters, no user interface, no frame."
+ }
+}

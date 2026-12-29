@@ -1,0 +1,22 @@
+{
+ "ruinas-guardiao-so": {
+  "cru": 1,
+  "w": 960,
+  "h": 432,
+  "n": 6,
+  "refs": [
+   "planta/salas6/ruinas-guardiao.png"
+  ],
+  "p": "Repaint image 1 as one finished hand-pixeled game background, keeping its art style, brush language, light and pixel density: soft low-contrast ground with large ragged patches, thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, a few tiny warm lights. It is a wide view of one stretch of an ancient ruined plateau at late afternoon, seen from slightly above. Along the top, a mossy mesa with an old stairway, lilac mist and the front of a ruined stone temple with ivy. The ground is short olive green grass with ragged patches of moss and bare earth. One very old road of broad flat paving slabs crosses from the left edge to the right edge at two thirds of the height; the slabs are sunk into the soil, flush with the grass, worn and pale lilac, some are missing. In the middle, just behind the road, stands a tall hooded stone guardian statue on a pedestal, holding a big carved stone tablet with rounded corners in front of its body like a shield. All the stone has the same weathered cream and lilac tones as the ruins behind. Dark ferns with fallen carved stones in the bottom corners. Keep the same layout, with everything in the same position and at the same size as in image 1. No characters, no people, no animals, no text, no letters, no user interface, no frame."
+ },
+ "ruinas-ponte-so": {
+  "cru": 1,
+  "w": 960,
+  "h": 432,
+  "n": 6,
+  "refs": [
+   "planta/salas6/ruinas-ponte.png"
+  ],
+  "p": "Repaint image 1 as one finished hand-pixeled game background, keeping its art style, brush language, light and pixel density: soft low-contrast ground with large ragged patches, thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, a few tiny warm lights. It is a wide view of one stretch of an ancient ruined plateau at late afternoon, seen from slightly above. Along the top, a mossy mesa with an old stairway, lilac mist and the front of a ruined stone temple with ivy. The ground is short olive green grass with ragged patches of moss and bare earth. One very old road of broad flat paving slabs crosses from the left edge to the right edge at two thirds of the height; the slabs are sunk into the soil, flush with the grass, worn and pale lilac, some are missing. In the middle a deep dark chasm with rocky walls cuts the ground and the road from the back to the bottom edge, and a rope bridge with wooden planks and four wooden posts crosses it exactly in line with the road. All the stone has the same weathered cream and lilac tones as the ruins behind. Dark ferns with fallen carved stones in the bottom corners. Keep the same layout, with everything in the same position and at the same size as in image 1. No characters, no people, no animals, no text, no letters, no user interface, no frame."
+ }
+}

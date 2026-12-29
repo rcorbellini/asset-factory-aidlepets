@@ -1,0 +1,22 @@
+{
+ "feridas": {
+  "cru": 1,
+  "w": 1280,
+  "h": 384,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game sprite sheet of small effect pieces painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: chunky clustered shapes in three tones, muted hazy colours with one saturated glowing accent, crisp hard pixel edges, no blur and no gradients. The sheet shows 5 separate small pieces in one single row from left to right, evenly spaced with wide empty gaps between them, all about the same size, none touching another: an open almond shaped violet cut with a dark inside and three snapped black stitches, a mint green plus shaped cross broken in two halves by one wide jagged violet crack, a violet heart with one big round bite taken out of its side, a red cut mark made of one long thin slash, a purple bandage strip torn in the middle. Clean readable outline and clear three-tone cel shading lit from the upper left. No character, no creature, no animal, no person, no hands. The background is one plain flat pale peach colour, empty, with no floor, no cast shadows, no frames, no lines between the steps. No text, no letters, no numbers."
+ },
+ "feridas-b": {
+  "cru": 1,
+  "w": 1280,
+  "h": 384,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game sprite sheet of small effect pieces painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: chunky clustered shapes in three tones, muted hazy colours with one saturated glowing accent, crisp hard pixel edges, no blur and no gradients. The sheet shows 4 separate small pieces in one single row from left to right, evenly spaced with wide empty gaps between them, all about the same size, none touching another: a wide open slanted wound shaped like an eye, glowing bright violet inside with a dark purple rim and three broken white stitches, a mint green plus shaped medical cross with a deep zigzag violet crack through its middle, a plump grey-violet heart split by a dark zigzag crack that does not close, a round violet bite mark made of two curved rows of short sharp teeth. Clean readable outline and clear three-tone cel shading lit from the upper left. No character, no creature, no animal, no person, no hands. The background is one plain flat pale peach colour, empty, with no floor, no cast shadows, no frames, no lines between the steps. No text, no letters, no numbers."
+ }
+}

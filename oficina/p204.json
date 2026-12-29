@@ -1,0 +1,52 @@
+{
+ "ovo": {
+  "cru": 1,
+  "w": 576,
+  "h": 576,
+  "n": 8,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game item icon painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: big chunky pixels, simple clean clusters of three or four tones, rich warm colours with soft purple-tinted shadows, light from the upper left, a thin very dark warm outline. Large simple shapes that read at a very small size, no tiny details. One big egg standing upright, seen from the front, narrower at the top. The shell is plain matte light grey, almost white, with soft cool grey shading on the lower right, and on it six round bright emerald green spots of different sizes, well apart from each other. One single object, alone and centred, filling most of the picture, with a little empty space around it. No creature, no person, no hand. The background is one plain flat pale peach colour, completely empty: no floor, no cast shadow, no frame, no lines and no text."
+ },
+ "capsula": {
+  "cru": 1,
+  "w": 576,
+  "h": 576,
+  "n": 8,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game item icon painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: big chunky pixels, simple clean clusters of three or four tones, rich warm colours with soft purple-tinted shadows, light from the upper left, a thin very dark warm outline. Large simple shapes that read at a very small size, no tiny details. One round toy capsule from a capsule machine, closed: the upper half is shiny bright emerald green plastic, the lower half is plain cream-white plastic, with a dark seam in the middle and one long white shine on the upper left. One single object, alone and centred, filling most of the picture, with a little empty space around it. No creature, no person, no hand. The background is one plain flat pale peach colour, completely empty: no floor, no cast shadow, no frame, no lines and no text."
+ },
+ "armario": {
+  "cru": 1,
+  "w": 576,
+  "h": 576,
+  "n": 8,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game item icon painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: big chunky pixels, simple clean clusters of three or four tones, rich warm colours with soft purple-tinted shadows, light from the upper left, a thin very dark warm outline. Large simple shapes that read at a very small size, no tiny details. An egg incubator without its glass cover: a wide low warm brown wooden cabinet with golden metal corners, one round window in the middle of its front with a small glowing orange lamp flame inside, and on top of the cabinet one wide shallow round nest of golden straw, empty, inside a thin golden ring. One single object, alone and centred, filling most of the picture, with a little empty space around it. No creature, no person, no hand. The background is one plain flat pale peach colour, completely empty: no floor, no cast shadow, no frame, no lines and no text."
+ },
+ "redoma": {
+  "cru": 1,
+  "w": 576,
+  "h": 576,
+  "n": 8,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game item icon painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: big chunky pixels, simple clean clusters of three or four tones, rich warm colours with soft purple-tinted shadows, light from the upper left, a thin very dark warm outline. Large simple shapes that read at a very small size, no tiny details. One big empty bell-shaped glass dome, a glass cloche, seen from the front: very clear thin glass with a bright pale blue outline, one long curved white reflection on the left side and a short one on the right, a thin golden ring at the bottom and one small round golden knob on top. There is nothing inside it. One single object, alone and centred, filling most of the picture, with a little empty space around it. No creature, no person, no hand. The background is one plain flat dark slate blue colour, completely empty: no floor, no cast shadow, no frame, no lines and no text."
+ },
+ "maquina": {
+  "cru": 1,
+  "w": 576,
+  "h": 576,
+  "n": 8,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game item icon painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: big chunky pixels, simple clean clusters of three or four tones, rich warm colours with soft purple-tinted shadows, light from the upper left, a thin very dark warm outline. Large simple shapes that read at a very small size, no tiny details. A capsule toy vending machine, a gumball machine: one big round clear glass globe full of round toy capsules of many colours (red, blue, yellow, green, purple, each one half white), a golden ring under it, a sturdy bright red enamelled base with one round golden crank handle in the middle of the front and one small dark opening below it, and a small red round lid on top of the globe. One single object, alone and centred, filling most of the picture, with a little empty space around it. No creature, no person, no hand. The background is one plain flat pale peach colour, completely empty: no floor, no cast shadow, no frame, no lines and no text."
+ }
+}

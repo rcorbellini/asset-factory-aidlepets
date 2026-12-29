@@ -1,0 +1,35 @@
+{
+ "roda-calma": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 8,
+  "refs": [
+   "chf/ref/roda-guia.png",
+   "r128/rainha6-K_3.png"
+  ],
+  "p": "Finish the picture of image 1, which is only a flat rough sketch, in exactly the same hand-pixeled 16-bit art style, brush language, pixel density and thin dark navy outlines as image 2: a big round royal hood of a cobra queen seen from the front, like a peacock wheel. The rim, the twelve ribs and exactly twelve jewels stay in exactly the same places and sizes as in image 1. The rim is a polished golden band with light from the upper left, the ribs are thin golden rods, every jewel is a shiny round faceted gem with a white glint in a pointed golden setting. The membrane between the ribs is dark wine-purple leathery skin with soft folds, darker near the centre and a little lighter plum near the rim, with fine veins. Only the wheel is in the picture, no creature, no snake, no hand. The background stays one plain flat pale lavender colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "roda-furia": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 8,
+  "refs": [
+   "chf/ref/roda-guia-furia.png",
+   "r128/rainha6-K_3.png"
+  ],
+  "p": "Finish the picture of image 1, which is only a flat rough sketch, in exactly the same hand-pixeled 16-bit art style, brush language, pixel density and thin dark navy outlines as image 2: a big round royal hood of a cobra queen seen from the front, like a peacock wheel. The rim, the twelve ribs and exactly twelve jewels stay in exactly the same places and sizes as in image 1. The rim is a polished golden band with light from the upper left, the ribs are thin golden rods, every jewel is a shiny round faceted gem with a white glint in a pointed golden setting. The membrane between the ribs is wine-red skin glowing from inside with burning coral and orange light, brightest near the centre and dark wine near the rim, with fine glowing veins. Only the wheel is in the picture, no creature, no snake, no hand. The background stays one plain flat pale lavender colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "roda-ferida": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 8,
+  "refs": [
+   "chf/ref/roda-guia.png",
+   "r128/rainha6-K_3.png"
+  ],
+  "p": "Finish the picture of image 1, which is only a flat rough sketch, in exactly the same hand-pixeled 16-bit art style, brush language, pixel density and thin dark navy outlines as image 2: a big round royal hood of a cobra queen seen from the front, like a peacock wheel. The rim, the twelve ribs and exactly twelve jewels stay in exactly the same places and sizes as in image 1. The rim is a polished golden band with light from the upper left, the ribs are thin golden rods, every jewel is a shiny round faceted gem with a white glint in a pointed golden setting. The membrane between the ribs is dark wine-purple leathery skin, badly torn: three big ragged holes with frayed pink edges where the pale background shows through, long scratches, and dents in the golden rim. Only the wheel is in the picture, no creature, no snake, no hand. The background stays one plain flat pale lavender colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ }
+}

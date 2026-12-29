@@ -1,0 +1,22 @@
+{
+ "corpo_a_corpo": {
+  "cru": 1,
+  "w": 512,
+  "h": 512,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "One square ability icon of a video game, painted edge to edge in the same hand-pixeled art style, brush language and colours as image 1: chunky clustered shapes in three tones, clear dark outline around the subject, light from the upper left, crisp hard pixel edges, no blur. The icon shows one single big subject that fills almost the whole square and reads at a glance even when very small: two rams butting heads in a fight, seen from the side, both heads lowered, forehead pressed hard against forehead with no gap at all between them, so that the two heads and their two big thick curled horns make one single wide shape like an arch in the middle of the icon; the left ram is dark brown and the right ram is pale grey; one short bright yellow starburst right above the place where the two foreheads touch. Behind it a plain deep moss green background, darker in the corners and a little lighter around the subject. The background is empty and simple, with no pattern, no frame and no border. No text, no letters, no numbers, no person."
+ },
+ "corpo_a_corpo_chifres": {
+  "cru": 1,
+  "w": 512,
+  "h": 512,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "One square ability icon of a video game, painted edge to edge in the same hand-pixeled art style, brush language and colours as image 1: chunky clustered shapes in three tones, clear dark outline around the subject, light from the upper left, crisp hard pixel edges, no blur. The icon shows one single big subject that fills almost the whole square and reads at a glance even when very small: two big thick curled ram horns locked together, one brown on the left and one pale grey on the right, pressed against each other in the middle so that they make one single shape, with one short bright yellow starburst exactly where they hit. Behind it a plain deep moss green background, darker in the corners and a little lighter around the subject. The background is empty and simple, with no pattern, no frame and no border. No text, no letters, no numbers, no person."
+ }
+}

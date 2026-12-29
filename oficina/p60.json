@@ -1,0 +1,233 @@
+{
+ "ruinas-escada": {
+  "cru": 1,
+  "w": 960,
+  "h": 432,
+  "n": 6,
+  "refs": [
+   "planta/salas5/ruinas-escada.png",
+   "planta/salas4/_estilo-campo.png"
+  ],
+  "p": "Repaint image 1 in exactly the same hand-pixeled art style, brush language and pixel density as the meadow scene in image 2: soft low-contrast ground with large ragged patches, thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, a few tiny warm lights. It is a wide view of one stretch of an ancient ruined plateau, seen from slightly above: a pale sky and lilac table mountains with tiny broken arches along the top, sparse olive green grass with half-buried old stone slabs, and one ancient road made of large irregular worn flagstones seen from above, with grass growing between the stones and ragged broken borders, crossing from the left edge to the right edge at two thirds of the height. The ruins are made of warm cream stone with purple shadows and a little ivy. On the left half the road is low; near the middle an old stone stairway climbs to the right onto a higher terrace held by a long low retaining wall of cream stone blocks, and the paved road goes on along the top of that terrace to the right edge. A broken column stands behind the stairway. Keep the same layout, with everything in the same position and at the same size as in image 1. The ground is calm and uncluttered. No characters, no people, no animals, no text, no letters, no user interface, no frame."
+ },
+ "ruinas-ponte": {
+  "cru": 1,
+  "w": 960,
+  "h": 432,
+  "n": 6,
+  "refs": [
+   "planta/salas5/ruinas-ponte.png",
+   "planta/salas4/_estilo-campo.png"
+  ],
+  "p": "Repaint image 1 in exactly the same hand-pixeled art style, brush language and pixel density as the meadow scene in image 2: soft low-contrast ground with large ragged patches, thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, a few tiny warm lights. It is a wide view of one stretch of an ancient ruined plateau, seen from slightly above: a pale sky and lilac table mountains with tiny broken arches along the top, sparse olive green grass with half-buried old stone slabs, and one ancient road made of large irregular worn flagstones seen from above, with grass growing between the stones and ragged broken borders, crossing from the left edge to the right edge at two thirds of the height. The ruins are made of warm cream stone with purple shadows and a little ivy. In the middle a deep dark chasm cuts the ground from the top to the bottom, with pale rocky walls; the road crosses it on a wooden plank bridge with rope handrails tied to wooden posts. Keep the same layout, with everything in the same position and at the same size as in image 1. The ground is calm and uncluttered. No characters, no people, no animals, no text, no letters, no user interface, no frame."
+ },
+ "ruinas-colunas": {
+  "cru": 1,
+  "w": 960,
+  "h": 432,
+  "n": 6,
+  "refs": [
+   "planta/salas5/ruinas-colunas.png",
+   "planta/salas4/_estilo-campo.png"
+  ],
+  "p": "Repaint image 1 in exactly the same hand-pixeled art style, brush language and pixel density as the meadow scene in image 2: soft low-contrast ground with large ragged patches, thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, a few tiny warm lights. It is a wide view of one stretch of an ancient ruined plateau, seen from slightly above: a pale sky and lilac table mountains with tiny broken arches along the top, sparse olive green grass with half-buried old stone slabs, and one ancient road made of large irregular worn flagstones seen from above, with grass growing between the stones and ragged broken borders, crossing from the left edge to the right edge at two thirds of the height. The ruins are made of warm cream stone with purple shadows and a little ivy. In the middle the road passes between two rows of tall fluted cream stone columns: one row stands behind the road and the other row stands in front of it; one column is broken. Keep the same layout, with everything in the same position and at the same size as in image 1. The ground is calm and uncluttered. No characters, no people, no animals, no text, no letters, no user interface, no frame."
+ },
+ "ruinas-caida": {
+  "cru": 1,
+  "w": 960,
+  "h": 432,
+  "n": 6,
+  "refs": [
+   "planta/salas5/ruinas-caida.png",
+   "planta/salas4/_estilo-campo.png"
+  ],
+  "p": "Repaint image 1 in exactly the same hand-pixeled art style, brush language and pixel density as the meadow scene in image 2: soft low-contrast ground with large ragged patches, thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, a few tiny warm lights. It is a wide view of one stretch of an ancient ruined plateau, seen from slightly above: a pale sky and lilac table mountains with tiny broken arches along the top, sparse olive green grass with half-buried old stone slabs, and one ancient road made of large irregular worn flagstones seen from above, with grass growing between the stones and ragged broken borders, crossing from the left edge to the right edge at two thirds of the height. The ruins are made of warm cream stone with purple shadows and a little ivy. In the middle a giant fallen fluted column lies diagonally across the road, broken into drums, with its square capital at the upper left end and its round end at the lower right. Keep the same layout, with everything in the same position and at the same size as in image 1. The ground is calm and uncluttered. No characters, no people, no animals, no text, no letters, no user interface, no frame."
+ },
+ "ruinas-portal": {
+  "cru": 1,
+  "w": 960,
+  "h": 432,
+  "n": 6,
+  "refs": [
+   "planta/salas5/ruinas-portal.png",
+   "planta/salas4/_estilo-campo.png"
+  ],
+  "p": "Repaint image 1 in exactly the same hand-pixeled art style, brush language and pixel density as the meadow scene in image 2: soft low-contrast ground with large ragged patches, thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, a few tiny warm lights. It is a wide view of one stretch of an ancient ruined plateau, seen from slightly above: a pale sky and lilac table mountains with tiny broken arches along the top, sparse olive green grass with half-buried old stone slabs, and one ancient road made of large irregular worn flagstones seen from above, with grass growing between the stones and ragged broken borders, crossing from the left edge to the right edge at two thirds of the height. The ruins are made of warm cream stone with purple shadows and a little ivy. Just above the road stands a tall stone portal made of two thick square pillars and a heavy lintel, with a small carved stone tablet with rounded corners standing on top of the lintel. Keep the same layout, with everything in the same position and at the same size as in image 1. The ground is calm and uncluttered. No characters, no people, no animals, no text, no letters, no user interface, no frame."
+ },
+ "ruinas-cripta": {
+  "cru": 1,
+  "w": 960,
+  "h": 432,
+  "n": 6,
+  "refs": [
+   "planta/salas5/ruinas-cripta.png",
+   "planta/salas4/_estilo-campo.png"
+  ],
+  "p": "Repaint image 1 in exactly the same hand-pixeled art style, brush language and pixel density as the meadow scene in image 2: soft low-contrast ground with large ragged patches, thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, a few tiny warm lights. It is a wide view of one stretch of an ancient ruined plateau, seen from slightly above: a pale sky and lilac table mountains with tiny broken arches along the top, sparse olive green grass with half-buried old stone slabs, and one ancient road made of large irregular worn flagstones seen from above, with grass growing between the stones and ragged broken borders, crossing from the left edge to the right edge at two thirds of the height. The ruins are made of warm cream stone with purple shadows and a little ivy. Just above the road there is a round grassy burial mound with a small stone doorway, dark inside, and a small carved stone tablet with rounded corners above the door. Keep the same layout, with everything in the same position and at the same size as in image 1. The ground is calm and uncluttered. No characters, no people, no animals, no text, no letters, no user interface, no frame."
+ },
+ "ruinas-figueira": {
+  "cru": 1,
+  "w": 960,
+  "h": 432,
+  "n": 6,
+  "refs": [
+   "planta/salas5/ruinas-figueira.png",
+   "planta/salas4/_estilo-campo.png"
+  ],
+  "p": "Repaint image 1 in exactly the same hand-pixeled art style, brush language and pixel density as the meadow scene in image 2: soft low-contrast ground with large ragged patches, thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, a few tiny warm lights. It is a wide view of one stretch of an ancient ruined plateau, seen from slightly above: a pale sky and lilac table mountains with tiny broken arches along the top, sparse olive green grass with half-buried old stone slabs, and one ancient road made of large irregular worn flagstones seen from above, with grass growing between the stones and ragged broken borders, crossing from the left edge to the right edge at two thirds of the height. The ruins are made of warm cream stone with purple shadows and a little ivy. Just above the road an old fig tree with a wide dark green crown full of tiny red figs grows out of a broken stone wall, and its long pale roots run down over the stones to the road. Keep the same layout, with everything in the same position and at the same size as in image 1. The ground is calm and uncluttered. No characters, no people, no animals, no text, no letters, no user interface, no frame."
+ },
+ "ruinas-guardiao": {
+  "cru": 1,
+  "w": 960,
+  "h": 432,
+  "n": 6,
+  "refs": [
+   "planta/salas5/ruinas-guardiao.png",
+   "planta/salas4/_estilo-campo.png"
+  ],
+  "p": "Repaint image 1 in exactly the same hand-pixeled art style, brush language and pixel density as the meadow scene in image 2: soft low-contrast ground with large ragged patches, thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, a few tiny warm lights. It is a wide view of one stretch of an ancient ruined plateau, seen from slightly above: a pale sky and lilac table mountains with tiny broken arches along the top, sparse olive green grass with half-buried old stone slabs, and one ancient road made of large irregular worn flagstones seen from above, with grass growing between the stones and ragged broken borders, crossing from the left edge to the right edge at two thirds of the height. The ruins are made of warm cream stone with purple shadows and a little ivy. Just above the road stands a tall hooded stone guardian statue on a pedestal, holding a big carved stone tablet with rounded corners in front of its body like a shield. Keep the same layout, with everything in the same position and at the same size as in image 1. The ground is calm and uncluttered. No characters, no people, no animals, no text, no letters, no user interface, no frame."
+ },
+ "ilha-pier": {
+  "cru": 1,
+  "w": 960,
+  "h": 432,
+  "n": 6,
+  "refs": [
+   "planta/salas5/ilha-pier.png",
+   "planta/salas4/_estilo-praia.png"
+  ],
+  "p": "Repaint image 1 in exactly the same hand-pixeled art style, brush language and pixel density as the beach scene in image 2: soft low-contrast ground with large ragged patches, thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, a few tiny warm lights. It is a wide view of one stretch of a tropical island beach, seen from slightly above: the deep teal sea with a soft foamy shoreline along the top, pale golden sand with large soft patches, palm trees, smooth wide dune shapes, dark lush leaves with red hibiscus flowers in the bottom corners, and a faint trail of trodden sand with a few footprints and no border lines crossing from the left edge to the right edge at two thirds of the height. The sand is only on the left; from the middle to the right there is open turquoise water, and a long wooden pier on posts goes from the sand along the path towards the right edge. There is no boat. Keep the same layout, with everything in the same position and at the same size as in image 1. The ground is calm and uncluttered. No characters, no people, no animals, no text, no letters, no user interface, no frame."
+ },
+ "ilha-chegada": {
+  "cru": 1,
+  "w": 960,
+  "h": 432,
+  "n": 6,
+  "refs": [
+   "planta/salas5/ilha-chegada.png",
+   "planta/salas4/_estilo-praia.png"
+  ],
+  "p": "Repaint image 1 in exactly the same hand-pixeled art style, brush language and pixel density as the beach scene in image 2: soft low-contrast ground with large ragged patches, thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, a few tiny warm lights. It is a wide view of one stretch of a tropical island beach, seen from slightly above: the deep teal sea with a soft foamy shoreline along the top, pale golden sand with large soft patches, palm trees, smooth wide dune shapes, dark lush leaves with red hibiscus flowers in the bottom corners, and a faint trail of trodden sand with a few footprints and no border lines crossing from the left edge to the right edge at two thirds of the height. On the left there is open turquoise water with a foamy shoreline running from the top to the bottom, and the sand beach is on the right. There is no boat. Keep the same layout, with everything in the same position and at the same size as in image 1. The ground is calm and uncluttered. No characters, no people, no animals, no text, no letters, no user interface, no frame."
+ },
+ "ilha-coqueiral": {
+  "cru": 1,
+  "w": 960,
+  "h": 432,
+  "n": 6,
+  "refs": [
+   "planta/salas5/ilha-coqueiral.png",
+   "planta/salas4/_estilo-praia.png"
+  ],
+  "p": "Repaint image 1 in exactly the same hand-pixeled art style, brush language and pixel density as the beach scene in image 2: soft low-contrast ground with large ragged patches, thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, a few tiny warm lights. It is a wide view of one stretch of a tropical island beach, seen from slightly above: the deep teal sea with a soft foamy shoreline along the top, pale golden sand with large soft patches, palm trees, smooth wide dune shapes, dark lush leaves with red hibiscus flowers in the bottom corners, and a faint trail of trodden sand with a few footprints and no border lines crossing from the left edge to the right edge at two thirds of the height. In the middle there is a small grove of three coconut palms; the one in front has a curved trunk, stands below the path and leans over it, full of brown coconuts. Keep the same layout, with everything in the same position and at the same size as in image 1. The ground is calm and uncluttered. No characters, no people, no animals, no text, no letters, no user interface, no frame."
+ },
+ "ilha-caranguejos": {
+  "cru": 1,
+  "w": 960,
+  "h": 432,
+  "n": 6,
+  "refs": [
+   "planta/salas5/ilha-caranguejos.png",
+   "planta/salas4/_estilo-praia.png"
+  ],
+  "p": "Repaint image 1 in exactly the same hand-pixeled art style, brush language and pixel density as the beach scene in image 2: soft low-contrast ground with large ragged patches, thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, a few tiny warm lights. It is a wide view of one stretch of a tropical island beach, seen from slightly above: the deep teal sea with a soft foamy shoreline along the top, pale golden sand with large soft patches, palm trees, smooth wide dune shapes, dark lush leaves with red hibiscus flowers in the bottom corners, and a faint trail of trodden sand with a few footprints and no border lines crossing from the left edge to the right edge at two thirds of the height. In the middle there are two big dark blue-grey rocks above the path, with a small dark burrow at the foot of the right one, and a few flat dark rocks below the path. Do not draw any crabs. Keep the same layout, with everything in the same position and at the same size as in image 1. The ground is calm and uncluttered. No characters, no people, no animals, no text, no letters, no user interface, no frame."
+ },
+ "ilha-gruta": {
+  "cru": 1,
+  "w": 960,
+  "h": 432,
+  "n": 6,
+  "refs": [
+   "planta/salas5/ilha-gruta.png",
+   "planta/salas4/_estilo-praia.png"
+  ],
+  "p": "Repaint image 1 in exactly the same hand-pixeled art style, brush language and pixel density as the beach scene in image 2: soft low-contrast ground with large ragged patches, thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, a few tiny warm lights. It is a wide view of one stretch of a tropical island beach, seen from slightly above: the deep teal sea with a soft foamy shoreline along the top, pale golden sand with large soft patches, palm trees, smooth wide dune shapes, dark lush leaves with red hibiscus flowers in the bottom corners, and a faint trail of trodden sand with a few footprints and no border lines crossing from the left edge to the right edge at two thirds of the height. In the middle there is a big dark blue-grey rock with a round sea cave opening just above the path, and a shallow turquoise tide pool lies on the path right in front of the cave with two flat stepping stones in it. Keep the same layout, with everything in the same position and at the same size as in image 1. The ground is calm and uncluttered. No characters, no people, no animals, no text, no letters, no user interface, no frame."
+ },
+ "ilha-fogueira": {
+  "cru": 1,
+  "w": 960,
+  "h": 432,
+  "n": 6,
+  "refs": [
+   "planta/salas5/ilha-fogueira.png",
+   "planta/salas4/_estilo-praia.png"
+  ],
+  "p": "Repaint image 1 in exactly the same hand-pixeled art style, brush language and pixel density as the beach scene in image 2: soft low-contrast ground with large ragged patches, thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, a few tiny warm lights. It is a wide view of one stretch of a tropical island beach, seen from slightly above: the deep teal sea with a soft foamy shoreline along the top, pale golden sand with large soft patches, palm trees, smooth wide dune shapes, dark lush leaves with red hibiscus flowers in the bottom corners, and a faint trail of trodden sand with a few footprints and no border lines crossing from the left edge to the right edge at two thirds of the height. Just above the path there is a small campfire inside a ring of stones and a bleached driftwood log beside it, with a warm glow on the sand. Keep the same layout, with everything in the same position and at the same size as in image 1. The ground is calm and uncluttered. No characters, no people, no animals, no text, no letters, no user interface, no frame."
+ },
+ "ilha-conchas": {
+  "cru": 1,
+  "w": 960,
+  "h": 432,
+  "n": 6,
+  "refs": [
+   "planta/salas5/ilha-conchas.png",
+   "planta/salas4/_estilo-praia.png"
+  ],
+  "p": "Repaint image 1 in exactly the same hand-pixeled art style, brush language and pixel density as the beach scene in image 2: soft low-contrast ground with large ragged patches, thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, a few tiny warm lights. It is a wide view of one stretch of a tropical island beach, seen from slightly above: the deep teal sea with a soft foamy shoreline along the top, pale golden sand with large soft patches, palm trees, smooth wide dune shapes, dark lush leaves with red hibiscus flowers in the bottom corners, and a faint trail of trodden sand with a few footprints and no border lines crossing from the left edge to the right edge at two thirds of the height. Just above the path a big pink scallop shell stands half buried in the sand, with many small shells and starfish around. Keep the same layout, with everything in the same position and at the same size as in image 1. The ground is calm and uncluttered. No characters, no people, no animals, no text, no letters, no user interface, no frame."
+ },
+ "ilha-cristal": {
+  "cru": 1,
+  "w": 960,
+  "h": 432,
+  "n": 6,
+  "refs": [
+   "planta/salas5/ilha-cristal.png",
+   "planta/salas4/_estilo-praia.png"
+  ],
+  "p": "Repaint image 1 in exactly the same hand-pixeled art style, brush language and pixel density as the beach scene in image 2: soft low-contrast ground with large ragged patches, thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, a few tiny warm lights. It is a wide view of one stretch of a tropical island beach, seen from slightly above: the deep teal sea with a soft foamy shoreline along the top, pale golden sand with large soft patches, palm trees, smooth wide dune shapes, dark lush leaves with red hibiscus flowers in the bottom corners, and a faint trail of trodden sand with a few footprints and no border lines crossing from the left edge to the right edge at two thirds of the height. Just above the path there is a flat grey rock with a cluster of glowing violet crystals growing on it. Keep the same layout, with everything in the same position and at the same size as in image 1. The ground is calm and uncluttered. No characters, no people, no animals, no text, no letters, no user interface, no frame."
+ },
+ "ilha-ninho": {
+  "cru": 1,
+  "w": 960,
+  "h": 432,
+  "n": 6,
+  "refs": [
+   "planta/salas5/ilha-ninho.png",
+   "planta/salas4/_estilo-praia.png"
+  ],
+  "p": "Repaint image 1 in exactly the same hand-pixeled art style, brush language and pixel density as the beach scene in image 2: soft low-contrast ground with large ragged patches, thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, a few tiny warm lights. It is a wide view of one stretch of a tropical island beach, seen from slightly above: the deep teal sea with a soft foamy shoreline along the top, pale golden sand with large soft patches, palm trees, smooth wide dune shapes, dark lush leaves with red hibiscus flowers in the bottom corners, and a faint trail of trodden sand with a few footprints and no border lines crossing from the left edge to the right edge at two thirds of the height. In the middle of the path there is one big empty round nest made of twigs and dry palm leaves, with nothing inside. Keep the same layout, with everything in the same position and at the same size as in image 1. The ground is calm and uncluttered. No characters, no people, no animals, no text, no letters, no user interface, no frame."
+ },
+ "ilha-mar": {
+  "cru": 1,
+  "w": 960,
+  "h": 432,
+  "n": 6,
+  "refs": [
+   "planta/salas5/ilha-mar.png",
+   "planta/salas4/_estilo-praia.png"
+  ],
+  "p": "Repaint image 1 in exactly the same hand-pixeled art style, brush language and pixel density as the beach scene in image 2: soft low-contrast ground with large ragged patches, thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, a few tiny warm lights. It is a wide view of the open sea, seen from slightly above, filling the whole image below a thin strip of pale sky with soft clouds: deep teal water with long soft swell shapes and a few short light glints. There is no island and no land on the horizon. Keep the same layout, with everything in the same position and at the same size as in image 1. The ground is calm and uncluttered. No characters, no people, no animals, no text, no letters, no user interface, no frame."
+ },
+ "ilha-ondas": {
+  "cru": 1,
+  "w": 960,
+  "h": 432,
+  "n": 6,
+  "refs": [
+   "planta/salas5/ilha-ondas.png",
+   "planta/salas4/_estilo-praia.png"
+  ],
+  "p": "Repaint image 1 in exactly the same hand-pixeled art style, brush language and pixel density as the beach scene in image 2: soft low-contrast ground with large ragged patches, thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, a few tiny warm lights. It is a wide view of the open sea, seen from slightly above, filling the whole image below a thin strip of pale sky with soft clouds: deep teal water with long soft swell shapes and a few short light glints. Big rolling ocean waves cross the whole image in long soft horizontal bands with white foamy crests. There is no island and no land on the horizon. Keep the same layout, with everything in the same position and at the same size as in image 1. The ground is calm and uncluttered. No characters, no people, no animals, no text, no letters, no user interface, no frame."
+ },
+ "ilha-rochedo": {
+  "cru": 1,
+  "w": 960,
+  "h": 432,
+  "n": 6,
+  "refs": [
+   "planta/salas5/ilha-rochedo.png",
+   "planta/salas4/_estilo-praia.png"
+  ],
+  "p": "Repaint image 1 in exactly the same hand-pixeled art style, brush language and pixel density as the beach scene in image 2: soft low-contrast ground with large ragged patches, thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, a few tiny warm lights. It is a wide view of the open sea, seen from slightly above, filling the whole image below a thin strip of pale sky with soft clouds: deep teal water with long soft swell shapes and a few short light glints. In the middle a tall grey sea rock with a twig nest on its top and a smaller rock at its side rise from the water, with white foam around their base. There is no island and no land on the horizon. Keep the same layout, with everything in the same position and at the same size as in image 1. The ground is calm and uncluttered. No characters, no people, no animals, no text, no letters, no user interface, no frame."
+ },
+ "ilha-noite": {
+  "cru": 1,
+  "w": 960,
+  "h": 432,
+  "n": 6,
+  "refs": [
+   "planta/salas5/ilha-noite.png",
+   "planta/salas4/_estilo-praia.png"
+  ],
+  "p": "Repaint image 1 in exactly the same hand-pixeled art style, brush language and pixel density as the beach scene in image 2: soft low-contrast ground with large ragged patches, thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, a few tiny warm lights. It is night on the open sea, seen from slightly above: dark navy blue water with a few short glints below a thin strip of starry night sky, with a pale full moon at the upper left and its broken silver reflection running down the water. There is no island on the horizon. Keep the same layout, with everything in the same position and at the same size as in image 1. The ground is calm and uncluttered. No characters, no people, no animals, no text, no letters, no user interface, no frame."
+ }
+}

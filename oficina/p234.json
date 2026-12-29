@@ -1,0 +1,12 @@
+{
+ "sentinela": {
+  "cru": 1,
+  "w": 512,
+  "h": 512,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "One square ability icon of a video game, painted edge to edge in the same hand-pixeled art style, brush language and colours as image 1: chunky clustered shapes in three tones, clear dark outline around the subject, light from the upper left, crisp hard pixel edges, no blur. The icon shows one single big subject that fills almost the whole square and reads at a glance even when very small: one small wooden watch tower standing on four legs with a pointed roof, and one bright golden lantern shining from its top window. Behind it a plain deep rust red background, darker in the corners and a little lighter around the subject. The background is empty and simple, with no pattern, no frame and no border. No text, no letters, no numbers, no person."
+ }
+}

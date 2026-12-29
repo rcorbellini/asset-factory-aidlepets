@@ -1,0 +1,46 @@
+{
+ "valeB": {
+  "p": "Repaint the place shown in image 1 in exactly the same hand-pixeled art style, brush language and pixel density as image 2: soft low-contrast ground with large ragged patches, thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, a few tiny warm lights. Keep the same layout and the same objects of image 1, each one in the same position and at the same small size. A pixel art overworld map of a small green valley seen from above in three quarter view, like the world map of an adventure game. Top edge: a pale morning sky and a row of blue-grey snowy mountains, with a small ruined stone temple with columns on a plateau at the top left. Upper right corner: a dark purple volcano with a glowing orange crater and thin lava streams. Left side: a dense dark green round-tree forest. Center left: a small red barn farm house inside a wooden fence. Center: a round paved stone town square with a small blue fountain, surrounded by a few tiny cottages with red, blue and teal roofs. Upper center: an oval sandy arena with stone walls and coloured flags. Center right: an oval sand training field with a wooden fence and flags. Right side: a tall dark purple rock cliff with a cave mouth and glowing teal crystals. Lower left: a grey stone quarry cut in steps. Lower center: a small market with striped awnings. Lower right: a small stone fort with four towers with red roofs. Bottom: a sandy beach with a wooden pier and a wide teal blue sea with soft waves, and a tiny island with palm trees in the lower right corner. Thin sandy dirt roads connect the places. Soft fresh sage green meadows, medium brightness, rich colours, calm golden morning light. No characters, no people, no animals, no text, no labels, no user interface.",
+  "refs": [
+   "planta/mapa/vale-4x.png",
+   "planta/mapa/estilo-2x.png"
+  ],
+  "cru": 1,
+  "w": 640,
+  "h": 480,
+  "n": 6
+ },
+ "valeC": {
+  "p": "Repaint the place shown in image 1 in exactly the same hand-pixeled art style, brush language and pixel density as image 2: soft low-contrast ground with large ragged patches, thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, a few tiny warm lights. Keep the same layout and the same objects of image 1, each one in the same position and at the same small size. A pixel art overworld map of a small green valley seen from above in three quarter view, like the world map of an adventure game. Top edge: a pale morning sky and a row of blue-grey snowy mountains, with a small ruined stone temple with columns on a plateau at the top left. Upper right corner: a dark purple volcano with a glowing orange crater and thin lava streams. Left side: a dense dark green round-tree forest. Center left: a small red barn farm house inside a wooden fence. Center: a round paved stone town square with a small blue fountain, surrounded by a few tiny cottages with red, blue and teal roofs. Upper center: an oval sandy arena with stone walls and coloured flags. Center right: an oval sand training field with a wooden fence and flags. Right side: a tall dark purple rock cliff with a cave mouth and glowing teal crystals. Lower left: a grey stone quarry cut in steps. Lower center: a small market with striped awnings. Lower right: a small stone fort with four towers with red roofs. Bottom: a sandy beach with a wooden pier and a wide teal blue sea with soft waves, and a tiny island with palm trees in the lower right corner. Thin sandy dirt roads connect the places. Soft fresh sage green meadows, medium brightness, rich colours, calm golden morning light. No characters, no people, no animals, no text, no labels, no user interface.",
+  "refs": [
+   "planta/mapa/vale-lisa.png",
+   "planta/mapa/estilo-3x.png"
+  ],
+  "cru": 1,
+  "w": 976,
+  "h": 720,
+  "n": 6
+ },
+ "fronteiraB": {
+  "p": "Repaint the place shown in image 1 in exactly the same hand-pixeled art style, brush language and pixel density as image 2: soft low-contrast ground with large ragged patches, thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, a few tiny warm lights. Keep the same layout and the same objects of image 1, each one in the same position and at the same small size. A pixel art overworld map of a wild frontier land seen from above in three quarter view, like the world map of an adventure game, at dusk. Top: a deep violet dusk sky with tiny stars and a pink horizon with far hills. Upper left: tall pale blue ice mountains with a glacier tongue coming down to a snow field. Upper right: a small floating island in the sky with a white marble temple with columns and hanging roots, above soft lilac clouds, and floating stone steps that go up to it. Center: an ancient round stone gate portal with a swirling teal and violet light inside and two torches; thin dirt roads go from the gate to each region. Left: a dark green swamp with teal pools, lily pads, reeds and dead trees with hanging moss. Right: golden sand dunes with cacti, a half buried broken column and bones. Bottom center: a deep dark chasm in violet rock with a purple glow inside and small floating rocks. Muted olive green steppe between the regions, medium brightness, rich colours. No characters, no people, no animals, no text, no labels, no user interface.",
+  "refs": [
+   "planta/mapa/fronteira-4x.png",
+   "planta/mapa/estilo-2x.png"
+  ],
+  "cru": 1,
+  "w": 640,
+  "h": 480,
+  "n": 6
+ },
+ "fronteiraC": {
+  "p": "Repaint the place shown in image 1 in exactly the same hand-pixeled art style, brush language and pixel density as image 2: soft low-contrast ground with large ragged patches, thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, a few tiny warm lights. Keep the same layout and the same objects of image 1, each one in the same position and at the same small size. A pixel art overworld map of a wild frontier land seen from above in three quarter view, like the world map of an adventure game, at dusk. Top: a deep violet dusk sky with tiny stars and a pink horizon with far hills. Upper left: tall pale blue ice mountains with a glacier tongue coming down to a snow field. Upper right: a small floating island in the sky with a white marble temple with columns and hanging roots, above soft lilac clouds, and floating stone steps that go up to it. Center: an ancient round stone gate portal with a swirling teal and violet light inside and two torches; thin dirt roads go from the gate to each region. Left: a dark green swamp with teal pools, lily pads, reeds and dead trees with hanging moss. Right: golden sand dunes with cacti, a half buried broken column and bones. Bottom center: a deep dark chasm in violet rock with a purple glow inside and small floating rocks. Muted olive green steppe between the regions, medium brightness, rich colours. No characters, no people, no animals, no text, no labels, no user interface.",
+  "refs": [
+   "planta/mapa/fronteira-lisa.png",
+   "planta/mapa/estilo-3x.png"
+  ],
+  "cru": 1,
+  "w": 976,
+  "h": 720,
+  "n": 6
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "Gquitanda": {
+  "cru": 1,
+  "w": 960,
+  "h": 240,
+  "n": 6,
+  "refs": [
+   "planta/bancas/gente-quitanda.png",
+   "planta/bancas/estilo.png"
+  ],
+  "p": "Repaint image 1 as a clean sprite sheet in exactly the same hand-pixeled art style, brush language and pixel density as the market stalls of image 2: thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, light from the upper left. Image 1 shows the same one person four times in a row, seen from the front, cut at the waist: a friendly woman greengrocer with brown hair in a bun, light skin, a green dress and a white apron. Exactly the same person, the same face, the same clothes, the same size and the same colours in all four poses. From left to right: 1) standing calm, open eyes, small smile, arms down; 2) the same pose with both eyes closed; 3) the right arm raised high with an open hand, looking up; 4) both arms raised high, laughing with an open mouth. Cute big head, simple face with small dark eyes. The background stays one plain flat pale lavender colour, empty, with no floor and no shadows. No other people, no objects, no text, no letters, no user interface."
+ },
+ "Gboticario": {
+  "cru": 1,
+  "w": 960,
+  "h": 240,
+  "n": 6,
+  "refs": [
+   "planta/bancas/gente-boticario.png",
+   "planta/bancas/estilo.png"
+  ],
+  "p": "Repaint image 1 as a clean sprite sheet in exactly the same hand-pixeled art style, brush language and pixel density as the market stalls of image 2: thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, light from the upper left. Image 1 shows the same one person four times in a row, seen from the front, cut at the waist: an old apothecary man with a long white beard, a purple pointed wizard hat and a purple robe. Exactly the same person, the same face, the same clothes, the same size and the same colours in all four poses. From left to right: 1) standing calm, open eyes, small smile, arms down; 2) the same pose with both eyes closed; 3) the right arm raised high with an open hand, looking up; 4) both arms raised high, laughing with an open mouth. Cute big head, simple face with small dark eyes. The background stays one plain flat pale lavender colour, empty, with no floor and no shadows. No other people, no objects, no text, no letters, no user interface."
+ },
+ "Gatelie": {
+  "cru": 1,
+  "w": 960,
+  "h": 240,
+  "n": 6,
+  "refs": [
+   "planta/bancas/gente-atelie.png",
+   "planta/bancas/estilo.png"
+  ],
+  "p": "Repaint image 1 as a clean sprite sheet in exactly the same hand-pixeled art style, brush language and pixel density as the market stalls of image 2: thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, light from the upper left. Image 1 shows the same one person four times in a row, seen from the front, cut at the waist: a young woman tailor with short black hair, light skin, a pink beret and a blue buttoned blouse. Exactly the same person, the same face, the same clothes, the same size and the same colours in all four poses. From left to right: 1) standing calm, open eyes, small smile, arms down; 2) the same pose with both eyes closed; 3) the right arm raised high with an open hand, looking up; 4) both arms raised high, laughing with an open mouth. Cute big head, simple face with small dark eyes. The background stays one plain flat pale lavender colour, empty, with no floor and no shadows. No other people, no objects, no text, no letters, no user interface."
+ },
+ "Gferreiro": {
+  "cru": 1,
+  "w": 960,
+  "h": 240,
+  "n": 6,
+  "refs": [
+   "planta/bancas/gente-ferreiro.png",
+   "planta/bancas/estilo.png"
+  ],
+  "p": "Repaint image 1 as a clean sprite sheet in exactly the same hand-pixeled art style, brush language and pixel density as the market stalls of image 2: thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, light from the upper left. Image 1 shows the same one person four times in a row, seen from the front, cut at the waist: a strong bald blacksmith with warm brown skin, a thick black moustache, a brown shirt and a dark leather apron. Exactly the same person, the same face, the same clothes, the same size and the same colours in all four poses. From left to right: 1) standing calm, open eyes, small smile, arms down; 2) the same pose with both eyes closed; 3) the right arm raised high with an open hand, looking up; 4) both arms raised high, laughing with an open mouth. Cute big head, simple face with small dark eyes. The background stays one plain flat pale lavender colour, empty, with no floor and no shadows. No other people, no objects, no text, no letters, no user interface."
+ }
+}

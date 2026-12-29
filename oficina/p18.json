@@ -1,0 +1,24 @@
+{
+ "valeN": {
+  "cru": 1,
+  "w": 976,
+  "h": 864,
+  "n": 6,
+  "refs": [
+   "planta/mapa/vale-nova-3x.png",
+   "planta/mapa/estilo-3x.png"
+  ],
+  "p": "Repaint image 1 as one single beautiful overworld map of a small green valley of a cozy adventure game, seen from above at a three-quarter angle, in exactly the same hand-pixeled art style, brush language and pixel density as image 2: soft low-contrast ground with large ragged patches, thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, a few tiny warm lights. From the top: a pale warm sky, blue snowy mountains, and on the upper left a small hill with ancient stone ruins with columns; in the middle of the mountains a snowy peak with a small wooden cabin with a warm window; on the upper right a big dark purple volcano with a glowing crater and streams of lava. A line of dark green trees at the foot of the mountains and a small river that winds down to the sea. On the left a wooden signpost at the start of a trail, and a dense dark forest with one giant ancient tree with big roots. In the upper middle a round arena of sand with a stone wall and red banners. Below it a red roofed farmhouse with a warm window and a small vegetable garden with a fence. In the centre a round paved town square with a small stone fountain and a pink cherry blossom tree. On the right of the arena a training yard of packed earth with a wooden fence, straw targets and lanterns. On the right a purple rock cliff with a dark cave entrance, glowing cyan and violet crystals. At the lower left an open stone quarry with cut stone blocks and a wooden crane. At the lower middle four small market stalls with striped awnings. At the lower right a grey stone castle with a big gate, two towers and blue banners. At the bottom a sandy beach with a palm tree and a small wooden rowing boat, turquoise sea with foam, and on the right a tiny island with palm trees. Soft beige dirt paths connect the places. Every place is a small complete miniature building or landmark that stands naturally on the terrain, with no round frames, no ovals, no borders and no cut edges around it. Keep the same layout, the same position and the same size of every place of image 1. No characters, no people, no animals, no text, no letters, no user interface, no icons."
+ },
+ "fronteiraN": {
+  "cru": 1,
+  "w": 976,
+  "h": 864,
+  "n": 6,
+  "refs": [
+   "planta/mapa/fronteira-nova-3x.png",
+   "planta/mapa/estilo-3x.png"
+  ],
+  "p": "Repaint image 1 as one single beautiful overworld map of a wild frontier land at dusk of a cozy adventure game, seen from above at a three-quarter angle, in exactly the same hand-pixeled art style, brush language and pixel density as image 2: soft low-contrast ground with large ragged patches, thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, a few tiny warm lights. A violet and pink evening sky with small stars and distant purple mountains. On the upper left three tall snowy ice mountains above a snow field, with a big blue ice cave entrance with icicles at their foot. On the upper right a floating island with a white marble temple with columns and a long staircase, over soft lilac clouds. In the centre a round stone portal arch with a glowing swirl of teal and violet, with two torches. On the lower left a green swamp with a huge old tree with hanging moss, dark ponds with lily pads and pink water lilies, and a small wooden boardwalk. On the right a sandy desert with an ancient sandstone temple entrance with steps and a golden sun emblem, a fallen stone face, and a small oasis with palm trees and a turquoise pond. At the bottom middle a purple rocky abyss with giant curved ribs of an ancient skeleton and glowing violet crystals. Beige dirt paths go from the portal to each place. Olive green grass between the regions. Every place is a small complete miniature building or landmark that stands naturally on the terrain, with no round frames, no ovals, no borders and no cut edges around it. Keep the same layout, the same position and the same size of every place of image 1. No characters, no people, no animals, no text, no letters, no user interface, no icons."
+ }
+}

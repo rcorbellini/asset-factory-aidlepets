@@ -1,0 +1,12 @@
+{
+ "Y": {
+  "cru": 1,
+  "w": 800,
+  "h": 320,
+  "n": 6,
+  "refs": [
+   "planta/bancas/estilo.png"
+  ],
+  "p": "A sprite sheet with four small separate objects in one single row, in exactly the same hand-pixeled art style, brush language and pixel density as the market stalls of image 1: thin dark blue outlines, purple-blue shadows, chunky clustered shapes in three tones, light from the upper left. From left to right: a blacksmith's hand bellows standing upright, made of two teardrop-shaped wooden boards with brown leather accordion folds between them and an iron nozzle at the bottom; a white ceramic bowl full of dark purple acai cream with banana slices and a spoon; a copper alembic still, a round copper pot with a long curved copper pipe going down to a small glass bottle, standing on a tiny brick stove; a green hammock full of leaves hanging between two wooden posts. Each object is alone, small, centred in its own space and never touches the others. The background is one plain flat pale lavender colour, empty, with no floor and no cast shadows. No characters, no people, no animals, no text, no letters, no user interface."
+ }
+}

@@ -1,0 +1,146 @@
+{
+ "fumaca": {
+  "tamanhos": [
+   10,
+   14,
+   20,
+   28,
+   40
+  ],
+  "de": [
+   "r224/fumaca_3.png:5:0:cheio=1",
+   "r224/fumaca_1.png:6:0:cheio=1",
+   "r224/fumaca_1.png:6:1:cheio=1",
+   "r224/fumaca_1.png:6:2:cheio=1",
+   "r224/fumaca_2.png:5:2:cheio=1"
+  ]
+ },
+ "poeira": {
+  "tamanhos": [
+   10,
+   14,
+   20,
+   28,
+   40
+  ],
+  "de": [
+   "r224/poeira_2.png:5:0:cheio=1",
+   "r224/poeira_1.png:5:0:cheio=1",
+   "r224/poeira_2.png:5:1:cheio=1",
+   "r224/poeira_1.png:5:2:cheio=1"
+  ]
+ },
+ "labareda": {
+  "tamanhos": [
+   8,
+   12,
+   17,
+   24,
+   34
+  ],
+  "de": [
+   "r224/labareda_1.png:6:0",
+   "r224/labareda_1.png:6:1",
+   "r224/labareda_1.png:6:2",
+   "r224/labareda_2.png:6:1",
+   "r224/labareda_2.png:6:2"
+  ]
+ },
+ "gota": {
+  "tamanhos": [
+   5,
+   7,
+   10,
+   14
+  ],
+  "de": [
+   "r224/gota_1.png:6:1",
+   "r224/gota_1.png:6:2",
+   "r224/gota_1.png:6:3",
+   "r224/gota_1.png:6:4"
+  ]
+ },
+ "folha": {
+  "tamanhos": [
+   6,
+   8,
+   11,
+   16
+  ],
+  "de": [
+   "r224/folha_3.png:6:1",
+   "r224/folha_2.png:6:0",
+   "r224/folha_2.png:6:2",
+   "r224/folha_1.png:6:1",
+   "r224/folha_3.png:6:0"
+  ]
+ },
+ "pedra": {
+  "tamanhos": [
+   5,
+   7,
+   10,
+   14,
+   20
+  ],
+  "de": [
+   "r224/pedra_1.png:6:0",
+   "r224/pedra_2.png:6:4",
+   "r224/pedra_2.png:6:0",
+   "r224/pedra_1.png:6:1"
+  ]
+ },
+ "faisca": {
+  "tamanhos": [
+   7,
+   10,
+   14,
+   20
+  ],
+  "de": [
+   "r224/faisca_1.png:7:2",
+   "r224/faisca_2.png:6:1",
+   "r224/faisca_1.png:7:4",
+   "r224/faisca_3.png:6:3"
+  ]
+ },
+ "fiapo": {
+  "tamanhos": [
+   8,
+   12,
+   18,
+   26
+  ],
+  "de": [
+   "r224/fiapo_1.png:6:0",
+   "r224/fiapo_1.png:6:1",
+   "r224/fiapo_3.png:6:4",
+   "r224/fiapo_3.png:6:2"
+  ]
+ },
+ "brilho": {
+  "tamanhos": [
+   7,
+   10,
+   14,
+   20
+  ],
+  "de": [
+   "r224/brilho_2.png:6:3",
+   "r224/brilho_2.png:6:0",
+   "r224/brilho_1.png:6:0"
+  ]
+ },
+ "broto": {
+  "tamanhos": [
+   8,
+   12,
+   18,
+   26
+  ],
+  "de": [
+   "r224/folha_3.png:6:5",
+   "r224/folha_1.png:6:5"
+  ]
+ }
+}

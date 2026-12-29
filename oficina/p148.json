@@ -1,0 +1,22 @@
+{
+ "rainha11-cansada-ferida": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 8,
+  "refs": [
+   "chf/ref/rainha-ferida.png"
+  ],
+  "p": "The same picture as image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark navy outlines and colours: exactly the same hurt cobra queen in exactly the same place and size, the same small golden crown with one orange gem, the same dark wine diamond scales with the same pink scars, the same white nacre belly plates with the same glowing orange cracks and the same big round coil. She is a pure giant snake with no arms. The only change: now she is exhausted. Her head hangs lower in front of her chest with both eyes closed and the mouth a little open. The background stays one plain flat pale lavender colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "rainha11-ninho": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 8,
+  "refs": [
+   "r144/rainha10-ninho_2.png"
+  ],
+  "p": "The same picture as image 1, in exactly the same hand-pixeled art style, brush language, pixel density, thin dark navy outlines and colours: the same empty shed snake skin of dark wine diamond scales lying in one low crumpled ring, in exactly the same place, and the same big egg of white nacre with a few coral-red spots standing in the middle. The only change: there is no golden crown any more, the egg is whole and nothing stands in front of it, and there are no blue shadow marks beside the skin. The background stays one plain flat pale lavender colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ }
+}

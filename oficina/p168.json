@@ -1,0 +1,22 @@
+{
+ "golem-sombra": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 6,
+  "refs": [
+   "r160/golem-sombra_1.png"
+  ],
+  "p": "Image 1 turned into a flat colour part map for an animator. Exactly the same creature, in exactly the same pose, the same size and the same place on the canvas as image 1, with exactly the same silhouette, but every part is now filled with one single pure flat colour, with no shading, no texture, no outline, no gradient and no face drawing: the whole block of the body together with the face, the cheeks, the nose, the mouth and the belly is one single pure red (255,0,0); the two horns are pure magenta (255,0,255); each of the eyes is one pure white oval; the ribbon with its loose ends is pure cyan (0,255,255); the whole tail is pure yellow (255,255,0); both arms, from the shoulder to the hand, are pure purple (128,0,255); both legs with their feet are pure blue (0,90,255). The background is pure black. Hard clean edges between the parts. No text."
+ },
+ "golem-neutro": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 6,
+  "refs": [
+   "r160/golem-neutro_2.png"
+  ],
+  "p": "Image 1 turned into a flat colour part map for an animator. Exactly the same creature, in exactly the same pose, the same size and the same place on the canvas as image 1, with exactly the same silhouette, but every part is now filled with one single pure flat colour, with no shading, no texture, no outline, no gradient and no face drawing: the whole block of the body together with the face, the cheeks, the nose, the mouth and the belly is one single pure red (255,0,0); the little cup on top is pure magenta (255,0,255); each of the eyes is one pure white oval; the ribbon with its loose ends is pure cyan (0,255,255); the whole tail is pure yellow (255,255,0); both arms, from the shoulder to the hand, are pure purple (128,0,255); both legs with their feet are pure blue (0,90,255). The background is pure black. Hard clean edges between the parts. No text."
+ }
+}

@@ -1,0 +1,9 @@
+import json
+T="Hand-pixeled 16-bit era pixel art game environment, crisp visible square pixels, limited palette, no blur. High three-quarter top-down RPG camera, orthographic, vertical composition, the painting bleeds past all four edges with no border. "
+B=("A quiet old-growth forest clearing. An ancient oak with exposed roots at the upper left, a small waterfall over mossy rocks into a dark still pool at the upper right, a mossy fallen log at the right edge. Hazy muted sage-green and mustard palette, soft olive ground with faint dappled leaf shadows and large soft patches with ragged clustered edges, purple-blue shadows inside the bushes, pale misty light between distant trunks, two tiny warm glowing paper lanterns, nostalgic mood. Low dark blue bushes along the bottom edge only. "
+"Foliage is chunky clusters of leaves in three tones, yellow-green in light to deep teal blue in shadow. Rocks are natural weathered boulders. ")
+Z=("Very wide establishing shot from high above: the oak is only one quarter of the image width, rocks and bushes are tiny, and the open walkable ground covers about two thirds of the whole image, reaching close to the left and right edges. A thin border of small bushes, ferns and stones only at the margins. ")
+N="No characters, no people, no animals, no text, no user interface."
+R=("Redraw this same pixel art forest clearing with the camera pulled much farther back. Every tree, rock, bush, lantern and log becomes about half as large, and much more open olive ground is visible, reaching close to the left and right edges. Keep the same oak at the upper left, waterfall and pool at the upper right, fallen log, two lanterns, misty light, muted sage and mustard palette and blue bushes along the bottom. Same crisp pixel art style. ")
+ref='r3/bosque_b_33.png'
+json.dump({'txt':{'p':T+Z+B+N},'txt3':{'p':T+Z+B+N,'w':1120,'h':1792},'ref':{'p':R+N,'ref':ref},'ref3':{'p':R+N,'ref':ref,'w':1120,'h':1792}},open('p5.json','w'))

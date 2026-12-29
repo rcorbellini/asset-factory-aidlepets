@@ -1,0 +1,12 @@
+{
+ "bibi-mapa": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 6,
+  "refs": [
+   "r189/bibi-laco_2.png"
+  ],
+  "p": "Image 1 turned into a flat colour part map for an animator. Exactly the same creature, in exactly the same pose, the same size and the same place on the canvas as image 1, with exactly the same silhouette, but every part is now filled with one single pure flat colour, with no shading, no texture, no outline, no gradient and no face drawing: the whole round ball of the body together with the face, the mouth and the pale belly is one single pure red (255,0,0); the two fins at the sides of the face and the dark drop on top of the head are pure magenta (255,0,255); each of the two eyes is one pure white oval; the ribbon around the drop with its bow and its loose ends is pure cyan (0,255,255); both feet with their toes are pure blue (0,90,255). There is no shadow on the floor. The background is pure black. Hard clean edges between the parts. No text."
+ }
+}

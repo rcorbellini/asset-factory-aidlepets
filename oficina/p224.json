@@ -1,0 +1,92 @@
+{
+ "fumaca": {
+  "cru": 1,
+  "w": 1536,
+  "h": 384,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game sprite sheet of small effect pieces painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: chunky clustered shapes in three tones, muted hazy colours with one saturated glowing accent, crisp hard pixel edges, no blur and no gradients. The sheet shows 6 separate small pieces in one single row from left to right, evenly spaced with wide empty gaps between them, all about the same size, none touching another: Every piece is pure neutral grey without any colour: almost white on the lit upper left, light grey in the middle and dark grey on the lower right. cartoon smoke puffs, 1) one small round puff, 2) one round puff made of three bumps, 3) one big billowing puff made of five bumps, 4) one very big billowing puff with a curl inside, 5) the same big puff with holes opening in it, 6) the puff broken into four small round pieces. Every piece has a clean readable outline and clear three-tone cel shading lit from the upper left. No character, no creature, no person, no hands. The background is one plain flat medium slate blue colour, empty, with no floor, no shadows, no frames, no lines. No text, no letters, no numbers."
+ },
+ "poeira": {
+  "cru": 1,
+  "w": 1536,
+  "h": 384,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game sprite sheet of small effect pieces painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: chunky clustered shapes in three tones, muted hazy colours with one saturated glowing accent, crisp hard pixel edges, no blur and no gradients. The sheet shows 5 separate small pieces in one single row from left to right, evenly spaced with wide empty gaps between them, all about the same size, none touching another: Every piece is pure neutral grey without any colour: almost white on the lit upper left, light grey in the middle and dark grey on the lower right. low flat clouds of dust that hug the ground, wide and low with a flat underside, 1) a small one with two bumps, 2) a wider one with four bumps, 3) the widest with six bumps, 4) the same wide one with holes opening in it, 5) the dust broken into four small low pieces. Every piece has a clean readable outline and clear three-tone cel shading lit from the upper left. No character, no creature, no person, no hands. The background is one plain flat medium slate blue colour, empty, with no floor, no shadows, no frames, no lines. No text, no letters, no numbers."
+ },
+ "labareda": {
+  "cru": 1,
+  "w": 1536,
+  "h": 384,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game sprite sheet of small effect pieces painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: chunky clustered shapes in three tones, muted hazy colours with one saturated glowing accent, crisp hard pixel edges, no blur and no gradients. The sheet shows 8 separate small pieces in one single row from left to right, evenly spaced with wide empty gaps between them, all about the same size, none touching another: single loose tongues of flame that float in the air, yellow-white inside, orange in the middle and red outside, each one another shape: a plump teardrop flame, a thin tall flame, a flame bent to the left, a flame bent to the right, a flame with two tips, a small round ember flame, a flame curled like a hook, a tiny spark of flame. Every piece has a clean readable outline and clear three-tone cel shading lit from the upper left. No character, no creature, no person, no hands. The background is one plain flat pale lavender colour, empty, with no floor, no shadows, no frames, no lines. No text, no letters, no numbers."
+ },
+ "gota": {
+  "cru": 1,
+  "w": 1536,
+  "h": 384,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game sprite sheet of small effect pieces painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: chunky clustered shapes in three tones, muted hazy colours with one saturated glowing accent, crisp hard pixel edges, no blur and no gradients. The sheet shows 8 separate small pieces in one single row from left to right, evenly spaced with wide empty gaps between them, all about the same size, none touching another: drops of clear blue water, white highlight on the upper left, light blue in the middle and deep blue outside, each one another shape: a round drop, a teardrop falling down, a teardrop flying to the right, a long stretched drop, a double drop, a bubble, a small splash crown, a tiny round drop. Every piece has a clean readable outline and clear three-tone cel shading lit from the upper left. No character, no creature, no person, no hands. The background is one plain flat pale peach colour, empty, with no floor, no shadows, no frames, no lines. No text, no letters, no numbers."
+ },
+ "folha": {
+  "cru": 1,
+  "w": 1536,
+  "h": 384,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game sprite sheet of small effect pieces painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: chunky clustered shapes in three tones, muted hazy colours with one saturated glowing accent, crisp hard pixel edges, no blur and no gradients. The sheet shows 8 separate small pieces in one single row from left to right, evenly spaced with wide empty gaps between them, all about the same size, none touching another: loose green leaves, light green on the lit side and dark green on the other, each one turned to another angle: a leaf seen from the front, a leaf seen from the side, a leaf pointing up, a leaf pointing down, a leaf curled up, a small round leaf, a leaf with a short stem, a tiny sprout with two leaves. Every piece has a clean readable outline and clear three-tone cel shading lit from the upper left. No character, no creature, no person, no hands. The background is one plain flat pale lavender colour, empty, with no floor, no shadows, no frames, no lines. No text, no letters, no numbers."
+ },
+ "pedra": {
+  "cru": 1,
+  "w": 1536,
+  "h": 384,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game sprite sheet of small effect pieces painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: chunky clustered shapes in three tones, muted hazy colours with one saturated glowing accent, crisp hard pixel edges, no blur and no gradients. The sheet shows 8 separate small pieces in one single row from left to right, evenly spaced with wide empty gaps between them, all about the same size, none touching another: broken pieces of grey-brown stone, pale on the upper left face and dark on the lower right face, each one another shape: a chunky block, a sharp pointed splinter, a flat slab, a round pebble, a broken cube, a long shard, two small stones together, a tiny pebble. Every piece has a clean readable outline and clear three-tone cel shading lit from the upper left. No character, no creature, no person, no hands. The background is one plain flat pale lavender colour, empty, with no floor, no shadows, no frames, no lines. No text, no letters, no numbers."
+ },
+ "faisca": {
+  "cru": 1,
+  "w": 1536,
+  "h": 384,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game sprite sheet of small effect pieces painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: chunky clustered shapes in three tones, muted hazy colours with one saturated glowing accent, crisp hard pixel edges, no blur and no gradients. The sheet shows 8 separate small pieces in one single row from left to right, evenly spaced with wide empty gaps between them, all about the same size, none touching another: small sparks of electricity, white in the middle and bright yellow outside, each one another shape: a short crooked arc, a crooked arc with one fork, a small star burst with uneven points, a thin crooked line, a curled arc, a double fork, a small round ball of light with three tiny arcs, a tiny spark. Every piece has a clean readable outline and clear three-tone cel shading lit from the upper left. No character, no creature, no person, no hands. The background is one plain flat medium slate blue colour, empty, with no floor, no shadows, no frames, no lines. No text, no letters, no numbers."
+ },
+ "fiapo": {
+  "cru": 1,
+  "w": 1536,
+  "h": 384,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game sprite sheet of small effect pieces painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: chunky clustered shapes in three tones, muted hazy colours with one saturated glowing accent, crisp hard pixel edges, no blur and no gradients. The sheet shows 8 separate small pieces in one single row from left to right, evenly spaced with wide empty gaps between them, all about the same size, none touching another: small wisps of dark violet ghost smoke, pale violet on the upper left edge, violet in the middle and almost black inside, each one another shape: a curl, a wisp like a comma, a wisp with a long tail, a round little ghost with two glowing eyes, a hook, a double curl, a little ghost with a long tail and two glowing eyes, a tiny round puff. Every piece has a clean readable outline and clear three-tone cel shading lit from the upper left. No character, no creature, no person, no hands. The background is one plain flat pale peach colour, empty, with no floor, no shadows, no frames, no lines. No text, no letters, no numbers."
+ },
+ "brilho": {
+  "cru": 1,
+  "w": 1536,
+  "h": 384,
+  "n": 6,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game sprite sheet of small effect pieces painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: chunky clustered shapes in three tones, muted hazy colours with one saturated glowing accent, crisp hard pixel edges, no blur and no gradients. The sheet shows 8 separate small pieces in one single row from left to right, evenly spaced with wide empty gaps between them, all about the same size, none touching another: small pieces of warm golden starlight, almost white in the middle and golden outside, each one another shape: a four pointed star, a small four pointed star turned on its side, a round glowing mote, a five pointed star, a short comet with a tail, a thin crescent of light, two tiny stars together, a tiny spark. Every piece has a clean readable outline and clear three-tone cel shading lit from the upper left. No character, no creature, no person, no hands. The background is one plain flat medium slate blue colour, empty, with no floor, no shadows, no frames, no lines. No text, no letters, no numbers."
+ }
+}

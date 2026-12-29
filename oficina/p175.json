@@ -1,0 +1,13 @@
+{
+ "quadrupede-sombra": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 8,
+  "refs": [
+   "r156/quadrupede-sombra_1.png",
+   "r154/quadrupede-neutro_2.png"
+  ],
+  "p": "The young giant anteater of image 1, standing in exactly the same pose as the animal of image 2: on all four legs like a horse, with a horizontal back, all four paws flat on the ground and a clear gap between every two legs. It has exactly four legs and no arms. It keeps everything of image 1: the dark indigo violet fur, the one cream band across the shoulder, the long smooth lilac snout pointing right, two small round ears, the enormous bushy tail full of tiny white stars held up high at the left end, and the cream scarf around its neck with two loose ends. It has a very big head at the right end with two very large round shiny eyes with an amber iris and one white glint, and a small friendly closed mouth. Three-quarter view, facing right, the whole body visible, filling most of the picture with a small empty margin all around. It is painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1, with a thin outline in a dark tone of the colour of the body itself. The background is one plain flat pale grey-lilac colour, completely empty: no floor, no cast shadow, no frame, no lines and no text."
+ }
+}

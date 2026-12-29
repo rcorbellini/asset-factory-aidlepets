@@ -1,0 +1,22 @@
+{
+ "quadrupede-mare": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 8,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "One single creature standing alone in the middle of an empty picture. It stands on all four legs, with a horizontal back like a little table: a very big head at the right end, four legs clearly apart from each other with gaps between them. A chubby young capybara with soft river-blue fur standing on four short sturdy legs, a big boxy blunt muzzle with a warm brown nose, tiny round ears, a cream belly, a small puddle of clear water balanced on top of its head with one green lily pad on it. It has no tail at all: its round rump ends smooth at the left. Its body is long, heavy and level, standing on all four feet flat on the ground, never sitting and never upright. It wears a soft plain cream cotton scarf knotted around its neck, with two short loose ends hanging from the knot. It is the hero of a cozy adventure game, a beloved gentle companion that lives with a family: friendly and brave, never scary, with a very big head and two very large round shiny eyes far apart, each with a coloured iris and one white glint, and a small closed mouth. Three-quarter view, facing right, the whole body visible, filling most of the picture with a small empty margin all around. It is painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1. Its colours are clean, bright and luminous, with soft shading in a few clear tones and a thin warm rim of light along the upper left edge. The thin outline is a dark tone of the colour of the body itself, warm and never black. The background is one plain flat pale grey-lilac colour, completely empty: no floor, no cast shadow, no frame, no lines and no text."
+ },
+ "quadrupede-sombra": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 8,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "One single creature standing alone in the middle of an empty picture. It stands on all four legs, with a horizontal back like a little table: a very big head at the right end, four legs clearly apart from each other with gaps between them, and the tail held up and away from the body at the left end. A young giant anteater with dark violet fur, a long thin gently curved lilac snout pointing right, tiny round ears, a broad pale diagonal stripe over its shoulder, two thick light front legs with both front feet planted flat on the ground, never lifted, and an enormous shaggy flag-like tail, dark indigo and full of tiny stars, lifted up at the left. It wears a soft plain cream cotton scarf knotted around its neck, with two short loose ends hanging from the knot. It is the hero of a cozy adventure game, a beloved gentle companion that lives with a family: friendly and brave, never scary, with a very big head and two very large round shiny eyes far apart, each with a coloured iris and one white glint, and a small closed mouth. Three-quarter view, facing right, the whole body visible, filling most of the picture with a small empty margin all around. It is painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1. Its colours are clean, bright and luminous, with soft shading in a few clear tones and a thin warm rim of light along the upper left edge. The thin outline is a dark tone of the colour of the body itself, warm and never black. The background is one plain flat pale grey-lilac colour, completely empty: no floor, no cast shadow, no frame, no lines and no text."
+ }
+}

@@ -1,0 +1,13 @@
+"""a segunda volta dos dez: o chapéu que não é um cogumelo de pé, a luva que é uma pata e os olhos sem metal. uso: unicos_novos2.py pNNN.json"""
+import json, sys
+from equip import EST, PATA
+from unicos import A, FIM
+U = {
+ 'chapeu_cogumelo': ("pale lavender", "An old floppy hat with a tall soft cone that bends over to the right and ends in a drooping tip, and a very wide wavy brim. The whole hat is made of the wine-red skin of a wilted swamp toadstool, with a few big flat irregular cream patches, a torn edge, and thin pale pink gills showing in the shadow under the front edge of the brim. It is hollow and empty below, with nothing under the brim and no stem. Two small round cream spores float beside it."),
+ 'chapeu_cogumelo_b': ("pale lavender", "A wide floppy hat seen from the front, with a round low crown and a very wide drooping wavy brim that hangs lower on the left side, sewn from the thick wine-red skin of a swamp toadstool with big flat irregular cream patches, with a band of dark braided root around the crown and pale pink gills like a pleated lining showing under the lifted right side of the brim. It is hollow and empty below, with nothing under the brim and no stem. Two small round cream spores float beside it."),
+ 'luvas_gosma': ("pale peach", "One plush paw mitten, shaped like the round paw of a toy bear, made entirely of thick shiny translucent teal slime: a big round palm with three clear round bumps standing on the top instead of fingers, one clear round thumb bump on the left, and below it a wide cuff that melts into three thick long drips. Strong white glossy shines on the upper left, two small round bubbles inside, and one bigger round bubble in the middle of the palm with two small pink balls inside."),
+ 'olhos_famintos': ("pale peach", "A ragged mask for the eyes, seen from the front, made only of living black-violet shadow, with no metal, no glass, no frame and no strap: a wide horizontal band of dark shadow with a thin bright lilac light along its upper edge, whose two ends dissolve into long curling smoky wisps, and in it three round glowing yellow eyes with small dark pupils, each one of a very different size: a huge one on the left, a middle one on the right and a tiny one high between them. Two drips of shadow hang below."),
+}
+if __name__ == '__main__':
+    def pedido(k): fundo, ideia = U[k]; fim = FIM % fundo; return EST + PATA + A + ideia + (fim.replace('no animal, no face, no hand', 'no animal, no hand') if k == 'olhos_famintos' else fim)
+    json.dump({k: dict(cru=1, w=512, h=512, n=8, refs=['mon/estilo-praca.png'], p=pedido(k)) for k in U}, open(sys.argv[1], 'w'), indent=1); print(len(U))

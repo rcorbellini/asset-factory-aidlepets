@@ -1,0 +1,35 @@
+{
+ "pesc3-calmo": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 8,
+  "refs": [
+   "chf/ref/pesc-guia-calmo.png",
+   "r129/pesc3-calmo_2.png"
+  ],
+  "p": "Finish the picture of image 1. The dragon head and the golden collar stay exactly as they are, in the same place and size. The neck in image 1 is only a flat rough sketch: paint it now as a finished thick powerful serpent neck, in the same hand-pixeled 16-bit art style, brush language, pixel density and thin dark navy outlines as the dragon head of image 1, following exactly the same curve and the same width: clear rows of big overlapping wine-red scales with a dark lower edge and a soft pink light on its back, and wide curved pearly nacre plates with pale blue and lilac shadows on its belly side, with volume and light coming from the upper left, and a wide shiny golden ring near the bottom. The scales, the plates and the rings look exactly like the ones of the neck of image 2. Only the neck and the head are in the picture, no body, no legs, no wings, no arms. The background stays one plain flat pale lavender colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "pesc3-bote": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 8,
+  "refs": [
+   "chf/ref/pesc-guia-bote.png",
+   "r129/pesc3-calmo_2.png"
+  ],
+  "p": "Finish the picture of image 1. The dragon head and the golden collar stay exactly as they are, in the same place and size. The neck in image 1 is only a flat rough sketch: paint it now as a finished thick powerful serpent neck, in the same hand-pixeled 16-bit art style, brush language, pixel density and thin dark navy outlines as the dragon head of image 1, following exactly the same curve and the same width: clear rows of big overlapping wine-red scales with a dark lower edge and a soft pink light on its back, and wide curved pearly nacre plates with pale blue and lilac shadows on its belly side, with volume and light coming from the upper left, and a wide shiny golden ring near the bottom. The scales, the plates and the rings look exactly like the ones of the neck of image 2. Only the neck and the head are in the picture, no body, no legs, no wings, no arms. The background stays one plain flat pale lavender colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ },
+ "pesc3-caido": {
+  "cru": 1,
+  "w": 640,
+  "h": 640,
+  "n": 8,
+  "refs": [
+   "chf/ref/pesc-guia-caido.png",
+   "r129/pesc3-calmo_2.png"
+  ],
+  "p": "Finish the picture of image 1. The dragon head and the golden collar stay exactly as they are, in the same place and size. The neck in image 1 is only a flat rough sketch: paint it now as a finished thick powerful serpent neck, in the same hand-pixeled 16-bit art style, brush language, pixel density and thin dark navy outlines as the dragon head of image 1, following exactly the same curve and the same width: clear rows of big overlapping wine-red scales with a dark lower edge and a soft pink light on its back, and wide curved pearly nacre plates with pale blue and lilac shadows on its belly side, with volume and light coming from the upper left, and a wide shiny golden ring near the bottom. The scales, the plates and the rings look exactly like the ones of the neck of image 2. Only the neck and the head are in the picture, no body, no legs, no wings, no arms. The background stays one plain flat pale lavender colour exactly as in image 1, empty, with no floor, no cast shadow, no frame and no lines. No text."
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "grevas_trovao-d": {
+  "cru": 1,
+  "w": 512,
+  "h": 512,
+  "n": 8,
+  "refs": [
+   "r201/grevas_trovao-c_3.png"
+  ],
+  "p": "Image 1 is a pixel art icon of one armoured boot seen from the side. Paint the same boot again, with the same shape, the same place on the canvas and the same chunky pixel art style, but now the whole boot is made of polished golden bronze metal plates, warm orange-gold bronze with bright yellow shine at the upper left and deep brown shadows, with a few big round rivets. The crest of yellow lightning bolts on the back of the leg is bigger: three thick bright yellow bolts that point up and back. One tiny yellow spark at the toe. The background stays one plain flat pale lavender colour, completely empty, no cast shadow, no text."
+ },
+ "grevas_trovao-e": {
+  "cru": 1,
+  "w": 512,
+  "h": 512,
+  "n": 8,
+  "refs": [
+   "mon/estilo-praca.png"
+  ],
+  "p": "Video game item icon painted in exactly the same hand-pixeled art style, brush language and pixel density as image 1: big chunky pixels, simple clean clusters of three or four tones, rich warm colours with soft purple-tinted shadows, light from the upper left, a thin very dark warm outline. Large simple shapes that read at a very small size, no tiny details. One single ancient greave with its shoe, a leg armour seen from the side with the toe pointing right, made entirely of polished golden bronze plates: a tall round shin plate, a round knee disk at the top and a pointed bronze shoe at the bottom, with a few big rivets. Along the back of the leg, on the left side, stands a crest of three thick bright yellow lightning bolts, like the spikes of a dragon. One single object, alone and centred, filling most of the picture. It is empty: no leg, no foot, no creature, no person. The background is one plain flat pale lavender colour, completely empty: no floor, no cast shadow, no frame, no lines and no text."
+ }
+}
