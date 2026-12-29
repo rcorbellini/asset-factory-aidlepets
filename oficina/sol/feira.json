@@ -1,0 +1,16 @@
+{
+ "feiraM": {
+  "p": "Repaint image 1 as the very same place under a different light. Keep exactly the same layout, every object in the same position, at the same size and with the same shape, and the same hand-pixeled art style with crisp small square pixels and clustered shapes. The light is now a soft sunny morning in late spring. The stone paving is warm sandy beige. Shadows on the paving are a deeper warm brown beige, never blue, never grey, never purple. Foliage goes from fresh light green in the light to deep forest green in the shadow, never blue. Walls stay ochre, coral and pale blue. Outlines are thin dark brown. The place: a cheerful market square: narrow plaster houses painted ochre, coral and pale blue with orange tiled roofs, hanging flowers, bunting and warm windows along the top, houses on both sides, a stone gate arch at the bottom, and a wide open empty paved square in the middle. No market stalls, the square is empty. No characters, no people, no animals, no text, no user interface.",
+  "refs": [
+   "sol/ref/feira.png"
+  ],
+  "n": 8
+ },
+ "feiraV": {
+  "p": "Repaint image 1 as the very same place under a different light. Keep exactly the same layout, every object in the same position, at the same size and with the same shape, and the same hand-pixeled art style with crisp small square pixels and clustered shapes. Change only the colour of the shadows and of the light. The light is mild and slightly warm, natural colours. The stone paving is muted warm beige, low contrast. Every blue or purple shadow becomes a warm brown shadow on stone, walls and wood and a dark green shadow in the foliage. Outlines are dark brown. The place: a cheerful market square: narrow plaster houses painted ochre, coral and pale blue with orange tiled roofs, hanging flowers, bunting and warm windows along the top, houses on both sides, a stone gate arch at the bottom, and a wide open empty paved square in the middle. No market stalls, the square is empty. No characters, no people, no animals, no text, no user interface.",
+  "refs": [
+   "sol/ref/feira.png"
+  ],
+  "n": 8
+ }
+}

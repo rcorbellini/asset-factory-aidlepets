@@ -1,0 +1,100 @@
+{
+ "pracaM": {
+  "p": "Repaint image 1 as the very same place under a different light. Keep exactly the same layout, every object in the same position, at the same size and with the same shape, and the same hand-pixeled art style with crisp small square pixels and clustered shapes. The light is now a soft sunny morning in late spring. The lawn is calm natural grass green, slightly warm. Shadows on the grass are a deeper green, never blue, never grey, never purple. Foliage goes from fresh light green in the light to deep forest green in the shadow, never blue. Outlines are thin dark brown. The paving is warm honey and sand coloured. The water stays clear turquoise, the blossom tree stays pink, the oranges stay orange. The place: a village square with colourful houses with orange tiled roofs along the top, a round fountain and a small stream at the left, a winding paved path crossing an octagonal paved plaza with a faint compass rose in the middle, a pink blossom tree at the right, a carved standing stone, a wooden bench, street lamps, an orange tree at the lower left, and low stone walls at the bottom. No characters, no people, no animals, no text, no user interface.",
+  "refs": [
+   "sol/ref/praca.png"
+  ],
+  "n": 8
+ },
+ "pracaV": {
+  "p": "Repaint image 1 as the very same place under a different light. Keep exactly the same layout, every object in the same position, at the same size and with the same shape, and the same hand-pixeled art style with crisp small square pixels and clustered shapes. Change only the colour of the shadows and of the light. The light is mild and slightly warm, natural colours. The lawn is a muted sage green with a touch of olive. Every blue or purple shadow becomes a deeper olive green shadow on the grass and a warm brown shadow on stone, walls and wood. Outlines are dark brown. The place: a village square with colourful houses with orange tiled roofs along the top, a round fountain and a small stream at the left, a winding paved path crossing an octagonal paved plaza with a faint compass rose in the middle, a pink blossom tree at the right, a carved standing stone, a wooden bench, street lamps, an orange tree at the lower left, and low stone walls at the bottom. No characters, no people, no animals, no text, no user interface.",
+  "refs": [
+   "sol/ref/praca.png"
+  ],
+  "n": 8
+ },
+ "praiaM": {
+  "p": "Repaint image 1 as the very same place under a different light. Keep exactly the same layout, every object in the same position, at the same size and with the same shape, and the same hand-pixeled art style with crisp small square pixels and clustered shapes. The light is now a soft sunny morning in late spring. The sand is warm golden cream. Shadows on the sand are a soft warm tan brown, never blue, never grey, never purple, never pink. Palm leaves and bushes go from fresh tropical green in the light to deep warm green in the shadow, never blue. Rocks are warm beige grey with brown shadows. The boat is honey brown wood. The sea is clear bright turquoise with white foam. Outlines are thin dark brown. The place: a quiet beach seen from above: the sea with white foam along the top, a palm tree at the left with its shadow on the sand, brown rocks at the corners, a small wooden rowing boat at the right, one red starfish and one shell on the sand, thick tropical bushes with red flowers at the bottom corners, and a wide open empty sand in the middle. No characters, no people, no animals, no text, no user interface.",
+  "refs": [
+   "sol/ref/praia.png"
+  ],
+  "n": 8
+ },
+ "praiaV": {
+  "p": "Repaint image 1 as the very same place under a different light. Keep exactly the same layout, every object in the same position, at the same size and with the same shape, and the same hand-pixeled art style with crisp small square pixels and clustered shapes. Change only the colour of the shadows and of the light. The light is mild and slightly warm, natural colours. The sand is pale warm beige. Every blue, lilac or purple shadow becomes a warm tan shadow on the sand, a brown shadow on rock and wood, a dark green shadow in the leaves. The sea is a calm teal turquoise. Outlines are dark brown. The place: a quiet beach seen from above: the sea with white foam along the top, a palm tree at the left with its shadow on the sand, brown rocks at the corners, a small wooden rowing boat at the right, one red starfish and one shell on the sand, thick tropical bushes with red flowers at the bottom corners, and a wide open empty sand in the middle. No characters, no people, no animals, no text, no user interface.",
+  "refs": [
+   "sol/ref/praia.png"
+  ],
+  "n": 8
+ },
+ "dunasM": {
+  "p": "Repaint image 1 as the very same place under a different light. Keep exactly the same layout, every object in the same position, at the same size and with the same shape, and the same hand-pixeled art style with crisp small square pixels and clustered shapes. The light is now a soft sunny morning in late spring. The sand is warm golden ochre. Shadows on the sand are a deeper warm sienna brown, never blue, never grey, never purple. The carved stone is pale warm sandstone with brown shadows. The palm trees and cacti are fresh green with deep warm green shadows. The oasis pool is clear turquoise. Outlines are thin dark brown. The place: desert ruins: a carved sun portal with stairs at the top right, a fallen stone head at the left, broken columns, two small obelisks, low arches at the lower left, an oasis with two palm trees and a small pool at the lower right, a few cacti, and a wide open empty sand in the middle. No characters, no people, no animals, no text, no user interface.",
+  "refs": [
+   "sol/ref/dunas.png"
+  ],
+  "n": 8
+ },
+ "dunasV": {
+  "p": "Repaint image 1 as the very same place under a different light. Keep exactly the same layout, every object in the same position, at the same size and with the same shape, and the same hand-pixeled art style with crisp small square pixels and clustered shapes. Change only the colour of the shadows and of the light. The light is mild and slightly warm, natural colours. The sand is a muted warm ochre. Every blue, lilac or purple shadow becomes a warm brown shadow on sand and stone, a dark green shadow in the leaves. The pool stays teal. Outlines are dark brown. The place: desert ruins: a carved sun portal with stairs at the top right, a fallen stone head at the left, broken columns, two small obelisks, low arches at the lower left, an oasis with two palm trees and a small pool at the lower right, a few cacti, and a wide open empty sand in the middle. No characters, no people, no animals, no text, no user interface.",
+  "refs": [
+   "sol/ref/dunas.png"
+  ],
+  "n": 8
+ },
+ "campoM": {
+  "p": "Repaint image 1 as the very same place under a different light. Keep exactly the same layout, every object in the same position, at the same size and with the same shape, and the same hand-pixeled art style with crisp small square pixels and clustered shapes. The light is now a soft sunny morning in late spring. The lawn is calm natural grass green with patches of warm bare earth. Shadows are a deeper green on the grass and brown on the earth, never blue, never grey, never purple. Foliage goes from fresh light green in the light to deep forest green in the shadow, never blue. Outlines are thin dark brown. Wood is honey brown, roof tiles are warm red. The pond is clear turquoise. The place: a training field: a wooden training hall with a red tiled roof at the top, wooden crates and four coloured floor tiles at the left, white running lanes with low hurdles at the lower left, round red and white targets at the right, a small pond with a waterfall among rocks at the lower right, a fence with red pennants and an open gate at the bottom, and a wide open empty ground in the middle. No characters, no people, no animals, no text, no user interface.",
+  "refs": [
+   "sol/ref/campo.png"
+  ],
+  "n": 8
+ },
+ "campoV": {
+  "p": "Repaint image 1 as the very same place under a different light. Keep exactly the same layout, every object in the same position, at the same size and with the same shape, and the same hand-pixeled art style with crisp small square pixels and clustered shapes. Change only the colour of the shadows and of the light. The light is mild and slightly warm, natural colours. The ground is a muted sage green with a touch of olive and patches of tan earth. Every blue or purple shadow becomes a deeper olive green shadow on the grass and a brown shadow on wood and stone. Outlines are dark brown. The place: a training field: a wooden training hall with a red tiled roof at the top, wooden crates and four coloured floor tiles at the left, white running lanes with low hurdles at the lower left, round red and white targets at the right, a small pond with a waterfall among rocks at the lower right, a fence with red pennants and an open gate at the bottom, and a wide open empty ground in the middle. No characters, no people, no animals, no text, no user interface.",
+  "refs": [
+   "sol/ref/campo.png"
+  ],
+  "n": 8
+ },
+ "arenaM": {
+  "p": "Repaint image 1 as the very same place under a different light. Keep exactly the same layout, every object in the same position, at the same size and with the same shape, and the same hand-pixeled art style with crisp small square pixels and clustered shapes. The light is now a soft sunny morning in late spring. The arena floor is warm golden sand. Shadows on the sand are a soft warm tan brown and on the grass a deeper green, never blue, never grey, never purple. Foliage goes from fresh light green in the light to deep forest green in the shadow, never blue. Outlines are thin dark brown. Wood is honey brown. The canvas stripes stay red, blue and cream. The place: a small open air arena: wooden stands with red, blue and cream striped canvas around the top, a central gate with a red and white tent, one big oval sand floor surrounded by a low rope fence, a path at the bottom, two small tents, weapon racks and straw training dummies on the grass, and the wide sand floor open and empty. No characters, no people, no animals, no text, no user interface.",
+  "refs": [
+   "sol/ref/arena.png"
+  ],
+  "n": 8
+ },
+ "arenaV": {
+  "p": "Repaint image 1 as the very same place under a different light. Keep exactly the same layout, every object in the same position, at the same size and with the same shape, and the same hand-pixeled art style with crisp small square pixels and clustered shapes. Change only the colour of the shadows and of the light. The light is mild and slightly warm, natural colours. The arena floor is pale warm beige sand and the grass is a muted sage green. Every blue or purple shadow becomes a warm brown shadow on sand and wood and an olive green shadow on the grass. Outlines are dark brown. The place: a small open air arena: wooden stands with red, blue and cream striped canvas around the top, a central gate with a red and white tent, one big oval sand floor surrounded by a low rope fence, a path at the bottom, two small tents, weapon racks and straw training dummies on the grass, and the wide sand floor open and empty. No characters, no people, no animals, no text, no user interface.",
+  "refs": [
+   "sol/ref/arena.png"
+  ],
+  "n": 8
+ },
+ "forteM": {
+  "p": "Repaint image 1 as the very same place under a different light. Keep exactly the same layout, every object in the same position, at the same size and with the same shape, and the same hand-pixeled art style with crisp small square pixels and clustered shapes. The light is now a soft sunny morning in late spring. The paving is warm beige grey stone. The grass is calm natural green. Shadows are a deeper green on the grass and a warm brown grey on stone, never blue, never purple. Foliage goes from fresh light green in the light to deep forest green in the shadow, never blue. Walls are warm sandy grey stone. Outlines are thin dark brown. Wood is honey brown. The place: the courtyard of a stone fortress seen from above: a castle wall with towers and a gate at the top, an octagonal paved court in the middle with four paved roads in a cross, green lawns with trees, weapon racks, targets and wooden dummies in the corners, small lanterns, and a wall with an open gate at the bottom. No characters, no people, no animals, no text, no user interface.",
+  "refs": [
+   "sol/ref/forte.png"
+  ],
+  "n": 8
+ },
+ "forteV": {
+  "p": "Repaint image 1 as the very same place under a different light. Keep exactly the same layout, every object in the same position, at the same size and with the same shape, and the same hand-pixeled art style with crisp small square pixels and clustered shapes. Change only the colour of the shadows and of the light. The light is mild and slightly warm, natural colours. The paving is a muted warm grey and the grass is a muted sage green with a touch of olive. Every blue or purple shadow becomes a brown shadow on stone and wood and an olive green shadow on the grass. Outlines are dark brown. The place: the courtyard of a stone fortress seen from above: a castle wall with towers and a gate at the top, an octagonal paved court in the middle with four paved roads in a cross, green lawns with trees, weapon racks, targets and wooden dummies in the corners, small lanterns, and a wall with an open gate at the bottom. No characters, no people, no animals, no text, no user interface.",
+  "refs": [
+   "sol/ref/forte.png"
+  ],
+  "n": 8
+ },
+ "pedreiraM": {
+  "p": "Repaint image 1 as the very same place under a different light. Keep exactly the same layout, every object in the same position, at the same size and with the same shape, and the same hand-pixeled art style with crisp small square pixels and clustered shapes. The light is now a soft sunny morning in late spring. The ground is warm golden tan earth. Shadows on the ground are a deeper warm brown, never blue, never grey, never purple. Cut stone blocks are pale warm beige with brown shadows. The autumn bushes are bright orange and gold, the pines are warm green. Outlines are thin dark brown. Wood is honey brown. The place: a stone quarry in autumn: a big wooden crane with a hanging block at the upper left, a rail track with mine carts at the upper right, piles of cut stone blocks along the sides, orange autumn bushes and pines around the edges, and a wide open empty earth ground in the middle. No characters, no people, no animals, no text, no user interface.",
+  "refs": [
+   "sol/ref/pedreira.png"
+  ],
+  "n": 8
+ },
+ "pedreiraV": {
+  "p": "Repaint image 1 as the very same place under a different light. Keep exactly the same layout, every object in the same position, at the same size and with the same shape, and the same hand-pixeled art style with crisp small square pixels and clustered shapes. Change only the colour of the shadows and of the light. The light is mild and slightly warm, natural colours. The ground is a muted tan ochre. Every blue or purple shadow becomes a warm brown shadow on earth, stone and wood, a dark olive shadow in the leaves. Outlines are dark brown. The place: a stone quarry in autumn: a big wooden crane with a hanging block at the upper left, a rail track with mine carts at the upper right, piles of cut stone blocks along the sides, orange autumn bushes and pines around the edges, and a wide open empty earth ground in the middle. No characters, no people, no animals, no text, no user interface.",
+  "refs": [
+   "sol/ref/pedreira.png"
+  ],
+  "n": 8
+ }
+}
